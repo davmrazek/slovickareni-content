@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "J",
+      "I",
+      "T",
+      "#"
+    ],
+    [
+      "L",
+      "E",
+      "K",
+      "A",
+      "R"
+    ],
+    [
+      "E",
+      "R",
+      "O",
+      "Z",
+      "E"
+    ],
+    [
+      "P",
+      "A",
+      "N",
+      "A",
+      "K"
+    ],
+    [
+      "#",
+      "B",
+      "A",
+      "T",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 3,
+      "clue": "Pohybovat se pěšky"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Ten, kdo léčí pacienty"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Rozrušování půdy vodou a větrem"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Malá sklenka tvrdého alkoholu; nebo figurka"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 1,
+      "cells": 3,
+      "clue": "Pociťovat strach (~ se)"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Zvedací stavební stroj; také pták s dlouhým krkem"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Náboženský obraz; nebo symbol na displeji"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Klást otázky, ptát se"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Vazká nástraha na mouchy; sednout někomu na ~"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Knižně hrdina"
+    }
+  ]
+}
