@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "D",
+      "U",
+      "M",
+      "#"
+    ],
+    [
+      "T",
+      "E",
+      "S",
+      "I",
+      "T"
+    ],
+    [
+      "U",
+      "L",
+      "I",
+      "C",
+      "E"
+    ],
+    [
+      "N",
+      "A",
+      "L",
+      "E",
+      "Z"
+    ],
+    [
+      "#",
+      "T",
+      "I",
+      "K",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 3,
+      "clue": "Stavba k bydlení; nebo obchodní ~"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Působit radost"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Cesta mezi domy; slepá nikam nevede"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Objevený předmět; lékařský závěr"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 1,
+      "cells": 3,
+      "clue": "Nervový záškub oka"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Vykonávat činnost"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Vynaložená námaha"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Malý míč, např. pingpongový"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Hluboké tiché místo v řece"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Knižně: také"
+    }
+  ]
+}
