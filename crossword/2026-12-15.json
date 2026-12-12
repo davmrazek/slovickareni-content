@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-15",
+  "date": "2026-12-15",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "P",
+      "A",
+      "K",
+      "#"
+    ],
+    [
+      "K",
+      "A",
+      "N",
+      "A",
+      "L"
+    ],
+    [
+      "U",
+      "M",
+      "E",
+      "N",
+      "I"
+    ],
+    [
+      "N",
+      "E",
+      "B",
+      "O",
+      "T"
+    ],
+    [
+      "#",
+      "T",
+      "O",
+      "N",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 3,
+      "clue": "Potom, následně"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Umělé vodní koryto; nebo stoka"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Malířství, hudba, sochařství — jedním slovem"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Spojka příčiny: protože, vždyť"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 1,
+      "cells": 3,
+      "clue": "Zvuk určité výšky"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Schopnost vybavit si minulé; nebo RAM v počítači"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Vylučovací spojka (buď – ~)"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Dělo z dob plachetnic"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Domácí kopytník tažný a jezdecký"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Nalévat; nebo ~ jako z konve"
+    }
+  ]
+}
