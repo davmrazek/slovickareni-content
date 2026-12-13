@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "D",
+      "E",
+      "N",
+      "#"
+    ],
+    [
+      "B",
+      "A",
+      "R",
+      "A",
+      "Z"
+    ],
+    [
+      "O",
+      "V",
+      "O",
+      "C",
+      "E"
+    ],
+    [
+      "B",
+      "A",
+      "Z",
+      "E",
+      "N"
+    ],
+    [
+      "#",
+      "T",
+      "E",
+      "Z",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 3,
+      "clue": "Doba mezi dvěma nocemi, 24 hodin"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Rozhodující zápas o postup"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Sladké plody stromů"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Nádrž na plavání"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 1,
+      "cells": 3,
+      "clue": "Knižně: také"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Poskytovat, věnovat"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Rozrušování půdy vodou a větrem"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "A potom, a nato"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Luštěnina; také závodní sáně řítící se ledovým korytem"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Buddhistický směr meditace"
+    }
+  ]
+}
