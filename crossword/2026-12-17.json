@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "C",
+      "O",
+      "Z",
+      "#"
+    ],
+    [
+      "L",
+      "I",
+      "S",
+      "I",
+      "T"
+    ],
+    [
+      "O",
+      "S",
+      "T",
+      "R",
+      "E"
+    ],
+    [
+      "G",
+      "A",
+      "R",
+      "A",
+      "Z"
+    ],
+    [
+      "#",
+      "R",
+      "Y",
+      "T",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 3,
+      "clue": "Vztažné zájmeno: řekl to nahlas, ~ nikdo nečekal"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Být odlišný"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Prudce a rázně"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Přístřešek pro auto"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 1,
+      "cells": 3,
+      "clue": "Zarývat se do země jako krtek"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Panovník říše"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Dobře řezající; také pálivý"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Upřeně a udiveně hledět"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Záznam událostí v počítači"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Knižně: také"
+    }
+  ]
+}
