@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "P",
+      "O",
+      "D",
+      "#"
+    ],
+    [
+      "K",
+      "O",
+      "P",
+      "E",
+      "C"
+    ],
+    [
+      "O",
+      "K",
+      "O",
+      "L",
+      "O"
+    ],
+    [
+      "D",
+      "U",
+      "R",
+      "A",
+      "Z"
+    ],
+    [
+      "#",
+      "S",
+      "A",
+      "T",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 3,
+      "clue": "Předložka označující nižší polohu"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Vyvýšenina v krajině"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Kolem dokola"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Kladený význam"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 1,
+      "cells": 3,
+      "clue": "Knižně oděv, roucho"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Zkouška, experiment"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Ten, o koho se lze opřít"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Vykonávat činnost"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Šifra; posloupnost znaků k odemčení"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Vztažné zájmeno: řekl to nahlas, ~ nikdo nečekal"
+    }
+  ]
+}
