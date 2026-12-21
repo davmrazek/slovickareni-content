@@ -5,455 +5,441 @@
   "cols": 9,
   "grid": [
     [
-      "P",
-      "R",
-      "O",
       "#",
-      "P",
+      "#",
+      "O",
+      "B",
+      "Z",
+      "O",
       "R",
-      "S",
-      "T",
+      "#",
       "#"
     ],
     [
-      "R",
-      "U",
-      "B",
       "#",
-      "B",
+      "S",
+      "T",
       "Y",
+      "S",
+      "K",
+      "A",
       "T",
-      "I",
       "#"
     ],
     [
-      "S",
-      "M",
-      "E",
-      "R",
-      "#",
-      "N",
-      "O",
-      "S",
-      "#"
-    ],
-    [
-      "#",
-      "#",
+      "C",
+      "P",
+      "A",
       "T",
-      "E",
+      "#",
+      "A",
       "D",
-      "#",
-      "L",
-      "E",
-      "C"
+      "A",
+      "M"
     ],
     [
-      "T",
-      "U",
+      "C",
+      "I",
       "#",
-      "N",
-      "O",
-      "S",
-      "E",
-      "N",
+      "#",
+      "U",
+      "P",
+      "A",
+      "T",
       "I"
     ],
     [
+      "A",
+      "S",
+      "P",
       "O",
-      "Z",
+      "N",
+      "#",
+      "#",
+      "K",
+      "S"
+    ],
+    [
+      "#",
+      "#",
+      "H",
       "N",
       "A",
-      "C",
-      "I",
       "T",
+      "#",
+      "A",
+      "S"
+    ],
+    [
+      "B",
+      "E",
+      "#",
+      "I",
+      "V",
+      "A",
+      "N",
       "#",
       "#"
     ],
     [
-      "#",
-      "#",
       "A",
-      "T",
-      "E",
-      "L",
+      "M",
+      "#",
+      "#",
       "I",
-      "E",
-      "R"
-    ],
-    [
+      "K",
+      "O",
       "N",
-      "A",
-      "D",
-      "A",
-      "L",
-      "E",
-      "#",
-      "U",
       "A"
     ],
     [
+      "K",
       "O",
-      "S",
+      "P",
       "A",
+      "T",
       "#",
-      "A",
-      "N",
-      "O",
       "#",
-      "#"
+      "U",
+      "L"
     ],
     [
-      "#",
-      "P",
-      "V",
+      "U",
       "C",
+      "E",
+      "N",
+      "#",
+      "H",
+      "R",
+      "D",
+      "E"
+    ],
+    [
       "#",
       "E",
       "R",
       "I",
-      "K"
-    ],
-    [
-      "#",
-      "O",
-      "K",
-      "A",
-      "P",
-      "#",
+      "T",
+      "R",
       "E",
-      "V",
-      "A"
+      "A",
+      "#"
     ],
     [
       "#",
-      "N",
-      "A",
-      "S",
-      "A",
       "#",
-      "L",
       "O",
-      "M"
+      "Z",
+      "V",
+      "A",
+      "T",
+      "#",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Za (lat.)"
+      "col": 2,
+      "cells": 5,
+      "clue": "Horizont"
     },
     {
-      "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 4,
-      "clue": "Malíček"
+      "num": 6,
+      "row": 1,
+      "col": 1,
+      "cells": 7,
+      "clue": "Teskně vzpomínat (~ se)"
     },
     {
       "num": 8,
-      "row": 1,
+      "row": 2,
       "col": 0,
-      "cells": 3,
-      "clue": "Zadní strana"
+      "cells": 4,
+      "clue": "Ládovat"
     },
     {
       "num": 9,
-      "row": 1,
-      "col": 4,
+      "row": 2,
+      "col": 5,
       "cells": 4,
-      "clue": "Existence"
+      "clue": "Prvočlověk"
     },
     {
-      "num": 10,
-      "row": 2,
+      "num": 11,
+      "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Kurz"
+      "cells": 2,
+      "clue": "Vylučovací spojka"
     },
     {
       "num": 12,
-      "row": 2,
-      "col": 5,
-      "cells": 3,
-      "clue": "Frňák"
+      "row": 3,
+      "col": 4,
+      "cells": 5,
+      "clue": "Spodek hory"
     },
     {
       "num": 13,
-      "row": 3,
-      "col": 2,
-      "cells": 3,
-      "clue": "Momentálně"
+      "row": 4,
+      "col": 0,
+      "cells": 5,
+      "clue": "Přinejmenším"
     },
     {
-      "num": 15,
-      "row": 3,
-      "col": 6,
-      "cells": 3,
-      "clue": "Avšak (kniž.)"
+      "num": 16,
+      "row": 4,
+      "col": 7,
+      "cells": 2,
+      "clue": "Počet kusů (zkr.)"
     },
     {
       "num": 17,
-      "row": 4,
-      "col": 0,
-      "cells": 2,
-      "clue": "Zde (hovor.)"
+      "row": 5,
+      "col": 2,
+      "cells": 4,
+      "clue": "Pohánět"
     },
     {
       "num": 19,
-      "row": 4,
-      "col": 3,
-      "cells": 6,
-      "clue": "Přenášení"
-    },
-    {
-      "num": 21,
       "row": 5,
-      "col": 0,
-      "cells": 7,
-      "clue": "Pojmenovat"
+      "col": 7,
+      "cells": 2,
+      "clue": "Obec v Karlovarském kraji"
     },
     {
-      "num": 23,
+      "num": 20,
       "row": 6,
-      "col": 2,
-      "cells": 7,
-      "clue": "Fotostudio"
+      "col": 0,
+      "cells": 2,
+      "clue": "Kód Belgie"
     },
     {
-      "num": 26,
+      "num": 22,
+      "row": 6,
+      "col": 3,
+      "cells": 4,
+      "clue": "Lendl křestním jménem"
+    },
+    {
+      "num": 24,
       "row": 7,
       "col": 0,
-      "cells": 6,
-      "clue": "Dále"
+      "cells": 2,
+      "clue": "Chem. zn. americia"
+    },
+    {
+      "num": 25,
+      "row": 7,
+      "col": 4,
+      "cells": 5,
+      "clue": "Pravoslavný obraz"
     },
     {
       "num": 28,
-      "row": 7,
-      "col": 7,
-      "cells": 2,
-      "clue": "Kód Ukrajiny"
-    },
-    {
-      "num": 29,
       "row": 8,
       "col": 0,
-      "cells": 3,
-      "clue": "Středová přímka"
+      "cells": 5,
+      "clue": "Rýt"
     },
     {
-      "num": 30,
+      "num": 31,
       "row": 8,
-      "col": 4,
-      "cells": 3,
-      "clue": "Přitakání"
+      "col": 7,
+      "cells": 2,
+      "clue": "Brť"
     },
     {
       "num": 32,
       "row": 9,
-      "col": 1,
-      "cells": 3,
-      "clue": "Plast (zkr.)"
+      "col": 0,
+      "cells": 4,
+      "clue": "Budoucí tovaryš"
     },
     {
-      "num": 34,
+      "num": 33,
       "row": 9,
       "col": 5,
       "cells": 4,
-      "clue": "Satie křestním jménem"
+      "clue": "Pyšně"
+    },
+    {
+      "num": 35,
+      "row": 10,
+      "col": 1,
+      "cells": 7,
+      "clue": "Stát s metropolí Asmara"
     },
     {
       "num": 37,
-      "row": 10,
-      "col": 1,
-      "cells": 4,
-      "clue": "Žlab"
-    },
-    {
-      "num": 39,
-      "row": 10,
-      "col": 6,
-      "cells": 3,
-      "clue": "Pilarová, zpěvačka"
-    },
-    {
-      "num": 40,
       "row": 11,
-      "col": 1,
-      "cells": 4,
-      "clue": "Kosmická agentura USA (zkr.)"
-    },
-    {
-      "num": 41,
-      "row": 11,
-      "col": 6,
-      "cells": 3,
-      "clue": "Refrakce světla"
+      "col": 2,
+      "cells": 5,
+      "clue": "Protestovat (~ se)"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
+      "col": 2,
       "cells": 3,
-      "clue": "Ňadro"
+      "clue": "Šik křestním jménem"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 3,
       "cells": 3,
-      "clue": "Pirátský nápoj"
+      "clue": "Existovat"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
-      "cells": 4,
-      "clue": "Dar bohům"
+      "col": 4,
+      "cells": 2,
+      "clue": "Škola pro děti (zkr.)"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 2,
-      "clue": "Znak plumba"
+      "col": 5,
+      "cells": 4,
+      "clue": "Střešní žlab"
     },
     {
       "num": 5,
       "row": 0,
-      "col": 5,
-      "cells": 3,
-      "clue": "Německá řeka"
+      "col": 6,
+      "cells": 4,
+      "clue": "Doporučení"
     },
     {
       "num": 6,
-      "row": 0,
-      "col": 6,
-      "cells": 7,
-      "clue": "Věk"
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Raději"
     },
     {
       "num": 7,
-      "row": 0,
+      "row": 1,
       "col": 7,
       "cells": 5,
-      "clue": "Stísněnost"
+      "clue": "Fotr (slang.)"
     },
     {
-      "num": 11,
+      "num": 8,
       "row": 2,
-      "col": 3,
-      "cells": 6,
-      "clue": "Znovuzrozená (ženské jméno)"
+      "col": 0,
+      "cells": 3,
+      "clue": "Circa"
     },
     {
-      "num": 14,
+      "num": 10,
+      "row": 2,
+      "col": 8,
+      "cells": 4,
+      "clue": "Královna krásy"
+    },
+    {
+      "num": 12,
       "row": 3,
       "col": 4,
       "cells": 6,
-      "clue": "Úplně"
+      "clue": "Vyčerpat"
     },
     {
-      "num": 16,
-      "row": 3,
-      "col": 8,
-      "cells": 2,
-      "clue": "Vylučovací spojka"
-    },
-    {
-      "num": 17,
+      "num": 14,
       "row": 4,
-      "col": 0,
+      "col": 2,
       "cells": 2,
-      "clue": "Ono"
+      "clue": "Vodíkový exponent"
+    },
+    {
+      "num": 15,
+      "row": 4,
+      "col": 3,
+      "cells": 3,
+      "clue": "Zájmeno 3. osoby mn. č."
     },
     {
       "num": 18,
-      "row": 4,
-      "col": 1,
-      "cells": 2,
-      "clue": "Již"
+      "row": 5,
+      "col": 5,
+      "cells": 3,
+      "clue": "Nuže"
     },
     {
       "num": 20,
-      "row": 4,
-      "col": 5,
-      "cells": 6,
-      "clue": "Bláznivě"
-    },
-    {
-      "num": 22,
-      "row": 5,
-      "col": 2,
-      "cells": 7,
-      "clue": "Urážka"
-    },
-    {
-      "num": 24,
       "row": 6,
-      "col": 7,
-      "cells": 2,
-      "clue": "Unie sedmadvaceti (zkr.)"
-    },
-    {
-      "num": 25,
-      "row": 6,
-      "col": 8,
-      "cells": 2,
-      "clue": "Egyptský bůh slunce"
-    },
-    {
-      "num": 26,
-      "row": 7,
       "col": 0,
+      "cells": 4,
+      "clue": "Metropole Ázerbájdžánu"
+    },
+    {
+      "num": 21,
+      "row": 6,
+      "col": 1,
+      "cells": 5,
+      "clue": "Afekt"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 6,
       "cells": 2,
       "clue": "Nuže (hovor.)"
     },
     {
-      "num": 27,
+      "num": 26,
       "row": 7,
-      "col": 1,
-      "cells": 5,
-      "clue": "Minimálně"
+      "col": 7,
+      "cells": 4,
+      "clue": "Otrava"
     },
     {
-      "num": 31,
+      "num": 27,
+      "row": 7,
+      "col": 8,
+      "cells": 3,
+      "clue": "Pivo svrchně kvašené"
+    },
+    {
+      "num": 29,
       "row": 8,
-      "col": 6,
+      "col": 2,
       "cells": 4,
-      "clue": "Katolická tělocvičná jednota"
+      "clue": "Brk"
+    },
+    {
+      "num": 30,
+      "row": 8,
+      "col": 3,
+      "cells": 4,
+      "clue": "Bez toho, že"
     },
     {
       "num": 33,
       "row": 9,
-      "col": 3,
+      "col": 5,
       "cells": 3,
-      "clue": "Mluvnická kategorie"
+      "clue": "Zábava"
     },
     {
-      "num": 35,
+      "num": 34,
       "row": 9,
-      "col": 7,
+      "col": 6,
       "cells": 3,
-      "clue": "Viktor, brankář"
+      "clue": "Horní ~"
     },
     {
       "num": 36,
-      "row": 9,
-      "col": 8,
-      "cells": 3,
-      "clue": "Kterým směrem"
-    },
-    {
-      "num": 38,
       "row": 10,
       "col": 4,
       "cells": 2,
-      "clue": "Chem. zn. protaktinia"
+      "clue": "Televize (zkr.)"
     }
   ]
 }

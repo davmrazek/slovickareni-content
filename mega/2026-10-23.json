@@ -6,134 +6,134 @@
   "grid": [
     [
       "#",
-      "N",
-      "E",
-      "#",
       "A",
+      "K",
       "T",
-      "P",
+      "#",
+      "O",
+      "D",
       "#",
       "#"
     ],
     [
       "#",
-      "E",
-      "M",
-      "A",
-      "N",
-      "U",
-      "E",
-      "L",
-      "#"
-    ],
-    [
-      "H",
-      "B",
-      "I",
       "T",
-      "E",
-      "#",
-      "S",
-      "E",
-      "D"
-    ],
-    [
-      "N",
-      "O",
-      "S",
-      "#",
-      "B",
-      "E",
-      "T",
-      "O",
-      "N"
-    ],
-    [
-      "A",
-      "L",
-      "E",
-      "#",
-      "#",
-      "U",
       "R",
-      "N",
-      "A"
-    ],
-    [
+      "U",
       "T",
-      "I",
-      "#",
-      "C",
-      "I",
-      "R",
-      "Y",
-      "#",
+      "N",
+      "O",
+      "V",
       "#"
     ],
     [
-      "#",
-      "#",
+      "A",
       "L",
       "E",
-      "T",
-      "O",
       "#",
-      "L",
+      "R",
+      "I",
+      "K",
+      "A",
       "T"
     ],
     [
-      "C",
-      "L",
-      "E",
       "N",
-      "#",
-      "#",
-      "F",
-      "E",
-      "R"
-    ],
-    [
-      "L",
       "A",
-      "P",
-      "A",
-      "T",
-      "#",
-      "O",
-      "T",
-      "A"
-    ],
-    [
-      "O",
-      "N",
+      "V",
+      "S",
       "I",
       "#",
-      "U",
-      "P",
-      "R",
-      "I",
-      "T"
+      "A",
+      "S",
+      "I"
     ],
     [
+      "I",
+      "S",
       "#",
-      "O",
-      "C",
-      "T",
-      "N",
+      "P",
       "O",
       "U",
-      "T",
+      "Z",
+      "E",
       "#"
     ],
     [
       "#",
       "#",
+      "B",
       "I",
+      "#",
       "V",
       "A",
+      "N",
+      "#"
+    ],
+    [
       "#",
-      "M",
-      "Y",
+      "S",
+      "E",
+      "N",
+      "#",
+      "A",
+      "T",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "P",
+      "R",
+      "A",
+      "C",
+      "H",
+      "#",
+      "K",
+      "S"
+    ],
+    [
+      "J",
+      "E",
+      "N",
+      "#",
+      "H",
+      "A",
+      "D",
+      "A",
+      "T"
+    ],
+    [
+      "P",
+      "R",
+      "A",
+      "C",
+      "E",
+      "#",
+      "E",
+      "S",
+      "O"
+    ],
+    [
+      "#",
+      "K",
+      "R",
+      "A",
+      "B",
+      "I",
+      "C",
+      "E",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "D",
+      "R",
+      "#",
+      "N",
+      "H",
+      "L",
       "#"
     ]
   ],
@@ -142,155 +142,155 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 2,
-      "clue": "Zápor"
+      "cells": 3,
+      "clue": "Dějství"
     },
     {
-      "num": 3,
+      "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Tenisová asociace (zkr.)"
+      "col": 5,
+      "cells": 2,
+      "clue": "Opak do (předložka)"
     },
     {
       "num": 6,
       "row": 1,
       "col": 1,
       "cells": 7,
-      "clue": "Jméno Swedenborga"
+      "clue": "Město v ČR"
     },
     {
       "num": 9,
       "row": 2,
       "col": 0,
-      "cells": 5,
-      "clue": "Mrštně"
+      "cells": 3,
+      "clue": "Pivo svrchně kvašené"
     },
     {
       "num": 10,
       "row": 2,
-      "col": 6,
-      "cells": 3,
-      "clue": "Popelavá barva"
+      "col": 4,
+      "cells": 5,
+      "clue": "Hovořit"
     },
     {
       "num": 12,
       "row": 3,
       "col": 0,
-      "cells": 3,
-      "clue": "Frňák"
+      "cells": 5,
+      "clue": "Obec v okrese Frýdek-Místek"
     },
     {
-      "num": 13,
+      "num": 14,
       "row": 3,
-      "col": 4,
-      "cells": 5,
-      "clue": "Nepropustná obrana (sport. slang.)"
+      "col": 6,
+      "cells": 3,
+      "clue": "Snad"
     },
     {
       "num": 15,
       "row": 4,
       "col": 0,
-      "cells": 3,
-      "clue": "Pivo svrchně kvašené"
+      "cells": 2,
+      "clue": "Kód Islandu"
     },
     {
       "num": 16,
       "row": 4,
-      "col": 5,
-      "cells": 4,
-      "clue": "Nádoba na popel"
-    },
-    {
-      "num": 17,
-      "row": 5,
-      "col": 0,
-      "cells": 2,
-      "clue": "Chem. zn. titanu"
+      "col": 3,
+      "cells": 5,
+      "clue": "Toliko"
     },
     {
       "num": 18,
       "row": 5,
-      "col": 3,
-      "cells": 4,
-      "clue": "Průzračný"
+      "col": 2,
+      "cells": 2,
+      "clue": "Dvoj- (předp.)"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 5,
+      "cells": 3,
+      "clue": "Dodávkový vůz"
     },
     {
       "num": 20,
       "row": 6,
-      "col": 2,
-      "cells": 4,
-      "clue": "Doba žní"
+      "col": 1,
+      "cells": 3,
+      "clue": "Snění"
     },
     {
       "num": 21,
       "row": 6,
+      "col": 5,
+      "cells": 2,
+      "clue": "Kód Rakouska"
+    },
+    {
+      "num": 22,
+      "row": 7,
+      "col": 1,
+      "cells": 5,
+      "clue": "Jemné smetí"
+    },
+    {
+      "num": 24,
+      "row": 7,
       "col": 7,
       "cells": 2,
-      "clue": "Kód Litvy"
-    },
-    {
-      "num": 23,
-      "row": 7,
-      "col": 0,
-      "cells": 4,
-      "clue": "Příslušník spolku"
-    },
-    {
-      "num": 25,
-      "row": 7,
-      "col": 6,
-      "cells": 3,
-      "clue": "Poctivý (hovor.)"
+      "clue": "Kus (zkr.)"
     },
     {
       "num": 26,
       "row": 8,
       "col": 0,
-      "cells": 5,
-      "clue": "Popadat"
+      "cells": 3,
+      "clue": "Pouze"
     },
     {
-      "num": 28,
+      "num": 27,
       "row": 8,
-      "col": 6,
-      "cells": 3,
-      "clue": "Šik křestním jménem"
+      "col": 4,
+      "cells": 5,
+      "clue": "Tipovat"
     },
     {
       "num": 29,
       "row": 9,
       "col": 0,
-      "cells": 3,
-      "clue": "Zájmeno 3. osoby mn. č."
+      "cells": 5,
+      "clue": "Úsilí"
     },
     {
-      "num": 30,
+      "num": 31,
       "row": 9,
-      "col": 4,
-      "cells": 5,
-      "clue": "Odepřít"
+      "col": 6,
+      "cells": 3,
+      "clue": "Nejvyšší karta"
     },
     {
       "num": 32,
       "row": 10,
       "col": 1,
       "cells": 7,
-      "clue": "Ocitnout (~ se)"
+      "clue": "Kartón"
     },
     {
       "num": 34,
       "row": 11,
       "col": 2,
-      "cells": 3,
-      "clue": "Janžurová křestním jménem"
+      "cells": 2,
+      "clue": "Titul před jménem (zkr.)"
     },
     {
       "num": 35,
       "row": 11,
-      "col": 6,
-      "cells": 2,
-      "clue": "Zájmeno 1. osoby mn. č."
+      "col": 5,
+      "cells": 3,
+      "clue": "Zámořská hokejová liga (zkr.)"
     }
   ],
   "down": [
@@ -298,148 +298,141 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 6,
-      "clue": "Čili"
+      "cells": 5,
+      "clue": "Nosič nebes (myt.)"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
-      "cells": 5,
-      "clue": "Vydání cenných papírů"
+      "cells": 4,
+      "clue": "Tělní tekutina"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 4,
-      "cells": 4,
-      "clue": "Nebo též"
+      "col": 3,
+      "cells": 2,
+      "clue": "Tady"
     },
     {
       "num": 4,
       "row": 0,
       "col": 5,
-      "cells": 2,
-      "clue": "Tady"
+      "cells": 3,
+      "clue": "Zájmeno 3. osoby mn. č."
     },
     {
       "num": 5,
       "row": 0,
       "col": 6,
-      "cells": 6,
-      "clue": "Barevný"
+      "cells": 7,
+      "clue": "Zvládnout"
     },
     {
       "num": 7,
       "row": 1,
-      "col": 3,
-      "cells": 2,
-      "clue": "Kód Rakouska"
+      "col": 4,
+      "cells": 4,
+      "clue": "Terceto"
     },
     {
       "num": 8,
       "row": 1,
       "col": 7,
-      "cells": 4,
-      "clue": "Blum křestním jménem"
+      "cells": 5,
+      "clue": "Náruživost"
     },
     {
       "num": 9,
       "row": 2,
       "col": 0,
-      "cells": 4,
-      "clue": "Pohánět"
+      "cells": 3,
+      "clue": "Zesílený zápor"
     },
     {
       "num": 11,
       "row": 2,
       "col": 8,
-      "cells": 3,
-      "clue": "Dvoušroubovice (zkr.)"
+      "cells": 2,
+      "clue": "Chem. zn. titanu"
     },
     {
-      "num": 14,
+      "num": 13,
       "row": 3,
+      "col": 3,
+      "cells": 5,
+      "clue": "Nečistota"
+    },
+    {
+      "num": 17,
+      "row": 4,
       "col": 5,
-      "cells": 4,
-      "clue": "Platidlo Slovenska"
+      "cells": 5,
+      "clue": "Esej"
     },
     {
       "num": 18,
       "row": 5,
-      "col": 3,
-      "cells": 4,
-      "clue": "Odměna"
-    },
-    {
-      "num": 19,
-      "row": 5,
-      "col": 4,
-      "cells": 2,
-      "clue": "Informační technologie (zkr.)"
+      "col": 2,
+      "cells": 7,
+      "clue": "Horský pes"
     },
     {
       "num": 20,
       "row": 6,
-      "col": 2,
-      "cells": 6,
-      "clue": "Lepkavý"
-    },
-    {
-      "num": 21,
-      "row": 6,
-      "col": 7,
-      "cells": 6,
-      "clue": "Starý"
-    },
-    {
-      "num": 22,
-      "row": 6,
-      "col": 8,
-      "cells": 4,
-      "clue": "Železnice"
+      "col": 1,
+      "cells": 5,
+      "clue": "Bižuterie"
     },
     {
       "num": 23,
       "row": 7,
-      "col": 0,
-      "cells": 3,
-      "clue": "Poplatek"
+      "col": 4,
+      "cells": 4,
+      "clue": "Západočeské město"
     },
     {
       "num": 24,
       "row": 7,
-      "col": 1,
-      "cells": 4,
-      "clue": "Silný provaz"
+      "col": 7,
+      "cells": 5,
+      "clue": "Pokašlávání"
     },
     {
       "num": 25,
       "row": 7,
-      "col": 6,
-      "cells": 5,
-      "clue": "Shromáždění"
+      "col": 8,
+      "cells": 3,
+      "clue": "Deset desítek"
     },
     {
-      "num": 27,
+      "num": 26,
       "row": 8,
-      "col": 4,
-      "cells": 4,
-      "clue": "Megagram"
+      "col": 0,
+      "cells": 2,
+      "clue": "Nippon (kód)"
     },
     {
-      "num": 31,
+      "num": 28,
+      "row": 8,
+      "col": 6,
+      "cells": 4,
+      "clue": "Dýchání"
+    },
+    {
+      "num": 30,
       "row": 9,
-      "col": 5,
-      "cells": 2,
-      "clue": "Chem. zn. polonia"
+      "col": 3,
+      "cells": 3,
+      "clue": "Imperátor"
     },
     {
       "num": 33,
       "row": 10,
-      "col": 3,
+      "col": 5,
       "cells": 2,
-      "clue": "Obrazovka (zkr.)"
+      "clue": "Kód Indie"
     }
   ]
 }

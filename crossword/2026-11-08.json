@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "P",
-      "A",
-      "K",
-      "A",
-      "#"
-    ],
-    [
-      "U",
-      "K",
+      "#",
+      "S",
+      "B",
       "O",
-      "R",
-      "#"
-    ],
-    [
-      "L",
-      "O",
-      "V",
-      "E",
-      "C"
+      "R"
     ],
     [
       "#",
-      "R",
+      "K",
       "A",
-      "N",
+      "S",
       "A"
     ],
     [
-      "#",
-      "D",
+      "P",
+      "O",
       "R",
       "A",
-      "P"
+      "D"
+    ],
+    [
+      "U",
+      "R",
+      "A",
+      "D",
+      "#"
+    ],
+    [
+      "K",
+      "O",
+      "Z",
+      "A",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Jednoduchý stroj na zvedání břemen"
+      "clue": "Skupina společně zpívajících"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Na újmu (na ~ kvality)"
+      "clue": "Pokladna"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Ten, kdo stopuje a skolí zvěř"
+      "clue": "Neustále"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Instituce vyřizující razítka"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Poranění; také úder"
-    },
-    {
-      "num": 9,
       "row": 4,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Ostrý nehet kočky nebo dravce"
+      "clue": "Domácí zvíře s rohy a bradkou"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Polovina (~ litru)"
+      "col": 1,
+      "cells": 5,
+      "clue": "Téměř"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Souzvuk více tónů"
+      "clue": "Rozhodující zápas o postup"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
+      "col": 3,
       "cells": 5,
-      "clue": "Řemeslník, který kuje železo"
+      "clue": "Malé sídlo, obvykle rekreační"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Kruhové jeviště pro zápasy a představení"
-    },
-    {
-      "num": 7,
-      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Bílý pták s dlouhým zobákem"
+      "clue": "Vyznamenání za zásluhy; nebo mnišské společenství"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Kotouček v ledním hokeji"
     }
   ]
 }

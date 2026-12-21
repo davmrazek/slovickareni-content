@@ -5,36 +5,36 @@
   "grid": [
     [
       "#",
-      "P",
-      "A",
-      "S",
-      "T"
+      "K",
+      "R",
+      "E",
+      "V"
     ],
     [
       "#",
       "R",
-      "U",
-      "K",
-      "A"
-    ],
-    [
-      "P",
-      "O",
-      "T",
-      "O",
-      "K"
-    ],
-    [
-      "A",
-      "T",
       "O",
       "L",
+      "E"
+    ],
+    [
+      "R",
+      "I",
+      "D",
+      "I",
+      "C"
+    ],
+    [
+      "U",
+      "Z",
+      "I",
+      "T",
       "#"
     ],
     [
-      "S",
-      "I",
-      "R",
+      "M",
+      "E",
+      "T",
       "A",
       "#"
     ]
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Nastražené zařízení na zvíře"
+      "clue": "Rudá tekutina v cévách"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Horní končetina s pěti prsty"
+      "clue": "Postava, kterou herec ztvárňuje"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Malý vodní tok"
+      "clue": "Ten, kdo sedí za volantem"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Korálový ostrov ve tvaru prstence"
+      "clue": "Upotřebit; také si vychutnat"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Žlutý prvek zapáchající po zápalkách"
+      "clue": "Cíl, ke kterému směřujeme"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Předložka odporu"
+      "clue": "Vážné zhoršení poměrů"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Ten, kdo dílo vytvořil"
+      "clue": "Přivádět na svět"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Budova, kde se učí; podle staré komedie základ života"
+      "clue": "Nejlepší vrstva ve svém oboru"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Tímto způsobem"
+      "clue": "Předmět; nebo záležitost"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Řemen kolem beder; také doklad na cesty"
+      "clue": "Destilát z cukrové třtiny"
     }
   ]
 }

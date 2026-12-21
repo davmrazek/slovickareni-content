@@ -11,31 +11,31 @@
       "#"
     ],
     [
-      "M",
+      "K",
       "O",
-      "D",
-      "E",
-      "L"
-    ],
-    [
-      "O",
-      "P",
-      "O",
-      "R",
-      "A"
-    ],
-    [
-      "P",
-      "A",
       "L",
+      "E",
+      "J"
+    ],
+    [
+      "E",
+      "M",
+      "I",
+      "S",
+      "E"
+    ],
+    [
+      "L",
+      "E",
+      "C",
       "I",
       "T"
     ],
     [
       "#",
-      "D",
-      "I",
-      "T",
+      "K",
+      "E",
+      "C",
       "#"
     ]
   ],
@@ -52,28 +52,28 @@
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Zmenšená napodobenina; nebo osoba předvádějící oděvy"
+      "clue": "Ubytovna studentů; vede po ní vlak"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Ten, o koho se lze opřít"
+      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Působit žárem; destilovat"
+      "clue": "Odstraňovat nemoc"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Odehrávat se, přihodit se"
+      "clue": "Nesmysl, žvást"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Náraz na zem; také důsledek"
+      "clue": "Malé stavení"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Níže položené místo mezi kopci"
+      "clue": "Cesta mezi domy; slepá nikam nevede"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Zjišťovat rozměr"
+      "clue": "Dvanáctina roku; také družice Země"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Náčiní na mytí podlahy"
+      "clue": "Zahnutý zub kance nebo slona"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Tenká dřevěná lišta v plotě; nebo káravě vyčítat"
+      "clue": "Pohybovat se dopravním prostředkem"
     }
   ]
 }

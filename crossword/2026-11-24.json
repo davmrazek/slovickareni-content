@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "D",
-      "U",
-      "M",
-      "#"
-    ],
-    [
-      "K",
-      "O",
-      "L",
-      "E",
+      "S",
+      "T",
+      "A",
       "J"
     ],
     [
-      "E",
+      "#",
       "M",
       "I",
+      "R",
+      "A"
+    ],
+    [
       "S",
-      "E"
+      "A",
+      "C",
+      "E",
+      "K"
     ],
     [
+      "M",
       "L",
-      "E",
-      "C",
-      "I",
-      "T"
+      "H",
+      "A",
+      "#"
     ],
     [
-      "#",
-      "K",
-      "E",
-      "C",
+      "S",
+      "T",
+      "Y",
+      "L",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Stavba k bydlení; nebo obchodní ~"
+      "cells": 4,
+      "clue": "Přístřešek pro koně"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Ubytovna studentů; vede po ní vlak"
+      "col": 1,
+      "cells": 4,
+      "clue": "Rozsah, stupeň něčeho"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
+      "clue": "Malý papírový nebo igelitový obal"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 5,
-      "clue": "Odstraňovat nemoc"
+      "cells": 4,
+      "clue": "Oblak u země"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
-      "cells": 3,
-      "clue": "Nesmysl, žvást"
+      "col": 0,
+      "cells": 4,
+      "clue": "Osobitý způsob provedení"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Malé stavení"
+      "clue": "Sklovitý povlak na plechovém hrnci"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Cesta mezi domy; slepá nikam nevede"
+      "clue": "Vydávající málo zvuku"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Dvanáctina roku; také družice Země"
+      "clue": "Ohraničený soubor budov"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Zahnutý zub kance nebo slona"
-    },
-    {
-      "num": 5,
-      "row": 1,
+      "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Pohybovat se dopravním prostředkem"
+      "clue": "Tázací příslovce způsobu; nebo tibetský tur"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Krátká textová zpráva"
     }
   ]
 }

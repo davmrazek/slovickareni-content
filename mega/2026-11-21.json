@@ -6,133 +6,133 @@
   "grid": [
     [
       "#",
-      "A",
-      "T",
+      "P",
+      "O",
       "P",
       "#",
-      "K",
+      "C",
+      "O",
+      "#",
+      "#"
+    ],
+    [
+      "P",
+      "A",
+      "N",
+      "I",
+      "#",
       "U",
+      "D",
+      "A",
+      "J"
+    ],
+    [
+      "O",
       "R",
-      "S"
+      "I",
+      "S",
+      "E",
+      "K",
+      "#",
+      "N",
+      "E"
+    ],
+    [
+      "T",
+      "A",
+      "#",
+      "M",
+      "I",
+      "R",
+      "#",
+      "G",
+      "D"
     ],
     [
       "#",
-      "P",
-      "O",
+      "#",
+      "K",
+      "E",
       "R",
       "#",
-      "V",
+      "T",
+      "O",
+      "N"
+    ],
+    [
+      "U",
+      "K",
+      "O",
+      "N",
+      "#",
+      "S",
+      "I",
       "L",
+      "A"
+    ],
+    [
+      "M",
+      "O",
+      "L",
+      "O",
+      "#",
+      "V",
+      "S",
       "A",
       "K"
     ],
     [
-      "V",
-      "A",
-      "N",
+      "E",
+      "S",
       "O",
-      "C",
-      "E",
       "#",
-      "N",
-      "O"
-    ],
-    [
-      "A",
+      "P",
       "R",
-      "#",
-      "J",
-      "I",
-      "T",
-      "#",
-      "N",
-      "L"
-    ],
-    [
-      "K",
-      "A",
-      "B",
-      "E",
-      "L",
-      "#",
-      "C",
-      "I",
-      "A"
-    ],
-    [
-      "#",
-      "T",
-      "A",
-      "K",
-      "#",
-      "B",
       "E",
       "#",
       "#"
     ],
     [
-      "#",
-      "#",
-      "C",
+      "L",
       "T",
       "#",
-      "A",
-      "L",
-      "E",
-      "#"
-    ],
-    [
-      "B",
       "U",
-      "H",
+      "S",
+      "A",
       "#",
       "B",
-      "R",
-      "Y",
-      "L",
       "E"
     ],
     [
-      "A",
-      "Z",
+      "E",
+      "R",
       "#",
-      "D",
-      "I",
       "V",
-      "#",
       "I",
-      "R"
+      "T",
+      "K",
+      "O",
+      "V"
     ],
     [
-      "N",
-      "I",
-      "#",
-      "O",
       "C",
-      "I",
-      "S",
-      "T",
+      "A",
+      "F",
+      "E",
+      "#",
+      "K",
+      "O",
+      "Z",
       "A"
     ],
     [
-      "A",
-      "T",
-      "O",
-      "M",
       "#",
-      "V",
-      "E",
-      "N",
-      "#"
-    ],
-    [
-      "N",
-      "I",
+      "#",
+      "C",
+      "R",
+      "#",
+      "A",
       "S",
-      "A",
-      "#",
-      "O",
-      "N",
       "I",
       "#"
     ]
@@ -143,182 +143,182 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Tenisová asociace (zkr.)"
+      "clue": "Pravoslavný kněz"
     },
     {
       "num": 4,
       "row": 0,
       "col": 5,
-      "cells": 4,
-      "clue": "Směnný poměr"
+      "cells": 2,
+      "clue": "Tázací zájmeno (na věc)"
     },
     {
-      "num": 8,
+      "num": 6,
       "row": 1,
-      "col": 1,
-      "cells": 3,
-      "clue": "Kožní otvor"
+      "col": 0,
+      "cells": 4,
+      "clue": "Madam"
     },
     {
-      "num": 9,
+      "num": 7,
       "row": 1,
       "col": 5,
       "cells": 4,
-      "clue": "Souprava vagonů"
+      "clue": "Datum"
     },
     {
       "num": 10,
       "row": 2,
       "col": 0,
       "cells": 6,
-      "clue": "Svátky jmelí a kapra"
+      "clue": "Plod lísky"
     },
     {
       "num": 12,
       "row": 2,
       "col": 7,
       "cells": 2,
-      "clue": "Kód Norska"
+      "clue": "Chem. zn. neonu"
     },
     {
       "num": 13,
       "row": 3,
       "col": 0,
       "cells": 2,
-      "clue": "Plošná míra"
+      "clue": "Značka tantalu"
     },
     {
       "num": 14,
       "row": 3,
       "col": 3,
       "cells": 3,
-      "clue": "Ubírat se"
+      "clue": "Klid zbraní"
     },
     {
       "num": 15,
       "row": 3,
       "col": 7,
       "cells": 2,
-      "clue": "Kód Nizozemska"
+      "clue": "Chem. zn. gadolinia"
     },
     {
       "num": 16,
       "row": 4,
-      "col": 0,
-      "cells": 5,
-      "clue": "Šňůra"
+      "col": 2,
+      "cells": 3,
+      "clue": "Šípek"
     },
     {
-      "num": 18,
+      "num": 17,
       "row": 4,
       "col": 6,
       "cells": 3,
-      "clue": "Zpravodajci z Langley"
+      "clue": "Zvuk určité výšky"
     },
     {
-      "num": 19,
+      "num": 18,
       "row": 5,
-      "col": 1,
-      "cells": 3,
-      "clue": "Nuže"
+      "col": 0,
+      "cells": 4,
+      "clue": "Akt"
     },
     {
       "num": 20,
       "row": 5,
       "col": 5,
-      "cells": 2,
-      "clue": "Chem. zn. berylia"
+      "cells": 4,
+      "clue": "Moc"
     },
     {
       "num": 21,
       "row": 6,
-      "col": 2,
-      "cells": 2,
-      "clue": "Česká televize (zkr.)"
+      "col": 0,
+      "cells": 4,
+      "clue": "Přístavní hráz"
     },
     {
       "num": 22,
       "row": 6,
       "col": 5,
+      "cells": 4,
+      "clue": "Ale"
+    },
+    {
+      "num": 23,
+      "row": 7,
+      "col": 0,
       "cells": 3,
-      "clue": "Pivo svrchně kvašené"
+      "clue": "Nejvyšší karta"
     },
     {
       "num": 24,
       "row": 7,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Hospodin"
+      "clue": "Soudní spor (zast.)"
+    },
+    {
+      "num": 25,
+      "row": 8,
+      "col": 0,
+      "cells": 2,
+      "clue": "Litva (kód)"
     },
     {
       "num": 26,
-      "row": 7,
-      "col": 4,
-      "cells": 5,
-      "clue": "Skla na nos"
-    },
-    {
-      "num": 28,
-      "row": 8,
-      "col": 0,
-      "cells": 2,
-      "clue": "Teprve"
-    },
-    {
-      "num": 29,
       "row": 8,
       "col": 3,
       "cells": 3,
-      "clue": "Úžas"
+      "clue": "Spojené státy (zkr.)"
     },
     {
-      "num": 30,
+      "num": 27,
       "row": 8,
       "col": 7,
       "cells": 2,
-      "clue": "Chem. zn. iridia"
+      "clue": "Kód Belgie"
     },
     {
-      "num": 31,
+      "num": 29,
       "row": 9,
       "col": 0,
       "cells": 2,
-      "clue": "Kód Nikaraguy"
+      "clue": "Značka erbia"
     },
     {
-      "num": 32,
+      "num": 30,
       "row": 9,
       "col": 3,
       "cells": 6,
-      "clue": "Katarze"
+      "clue": "Obec v okrese Opava"
+    },
+    {
+      "num": 32,
+      "row": 10,
+      "col": 0,
+      "cells": 4,
+      "clue": "Káva (fr.)"
     },
     {
       "num": 34,
       "row": 10,
-      "col": 0,
+      "col": 5,
       "cells": 4,
-      "clue": "Kdysi nedělitelná částice"
+      "clue": "Mekotající zvíře"
+    },
+    {
+      "num": 35,
+      "row": 11,
+      "col": 2,
+      "cells": 2,
+      "clue": "Chem. zn. chromu"
     },
     {
       "num": 36,
-      "row": 10,
-      "col": 5,
-      "cells": 3,
-      "clue": "Pryč"
-    },
-    {
-      "num": 37,
-      "row": 11,
-      "col": 0,
-      "cells": 4,
-      "clue": "Řeka Liberce"
-    },
-    {
-      "num": 38,
       "row": 11,
       "col": 5,
       "cells": 3,
-      "clue": "Zájmeno 3. osoby mn. č."
+      "clue": "Snad"
     }
   ],
   "down": [
@@ -326,141 +326,141 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 6,
-      "clue": "Přístroj"
+      "cells": 4,
+      "clue": "Horká mlha"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 3,
-      "clue": "Zvuk určité výšky"
+      "clue": "Zájmeno 3. osoby mn. č."
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 7,
-      "clue": "Návrh"
+      "clue": "Litera"
     },
     {
       "num": 4,
       "row": 0,
       "col": 5,
       "cells": 4,
-      "clue": "Elita"
+      "clue": "Sacharóza"
     },
     {
       "num": 5,
       "row": 0,
       "col": 6,
       "cells": 2,
-      "clue": "Včelí příbytek"
+      "clue": "Předložka původu"
     },
     {
       "num": 6,
-      "row": 0,
-      "col": 7,
-      "cells": 5,
-      "clue": "Jitřní"
-    },
-    {
-      "num": 7,
-      "row": 0,
-      "col": 8,
-      "cells": 5,
-      "clue": "Učiliště"
-    },
-    {
-      "num": 10,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Pytel"
+      "clue": "Dřina"
+    },
+    {
+      "num": 8,
+      "row": 1,
+      "col": 7,
+      "cells": 6,
+      "clue": "Africký stát"
+    },
+    {
+      "num": 9,
+      "row": 1,
+      "col": 8,
+      "cells": 6,
+      "clue": "Zčásti"
     },
     {
       "num": 11,
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Meta"
+      "clue": "Severská bohyně"
+    },
+    {
+      "num": 16,
+      "row": 4,
+      "col": 2,
+      "cells": 4,
+      "clue": "Bicykl"
     },
     {
       "num": 17,
       "row": 4,
-      "col": 2,
+      "col": 6,
       "cells": 4,
-      "clue": "Lipský kantor"
+      "clue": "Šeptem"
     },
     {
       "num": 18,
-      "row": 4,
-      "col": 6,
-      "cells": 4,
-      "clue": "Veškerý"
+      "row": 5,
+      "col": 0,
+      "cells": 6,
+      "clue": "Tvůrce"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 1,
+      "cells": 6,
+      "clue": "Skelet"
     },
     {
       "num": 20,
       "row": 5,
       "col": 5,
       "cells": 7,
-      "clue": "Tónovač"
-    },
-    {
-      "num": 23,
-      "row": 6,
-      "col": 7,
-      "cells": 6,
-      "clue": "Prvotřídní"
+      "clue": "Řeka v ČR"
     },
     {
       "num": 24,
       "row": 7,
-      "col": 0,
-      "cells": 5,
-      "clue": "Plod z tropů"
-    },
-    {
-      "num": 25,
-      "row": 7,
-      "col": 1,
-      "cells": 5,
-      "clue": "Aplikace"
+      "col": 4,
+      "cells": 3,
+      "clue": "Řecké písmeno"
     },
     {
       "num": 26,
-      "row": 7,
-      "col": 4,
-      "cells": 3,
-      "clue": "Důtky"
-    },
-    {
-      "num": 27,
-      "row": 7,
-      "col": 8,
-      "cells": 3,
-      "clue": "Letopočet"
-    },
-    {
-      "num": 29,
       "row": 8,
       "col": 3,
       "cells": 4,
-      "clue": "Ve vlastním hnízdě"
+      "clue": "Hypotéka"
     },
     {
-      "num": 33,
+      "num": 27,
+      "row": 8,
+      "col": 7,
+      "cells": 4,
+      "clue": "Nebeský"
+    },
+    {
+      "num": 28,
+      "row": 8,
+      "col": 8,
+      "cells": 3,
+      "clue": "Pilarová, zpěvačka"
+    },
+    {
+      "num": 31,
       "row": 9,
       "col": 6,
       "cells": 3,
-      "clue": "Snění"
+      "clue": "Drozd černý"
     },
     {
-      "num": 35,
+      "num": 33,
       "row": 10,
       "col": 2,
       "cells": 2,
-      "clue": "Chem. zn. osmia"
+      "clue": "Fotbalový klub (zkr.)"
     }
   ]
 }

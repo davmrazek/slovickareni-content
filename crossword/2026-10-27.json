@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
+      "P",
       "U",
-      "D",
-      "A",
-      "T"
+      "S",
+      "T",
+      "#"
     ],
     [
-      "#",
-      "M",
+      "U",
+      "N",
       "O",
       "R",
-      "E"
-    ],
-    [
-      "L",
-      "E",
-      "D",
-      "E",
-      "N"
-    ],
-    [
-      "E",
-      "L",
-      "A",
-      "N",
       "#"
     ],
     [
+      "L",
+      "E",
       "K",
-      "Y",
-      "T",
       "A",
-      "#"
+      "R"
+    ],
+    [
+      "#",
+      "S",
+      "O",
+      "V",
+      "A"
+    ],
+    [
+      "#",
+      "T",
+      "L",
+      "A",
+      "K"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Oznámit na někoho; prodat"
+      "clue": "Doba odříkání před Velikonocemi"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Velká slaná vodní plocha"
+      "clue": "Nejkratší měsíc"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "První měsíc roku"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Nadšený rozmach do práce"
+      "clue": "Ten, kdo léčí pacienty"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Vepřové stehno na řízky i do udírny"
+      "clue": "Noční pták s velkýma očima"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Síla na jednotku plochy"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Vyrobený, ne přírodní"
+      "col": 0,
+      "cells": 3,
+      "clue": "Polovina (~ litru)"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Doplnit; doručit zboží"
+      "clue": "Zvednout břemeno; odvléct člověka"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Kruhové jeviště pro zápasy a představení"
+      "clue": "Dravý pták; nebo česká tělovýchovná organizace"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Ukazovací zájmeno rodu mužského (~ dům)"
+      "col": 3,
+      "cells": 5,
+      "clue": "Zelený porost louky"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Prostředek proti nemoci"
+      "clue": "Sladkovodní korýš; znamení zvěrokruhu"
     }
   ]
 }

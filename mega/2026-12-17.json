@@ -5,448 +5,441 @@
   "cols": 9,
   "grid": [
     [
+      "#",
+      "#",
       "S",
-      "K",
-      "R",
-      "Z",
-      "#",
-      "P",
-      "O",
-      "#",
-      "#"
-    ],
-    [
-      "K",
-      "R",
-      "A",
-      "S",
-      "#",
-      "O",
-      "S",
-      "U",
-      "D"
-    ],
-    [
-      "#",
-      "I",
-      "N",
-      "#",
-      "P",
-      "U",
       "M",
-      "P",
-      "A"
-    ],
-    [
-      "#",
-      "Z",
-      "A",
-      "K",
-      "A",
-      "Z",
-      "#",
-      "L",
-      "V"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "D",
-      "N",
-      "E",
       "S",
+      "#",
+      "J",
+      "A",
+      "N"
+    ],
+    [
+      "#",
+      "P",
+      "R",
+      "O",
+      "C",
+      "#",
+      "A",
       "N",
       "I"
     ],
     [
-      "#",
+      "P",
+      "L",
       "A",
-      "B",
-      "Y",
-      "#",
-      "#",
       "T",
-      "E",
-      "D"
-    ],
-    [
-      "D",
-      "N",
-      "O",
       "#",
-      "#",
-      "R",
-      "O",
+      "S",
       "K",
-      "#"
+      "O",
+      "T"
     ],
     [
-      "O",
-      "D",
-      "D",
-      "A",
-      "N",
+      "L",
+      "E",
+      "Z",
+      "T",
+      "#",
+      "M",
       "Y",
       "#",
-      "#",
       "#"
     ],
     [
-      "B",
-      "R",
-      "#",
-      "R",
-      "E",
-      "S",
       "I",
       "T",
-      "#"
+      "#",
+      "O",
+      "K",
+      "R",
+      "S",
+      "E",
+      "K"
     ],
     [
-      "R",
+      "S",
+      "I",
+      "#",
+      "#",
       "E",
       "T",
-      "E",
-      "Z",
-      "#",
-      "G",
-      "R",
-      "#"
+      "I",
+      "K",
+      "A"
     ],
     [
-      "O",
-      "A",
+      "E",
+      "V",
       "Z",
+      "E",
+      "N",
+      "#",
+      "#",
+      "V",
+      "S"
+    ],
+    [
+      "N",
+      "O",
+      "R",
+      "M",
+      "A",
+      "L",
+      "#",
+      "A",
+      "L"
+    ],
+    [
+      "#",
+      "#",
+      "A",
+      "M",
+      "#",
+      "U",
+      "Z",
+      "D",
+      "A"
+    ],
+    [
+      "L",
+      "U",
+      "N",
       "A",
       "#",
       "S",
+      "L",
       "O",
-      "U",
-      "D"
+      "T"
     ],
     [
+      "A",
+      "S",
+      "I",
       "#",
-      "#",
-      "N",
-      "L",
-      "#",
-      "B",
+      "S",
+      "T",
+      "A",
       "R",
-      "N",
-      "O"
+      "#"
+    ],
+    [
+      "K",
+      "A",
+      "T",
+      "#",
+      "K",
+      "R",
+      "B",
+      "#",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 4,
-      "clue": "Přes"
+      "col": 2,
+      "cells": 3,
+      "clue": "Textovka"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 0,
-      "col": 5,
-      "cells": 2,
-      "clue": "Poté"
+      "col": 6,
+      "cells": 3,
+      "clue": "Žižka křestním jménem"
     },
     {
       "num": 7,
       "row": 1,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Moravský ~"
+      "clue": "Zač"
     },
     {
       "num": 8,
       "row": 1,
+      "col": 6,
+      "cells": 3,
+      "clue": "Spojka záporná"
+    },
+    {
+      "num": 9,
+      "row": 2,
+      "col": 0,
+      "cells": 4,
+      "clue": "Gáže"
+    },
+    {
+      "num": 10,
+      "row": 2,
       "col": 5,
       "cells": 4,
-      "clue": "Sudba"
+      "clue": "Dobytek"
     },
     {
       "num": 11,
-      "row": 2,
-      "col": 1,
-      "cells": 2,
-      "clue": "Chem. zn. india"
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Plazit se"
     },
     {
       "num": 12,
-      "row": 2,
-      "col": 4,
-      "cells": 5,
-      "clue": "Čerpadlo"
+      "row": 3,
+      "col": 5,
+      "cells": 2,
+      "clue": "Zájmeno 1. osoby mn. č."
     },
     {
       "num": 13,
-      "row": 3,
-      "col": 1,
-      "cells": 5,
-      "clue": "Embargo"
-    },
-    {
-      "num": 15,
-      "row": 3,
-      "col": 7,
+      "row": 4,
+      "col": 0,
       "cells": 2,
-      "clue": "Lotyšsko (kód)"
+      "clue": "Informační technologie (zkr.)"
     },
     {
-      "num": 16,
+      "num": 14,
       "row": 4,
       "col": 3,
       "cells": 6,
-      "clue": "Současný"
+      "clue": "Rajón"
     },
     {
       "num": 18,
       "row": 5,
-      "col": 1,
-      "cells": 3,
-      "clue": "Spojka účelová"
+      "col": 0,
+      "cells": 2,
+      "clue": "Chem. zn. křemíku"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 4,
+      "cells": 5,
+      "clue": "Morálka"
     },
     {
       "num": 20,
-      "row": 5,
-      "col": 6,
-      "cells": 3,
-      "clue": "Momentálně"
-    },
-    {
-      "num": 21,
       "row": 6,
       "col": 0,
-      "cells": 3,
-      "clue": "Spodek nádoby"
-    },
-    {
-      "num": 22,
-      "row": 6,
-      "col": 5,
-      "cells": 3,
-      "clue": "Kalendářní období"
+      "cells": 5,
+      "clue": "Jméno Oněgina"
     },
     {
       "num": 23,
+      "row": 6,
+      "col": 7,
+      "cells": 2,
+      "clue": "Proti (ve sportu)"
+    },
+    {
+      "num": 24,
       "row": 7,
       "col": 0,
       "cells": 6,
-      "clue": "Loajální"
+      "clue": "Běžný benzin (hovor.)"
     },
     {
       "num": 26,
-      "row": 8,
-      "col": 0,
+      "row": 7,
+      "col": 7,
       "cells": 2,
-      "clue": "Chem. zn. bromu"
+      "clue": "Znak aluminia"
     },
     {
       "num": 27,
       "row": 8,
-      "col": 3,
-      "cells": 5,
-      "clue": "Luštit"
+      "col": 2,
+      "cells": 2,
+      "clue": "Značka americia"
+    },
+    {
+      "num": 28,
+      "row": 8,
+      "col": 5,
+      "cells": 4,
+      "clue": "Uzdečka"
     },
     {
       "num": 30,
       "row": 9,
       "col": 0,
-      "cells": 5,
-      "clue": "Kotevní ~"
+      "cells": 4,
+      "clue": "Družice (bás.)"
     },
     {
       "num": 32,
       "row": 9,
-      "col": 6,
-      "cells": 2,
-      "clue": "Helénský kód"
+      "col": 5,
+      "cells": 4,
+      "clue": "Časové okno"
     },
     {
       "num": 33,
       "row": 10,
       "col": 0,
-      "cells": 4,
-      "clue": "Útočiště"
+      "cells": 3,
+      "clue": "Přibližně"
     },
     {
       "num": 34,
       "row": 10,
-      "col": 5,
+      "col": 4,
       "cells": 4,
-      "clue": "Tribunál"
+      "clue": "Hvězda (angl.)"
+    },
+    {
+      "num": 35,
+      "row": 11,
+      "col": 0,
+      "cells": 3,
+      "clue": "Mistr Mydlář"
     },
     {
       "num": 36,
       "row": 11,
-      "col": 2,
-      "cells": 2,
-      "clue": "Holandsko (kód)"
-    },
-    {
-      "num": 37,
-      "row": 11,
-      "col": 5,
-      "cells": 4,
-      "clue": "Moravská metropole"
+      "col": 4,
+      "cells": 3,
+      "clue": "Ohniště"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 2,
-      "clue": "Kód Slovenska"
+      "col": 2,
+      "cells": 4,
+      "clue": "Setkání"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
-      "cells": 4,
-      "clue": "Krucifix"
+      "col": 3,
+      "cells": 5,
+      "clue": "Heslo"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
-      "cells": 4,
-      "clue": "Úder"
+      "col": 4,
+      "cells": 2,
+      "clue": "Značka skandia"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 3,
-      "cells": 2,
-      "clue": "Škola pro děti (zkr.)"
+      "col": 6,
+      "cells": 6,
+      "clue": "Kdovíjaký"
     },
     {
       "num": 5,
       "row": 0,
-      "col": 5,
-      "cells": 5,
-      "clue": "Jen"
+      "col": 7,
+      "cells": 3,
+      "clue": "Ba"
     },
     {
       "num": 6,
       "row": 0,
-      "col": 6,
+      "col": 8,
       "cells": 3,
-      "clue": "Počet chapadel chobotnice"
+      "clue": "Vlákno příběhu"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 1,
+      "cells": 7,
+      "clue": "Drátěný plot"
     },
     {
       "num": 9,
-      "row": 1,
-      "col": 7,
+      "row": 2,
+      "col": 0,
       "cells": 6,
-      "clue": "Plný měsíc"
+      "clue": "Houbový povlak"
     },
     {
       "num": 10,
-      "row": 1,
-      "col": 8,
-      "cells": 5,
-      "clue": "Přemožitel Goliáše"
-    },
-    {
-      "num": 12,
       "row": 2,
-      "col": 4,
-      "cells": 3,
-      "clue": "Řecký bůh stád"
+      "col": 5,
+      "cells": 4,
+      "clue": "Skon"
     },
     {
-      "num": 14,
-      "row": 3,
-      "col": 3,
-      "cells": 3,
-      "clue": "V kterou dobu"
+      "num": 15,
+      "row": 4,
+      "col": 4,
+      "cells": 4,
+      "clue": "Africký stát"
+    },
+    {
+      "num": 16,
+      "row": 4,
+      "col": 7,
+      "cells": 7,
+      "clue": "Jihoamerický stát"
     },
     {
       "num": 17,
       "row": 4,
-      "col": 6,
-      "cells": 3,
-      "clue": "Deset desítek"
-    },
-    {
-      "num": 18,
-      "row": 5,
-      "col": 1,
+      "col": 8,
       "cells": 6,
-      "clue": "Kerestešová, herečka"
-    },
-    {
-      "num": 19,
-      "row": 5,
-      "col": 2,
-      "cells": 3,
-      "clue": "Položka programu"
+      "clue": "Mít na háku"
     },
     {
       "num": 21,
       "row": 6,
-      "col": 0,
-      "cells": 5,
-      "clue": "Rezonátorová kytara"
+      "col": 2,
+      "cells": 6,
+      "clue": "Ublížit"
     },
     {
       "num": 22,
       "row": 6,
-      "col": 5,
-      "cells": 3,
-      "clue": "Kočkovitá šelma"
-    },
-    {
-      "num": 24,
-      "row": 7,
       "col": 3,
-      "cells": 5,
-      "clue": "Pozemek s budovami"
+      "cells": 4,
+      "clue": "Bovaryová křestním jménem"
     },
     {
       "num": 25,
       "row": 7,
-      "col": 4,
-      "cells": 3,
-      "clue": "Srovnávací spojka"
-    },
-    {
-      "num": 28,
-      "row": 8,
-      "col": 6,
-      "cells": 4,
-      "clue": "Stravinskij křestním jménem"
+      "col": 5,
+      "cells": 5,
+      "clue": "Křišťálový ~"
     },
     {
       "num": 29,
       "row": 8,
-      "col": 7,
+      "col": 6,
       "cells": 4,
-      "clue": "Sídlo krále"
+      "clue": "Koryto"
+    },
+    {
+      "num": 30,
+      "row": 9,
+      "col": 0,
+      "cells": 3,
+      "clue": "Glazura"
     },
     {
       "num": 31,
       "row": 9,
-      "col": 2,
+      "col": 1,
       "cells": 3,
-      "clue": "Čili (zkr.)"
+      "clue": "Země strýčka Sama (zkr.)"
     },
     {
       "num": 34,
       "row": 10,
-      "col": 5,
+      "col": 4,
       "cells": 2,
-      "clue": "Chem. zn. antimonu"
-    },
-    {
-      "num": 35,
-      "row": 10,
-      "col": 8,
-      "cells": 2,
-      "clue": "Tón C (solmizace)"
+      "clue": "Slovensko (kód)"
     }
   ]
 }

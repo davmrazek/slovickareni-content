@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "J",
-      "I",
+      "S",
       "T",
-      "#"
-    ],
-    [
-      "L",
-      "E",
-      "K",
       "A",
-      "R"
-    ],
-    [
-      "E",
-      "R",
-      "O",
-      "Z",
-      "E"
-    ],
-    [
-      "P",
-      "A",
-      "N",
-      "A",
-      "K"
+      "J"
     ],
     [
       "#",
-      "B",
+      "M",
+      "I",
+      "R",
+      "A"
+    ],
+    [
+      "S",
       "A",
+      "C",
+      "E",
+      "K"
+    ],
+    [
+      "M",
+      "L",
+      "H",
+      "A",
+      "#"
+    ],
+    [
+      "S",
       "T",
+      "O",
+      "L",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Pohybovat se pěšky"
+      "cells": 4,
+      "clue": "Přístřešek pro koně"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Ten, kdo léčí pacienty"
+      "col": 1,
+      "cells": 4,
+      "clue": "Rozsah, stupeň něčeho"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Rozrušování půdy vodou a větrem"
+      "clue": "Malý papírový nebo igelitový obal"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 5,
-      "clue": "Malá sklenka tvrdého alkoholu; nebo figurka"
+      "cells": 4,
+      "clue": "Oblak u země"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
-      "cells": 3,
-      "clue": "Pociťovat strach (~ se)"
+      "col": 0,
+      "cells": 4,
+      "clue": "Nábytek k jídlu"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Zvedací stavební stroj; také pták s dlouhým krkem"
+      "clue": "Sklovitý povlak na plechovém hrnci"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Náboženský obraz; nebo symbol na displeji"
+      "clue": "Naprostý klid bez zvuku"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Klást otázky, ptát se"
+      "clue": "Ohraničený soubor budov"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Vazká nástraha na mouchy; sednout někomu na ~"
-    },
-    {
-      "num": 5,
-      "row": 1,
+      "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Knižně hrdina"
+      "clue": "Tázací příslovce způsobu; nebo tibetský tur"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Krátká textová zpráva"
     }
   ]
 }

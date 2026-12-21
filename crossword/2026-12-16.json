@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "D",
-      "E",
-      "N",
+      "M",
+      "I",
+      "T",
       "#"
     ],
     [
-      "B",
-      "A",
-      "R",
-      "A",
-      "Z"
+      "S",
+      "O",
+      "K",
+      "O",
+      "L"
     ],
     [
+      "U",
+      "D",
       "O",
-      "V",
-      "O",
-      "C",
-      "E"
+      "L",
+      "I"
     ],
     [
-      "B",
-      "A",
-      "Z",
+      "T",
       "E",
-      "N"
+      "N",
+      "I",
+      "S"
     ],
     [
       "#",
-      "T",
-      "E",
-      "Z",
+      "L",
+      "A",
+      "K",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Doba mezi dvěma nocemi, 24 hodin"
+      "clue": "Vlastnit; nebo ~ se k světu"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Rozhodující zápas o postup"
+      "clue": "Dravý pták; nebo česká tělovýchovná organizace"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Sladké plody stromů"
+      "clue": "Níže položené místo mezi kopci"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Nádrž na plavání"
+      "clue": "Hra s raketou přes síť"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Knižně: také"
+      "clue": "Nátěr na nehty nebo na dřevo"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Poskytovat, věnovat"
+      "clue": "Zmenšená napodobenina; nebo osoba předvádějící oděvy"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Rozrušování půdy vodou a větrem"
+      "clue": "Náboženský obraz; nebo symbol na displeji"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "A potom, a nato"
+      "clue": "Takové množství (~ práce)"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Luštěnina; také závodní sáně řítící se ledovým korytem"
+      "clue": "Rozpadlé zdivo, trosky"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Buddhistický směr meditace"
+      "clue": "Stroj, který tlakem drtí nebo tvaruje"
     }
   ]
 }

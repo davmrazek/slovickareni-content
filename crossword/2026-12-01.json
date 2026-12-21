@@ -5,36 +5,36 @@
   "grid": [
     [
       "#",
-      "M",
-      "I",
-      "T",
+      "N",
+      "O",
+      "C",
       "#"
     ],
     [
-      "S",
-      "O",
       "K",
-      "O",
+      "A",
+      "B",
+      "E",
       "L"
     ],
     [
-      "U",
-      "D",
       "O",
+      "P",
+      "I",
       "L",
-      "I"
+      "Y"
     ],
     [
-      "M",
+      "S",
+      "A",
+      "L",
       "E",
-      "N",
-      "I",
-      "T"
+      "K"
     ],
     [
       "#",
-      "L",
-      "A",
+      "D",
+      "I",
       "K",
       "#"
     ]
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Vlastnit; nebo ~ se k světu"
+      "clue": "Doba mezi večerem a ránem; bývá svatební i probdělá"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Dravý pták; nebo česká tělovýchovná organizace"
+      "clue": "Silný izolovaný vodič"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Níže položené místo mezi kopci"
+      "clue": "Pod vlivem alkoholu"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Přetvářet do jiné podoby; také ~ peníze v bance"
+      "clue": "Nádobka na čaj s ouškem"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Nátěr na nehty nebo na dřevo"
+      "clue": "Projev vděčnosti, poděkování"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Zmenšená napodobenina; nebo osoba předvádějící oděvy"
+      "clue": "Nová myšlenka; rozsvítí se nad hlavou"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Náboženský obraz; nebo symbol na displeji"
+      "clue": "Pšenice, žito a podobné plodiny"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Takové množství (~ práce)"
+      "clue": "Souhrn všech částí"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Nežádoucí zvuk v pozadí; také ~ lesa"
+      "clue": "Černý pták se žlutým zobákem"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Nalévat; nebo ~ jako z konve"
+      "clue": "Vodivá pletiva pod kůrou stromů (2. pád mn. č.)"
     }
   ]
 }

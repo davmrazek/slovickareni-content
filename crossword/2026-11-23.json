@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "T",
-      "R",
-      "U",
-      "P"
+      "S",
+      "P",
+      "O",
+      "J"
     ],
     [
       "#",
-      "R",
-      "O",
-      "L",
+      "T",
+      "A",
+      "K",
       "E"
     ],
     [
-      "L",
-      "E",
-      "Z",
-      "E",
-      "T"
+      "K",
+      "A",
+      "N",
+      "O",
+      "N"
     ],
     [
       "O",
-      "B",
-      "U",
-      "V",
+      "R",
+      "E",
+      "L",
       "#"
     ],
     [
-      "M",
-      "A",
-      "M",
-      "A",
+      "D",
+      "I",
+      "L",
+      "O",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Tělo bez hlavy a končetin; část letadla"
+      "clue": "Místo, kde se dvě části stýkají; také autobus, který právě ujel"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Postava, kterou herec ztvárňuje"
+      "clue": "Rovněž, taktéž"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Být v poloze naplocho"
+      "clue": "Dělo z dob plachetnic"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Co se obouvá"
+      "clue": "Dravec ve státním znaku"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Důvěrně matka"
+      "clue": "Výsledek tvůrčí práce"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Například; nebo je nutné"
+      "clue": "Pokročilý věk"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Schopnost uvažovat"
+      "clue": "Plochý díl; také ovládací deska"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Pocit po odeznění tíhy"
+      "clue": "Kolem dokola"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Počet prstů na ruce"
+      "clue": "Pouze, nic víc; také japonská měna"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Místo těžby kamene; také ~ světla v hranolu"
+      "clue": "Šifra; posloupnost znaků k odemčení"
     }
   ]
 }

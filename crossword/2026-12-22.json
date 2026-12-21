@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
+      "P",
+      "R",
+      "I",
       "#",
-      "N",
-      "O",
-      "C",
       "#"
     ],
     [
-      "K",
-      "A",
-      "B",
-      "E",
-      "L"
-    ],
-    [
+      "R",
       "O",
-      "P",
-      "I",
-      "L",
-      "Y"
+      "D",
+      "#",
+      "#"
     ],
     [
       "S",
-      "A",
-      "L",
+      "V",
       "E",
-      "K"
+      "T",
+      "R"
     ],
     [
       "#",
-      "D",
+      "#",
+      "A",
+      "R",
+      "A"
+    ],
+    [
+      "#",
+      "#",
+      "L",
       "I",
-      "K",
-      "#"
+      "D"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 3,
-      "clue": "Doba mezi večerem a ránem; bývá svatební i probdělá"
+      "clue": "Předložka blízkosti (~ cestě)"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 5,
-      "clue": "Silný izolovaný vodič"
+      "cells": 3,
+      "clue": "Příbuzenská linie; také mluvnická kategorie"
     },
     {
-      "num": 6,
+      "num": 5,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Pod vlivem alkoholu"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 5,
-      "clue": "Nádobka na čaj s ouškem"
+      "clue": "Pletený oděv na zimu"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 1,
+      "row": 3,
+      "col": 2,
       "cells": 3,
-      "clue": "Projev vděčnosti, poděkování"
+      "clue": "Velký barevný papoušek"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 2,
+      "cells": 3,
+      "clue": "Obyvatelstvo země"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Nová myšlenka; rozsvítí se nad hlavou"
+      "col": 0,
+      "cells": 3,
+      "clue": "Část hrudníku; v množném čísle plavecký styl"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Pšenice, žito a podobné plodiny"
+      "col": 1,
+      "cells": 3,
+      "clue": "Knižně: hrob"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Souhrn všech částí"
+      "clue": "Vzor dokonalosti, kterého nelze dosáhnout"
     },
     {
-      "num": 4,
-      "row": 1,
-      "col": 0,
+      "num": 6,
+      "row": 2,
+      "col": 3,
       "cells": 3,
-      "clue": "Černý pták se žlutým zobákem"
+      "clue": "Počet nohou stativu"
     },
     {
-      "num": 5,
-      "row": 1,
+      "num": 7,
+      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Vodivá pletiva pod kůrou stromů (2. pád mn. č.)"
+      "clue": "Vyznamenání za zásluhy; nebo mnišské společenství"
     }
   ]
 }

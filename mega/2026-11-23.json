@@ -7,132 +7,132 @@
     [
       "#",
       "#",
-      "Z",
-      "A",
-      "D",
-      "#",
-      "#",
-      "C",
-      "O"
+      "P",
+      "R",
+      "E",
+      "N",
+      "O",
+      "S",
+      "#"
     ],
     [
-      "U",
-      "D",
-      "A",
-      "N",
-      "I",
       "#",
-      "C",
+      "S",
+      "L",
+      "O",
+      "V",
+      "E",
+      "S",
+      "O",
+      "#"
+    ],
+    [
+      "#",
+      "M",
+      "A",
+      "S",
+      "A",
+      "#",
       "T",
+      "U",
       "K"
     ],
     [
+      "C",
+      "E",
       "T",
-      "O",
-      "L",
-      "I",
-      "K",
-      "#",
       "A",
-      "N",
-      "O"
+      "#",
+      "Z",
+      "E",
+      "L",
+      "I"
     ],
     [
-      "E",
-      "M",
-      "A",
-      "#",
-      "#",
       "P",
       "R",
-      "O",
-      "#"
-    ],
-    [
-      "K",
-      "U",
-      "R",
-      "S",
-      "#",
-      "R",
-      "A",
-      "S",
-      "A"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "K",
-      "D",
-      "O",
-      "#",
-      "T",
-      "U"
-    ],
-    [
-      "K",
-      "S",
-      "#",
-      "A",
-      "K",
-      "T",
-      "#",
-      "#",
-      "#"
-    ],
-    [
-      "M",
-      "Y",
-      "S",
-      "L",
-      "#",
       "I",
-      "V",
+      "#",
+      "Z",
+      "U",
+      "P",
       "A",
       "N"
     ],
     [
       "#",
-      "D",
-      "V",
-      "A",
       "#",
-      "#",
-      "R",
-      "N",
-      "A"
-    ],
-    [
-      "V",
-      "N",
-      "E",
-      "#",
-      "V",
-      "I",
-      "S",
-      "E",
-      "T"
-    ],
-    [
-      "R",
-      "E",
       "T",
-      "#",
-      "A",
-      "N",
+      "M",
       "E",
-      "B",
+      "L",
+      "#",
+      "D",
       "O"
     ],
     [
+      "Z",
+      "S",
+      "#",
+      "Z",
+      "R",
+      "A",
+      "K",
+      "#",
+      "#"
+    ],
+    [
+      "V",
+      "A",
+      "D",
+      "I",
       "T",
-      "Y",
       "#",
+      "O",
+      "T",
+      "A"
+    ],
+    [
+      "U",
+      "T",
+      "E",
+      "K",
       "#",
-      "L",
+      "H",
+      "R",
+      "A",
+      "T"
+    ],
+    [
+      "K",
+      "A",
+      "M",
+      "#",
+      "V",
+      "N",
       "U",
       "K",
+      "#"
+    ],
+    [
+      "#",
+      "V",
+      "O",
+      "D",
+      "N",
+      "A",
+      "N",
+      "Y",
+      "#"
+    ],
+    [
+      "#",
+      "A",
+      "N",
+      "K",
+      "E",
+      "T",
+      "A",
       "#",
       "#"
     ]
@@ -142,169 +142,141 @@
       "num": 1,
       "row": 0,
       "col": 2,
-      "cells": 3,
-      "clue": "Kormidelní konec lodi"
+      "cells": 6,
+      "clue": "Transfer"
     },
     {
-      "num": 4,
-      "row": 0,
-      "col": 7,
-      "cells": 2,
-      "clue": "Tázací zájmeno (na věc)"
-    },
-    {
-      "num": 6,
+      "num": 7,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Donášení"
+      "col": 1,
+      "cells": 7,
+      "clue": "Verbum"
     },
     {
       "num": 8,
-      "row": 1,
-      "col": 6,
-      "cells": 3,
-      "clue": "Tisková kancelář (zkr.)"
+      "row": 2,
+      "col": 1,
+      "cells": 4,
+      "clue": "Hmota"
     },
     {
       "num": 9,
       "row": 2,
-      "col": 0,
-      "cells": 5,
-      "clue": "Tak mnoho"
-    },
-    {
-      "num": 10,
-      "row": 2,
       "col": 6,
       "cells": 3,
-      "clue": "Ba"
+      "clue": "Lipid"
     },
     {
       "num": 11,
       "row": 3,
       "col": 0,
-      "cells": 3,
-      "clue": "Destinnová křestním jménem"
+      "cells": 4,
+      "clue": "Vojenský útvar"
     },
     {
       "num": 12,
       "row": 3,
       "col": 5,
-      "cells": 3,
-      "clue": "Předložka se 4. pádem"
+      "cells": 4,
+      "clue": "Kysané ~"
     },
     {
       "num": 13,
       "row": 4,
       "col": 0,
-      "cells": 4,
-      "clue": "Směnný poměr"
+      "cells": 3,
+      "clue": "Předložka se 6. pádem"
+    },
+    {
+      "num": 14,
+      "row": 4,
+      "col": 4,
+      "cells": 5,
+      "clue": "Koupací plášť"
     },
     {
       "num": 15,
-      "row": 4,
-      "col": 5,
+      "row": 5,
+      "col": 2,
       "cells": 4,
-      "clue": "Plemeno"
+      "clue": "Kyt"
     },
     {
       "num": 17,
       "row": 5,
-      "col": 3,
-      "cells": 3,
-      "clue": "Tázací zájmeno (na osobu)"
-    },
-    {
-      "num": 19,
-      "row": 5,
       "col": 7,
       "cells": 2,
-      "clue": "Zde (hovor.)"
+      "clue": "Předložka směru"
+    },
+    {
+      "num": 18,
+      "row": 6,
+      "col": 0,
+      "cells": 2,
+      "clue": "Základní škola (zkr.)"
     },
     {
       "num": 20,
       "row": 6,
-      "col": 0,
-      "cells": 2,
-      "clue": "Počet kusů (zkr.)"
+      "col": 3,
+      "cells": 4,
+      "clue": "Vidění"
     },
     {
       "num": 22,
-      "row": 6,
-      "col": 3,
-      "cells": 3,
-      "clue": "Nahé tělo v umění"
-    },
-    {
-      "num": 23,
       "row": 7,
       "col": 0,
-      "cells": 4,
-      "clue": "Rozum"
+      "cells": 5,
+      "clue": "Překážet"
     },
     {
-      "num": 25,
+      "num": 24,
       "row": 7,
+      "col": 6,
+      "cells": 3,
+      "clue": "Šik křestním jménem"
+    },
+    {
+      "num": 27,
+      "row": 8,
+      "col": 0,
+      "cells": 4,
+      "clue": "Únik"
+    },
+    {
+      "num": 28,
+      "row": 8,
       "col": 5,
       "cells": 4,
-      "clue": "Lendl křestním jménem"
+      "clue": "Předstírat"
     },
     {
       "num": 29,
-      "row": 8,
-      "col": 1,
+      "row": 9,
+      "col": 0,
       "cells": 3,
-      "clue": "Dvojka"
+      "clue": "Kterým směrem"
     },
     {
       "num": 30,
-      "row": 8,
-      "col": 6,
-      "cells": 3,
-      "clue": "Ribonukleová kyselina (zkr.)"
+      "row": 9,
+      "col": 4,
+      "cells": 4,
+      "clue": "Potomek ve druhém kolenu"
     },
     {
       "num": 31,
-      "row": 9,
-      "col": 0,
-      "cells": 3,
-      "clue": "Mimo"
-    },
-    {
-      "num": 32,
-      "row": 9,
-      "col": 4,
-      "cells": 5,
-      "clue": "Hrozit (přen.)"
-    },
-    {
-      "num": 34,
       "row": 10,
-      "col": 0,
-      "cells": 3,
-      "clue": "Pysk"
+      "col": 1,
+      "cells": 7,
+      "clue": "Obec v okrese Strakonice"
     },
     {
-      "num": 35,
-      "row": 10,
-      "col": 4,
-      "cells": 5,
-      "clue": "Popřípadě"
-    },
-    {
-      "num": 36,
+      "num": 33,
       "row": 11,
-      "col": 0,
-      "cells": 2,
-      "clue": "Oslovení bez vykání"
-    },
-    {
-      "num": 37,
-      "row": 11,
-      "col": 4,
-      "cells": 3,
-      "clue": "Zbraň Robina Hooda"
+      "col": 1,
+      "cells": 6,
+      "clue": "Průzkum mínění"
     }
   ],
   "down": [
@@ -312,148 +284,148 @@
       "num": 1,
       "row": 0,
       "col": 2,
-      "cells": 5,
-      "clue": "Vězení"
+      "cells": 6,
+      "clue": "Hradit"
     },
     {
       "num": 2,
       "row": 0,
       "col": 3,
-      "cells": 3,
-      "clue": "Spojka záporná"
+      "cells": 4,
+      "clue": "Orosení"
     },
     {
       "num": 3,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Vděk"
+      "clue": "Pilarová, zpěvačka"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 7,
-      "cells": 6,
-      "clue": "Mravnost"
+      "col": 5,
+      "cells": 2,
+      "clue": "Zápor"
     },
     {
       "num": 5,
       "row": 0,
-      "col": 8,
-      "cells": 3,
-      "clue": "Kukadlo"
+      "col": 6,
+      "cells": 5,
+      "clue": "Kopí"
     },
     {
       "num": 6,
-      "row": 1,
-      "col": 0,
-      "cells": 4,
-      "clue": "Únik"
+      "row": 0,
+      "col": 7,
+      "cells": 6,
+      "clue": "Harmonie"
     },
     {
       "num": 7,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "K sobě do bytu"
+      "clue": "Orientace"
     },
     {
-      "num": 8,
-      "row": 1,
-      "col": 6,
+      "num": 10,
+      "row": 2,
+      "col": 8,
       "cells": 4,
-      "clue": "Linka"
+      "clue": "Promítací sál"
+    },
+    {
+      "num": 11,
+      "row": 3,
+      "col": 0,
+      "cells": 2,
+      "clue": "Číslo popisné (zkr.)"
     },
     {
       "num": 12,
       "row": 3,
       "col": 5,
-      "cells": 5,
-      "clue": "Kontra"
+      "cells": 4,
+      "clue": "Hlubinná hornina"
     },
     {
       "num": 14,
       "row": 4,
-      "col": 3,
-      "cells": 5,
-      "clue": "Horolezecký terén"
+      "col": 4,
+      "cells": 4,
+      "clue": "Legrace"
     },
     {
       "num": 16,
-      "row": 4,
-      "col": 8,
-      "cells": 2,
-      "clue": "Citoslovce bolesti"
+      "row": 5,
+      "col": 3,
+      "cells": 4,
+      "clue": "Chvilka"
     },
     {
       "num": 18,
-      "row": 5,
-      "col": 4,
-      "cells": 2,
-      "clue": "Kód Dánska"
-    },
-    {
-      "num": 20,
       "row": 6,
       "col": 0,
-      "cells": 2,
-      "clue": "Tisíc metrů (zn.)"
+      "cells": 4,
+      "clue": "Hluk"
+    },
+    {
+      "num": 19,
+      "row": 6,
+      "col": 1,
+      "cells": 6,
+      "clue": "Přítok Svratky"
     },
     {
       "num": 21,
       "row": 6,
-      "col": 1,
+      "col": 6,
       "cells": 6,
-      "clue": "Přístav Nového Jižního Walesu"
+      "clue": "Česká měna"
     },
     {
-      "num": 24,
+      "num": 23,
       "row": 7,
       "col": 2,
+      "cells": 5,
+      "clue": "Běs"
+    },
+    {
+      "num": 25,
+      "row": 7,
+      "col": 7,
       "cells": 4,
-      "clue": "Glóbus"
+      "clue": "Rovněž (hovor.)"
     },
     {
       "num": 26,
       "row": 7,
-      "col": 6,
-      "cells": 5,
-      "clue": "Vrcholek"
-    },
-    {
-      "num": 27,
-      "row": 7,
-      "col": 7,
-      "cells": 4,
-      "clue": "Čili"
+      "col": 8,
+      "cells": 2,
+      "clue": "Kód Rakouska"
     },
     {
       "num": 28,
-      "row": 7,
-      "col": 8,
+      "row": 8,
+      "col": 5,
       "cells": 4,
-      "clue": "Potom"
+      "clue": "Pohánět"
     },
     {
-      "num": 31,
-      "row": 9,
-      "col": 0,
-      "cells": 3,
-      "clue": "Hlubinný otvor"
-    },
-    {
-      "num": 32,
+      "num": 30,
       "row": 9,
       "col": 4,
       "cells": 3,
-      "clue": "Násep"
+      "clue": "Venku"
     },
     {
-      "num": 33,
-      "row": 9,
-      "col": 5,
-      "cells": 3,
-      "clue": "Tedy (kniž.)"
+      "num": 32,
+      "row": 10,
+      "col": 3,
+      "cells": 2,
+      "clue": "Jutská země (kód)"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "J",
-      "E",
-      "N",
-      "#"
-    ],
-    [
-      "B",
-      "A",
+      "S",
       "R",
-      "A",
-      "Z"
-    ],
-    [
-      "O",
-      "K",
-      "O",
-      "L",
-      "I"
-    ],
-    [
-      "D",
-      "O",
-      "Z",
-      "I",
-      "T"
+      "U",
+      "B"
     ],
     [
       "#",
-      "Z",
+      "H",
+      "A",
+      "N",
+      "A"
+    ],
+    [
+      "P",
+      "O",
+      "D",
+      "A",
+      "T"
+    ],
+    [
+      "O",
+      "D",
       "E",
-      "T",
+      "V",
+      "#"
+    ],
+    [
+      "P",
+      "A",
+      "K",
+      "A",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Pouze, nic víc; také japonská měna"
+      "cells": 4,
+      "clue": "Stavení z vodorovně kladených kmenů"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Rozhodující zápas o postup"
+      "col": 1,
+      "cells": 4,
+      "clue": "Knižně potupa, hanba"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Prostředí kolem nějakého místa"
+      "clue": "Přinést a předat"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 5,
-      "clue": "Strávit zbytek života"
+      "cells": 4,
+      "clue": "Vše, co se obléká"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
-      "cells": 3,
-      "clue": "Pro tchána i tchyni manžel jejich dcery"
+      "col": 0,
+      "cells": 4,
+      "clue": "Jednoduchý stroj na zvedání břemen"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Knižně: a rovněž, a též"
+      "clue": "Souhlas dvou stran; mluvnický jev"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Rozrušování půdy vodou a větrem"
+      "clue": "Jedna vodorovná řada písmen"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Naplnit sklenici až po okraj"
+      "clue": "Vyčerpání po námaze"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Tečka; nebo jednotka skóre"
-    },
-    {
-      "num": 5,
-      "row": 1,
+      "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Být naživu"
+      "clue": "Pociťovat strach (~ se)"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Hudba z rádiových hitparád"
     }
   ]
 }

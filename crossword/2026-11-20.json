@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "S",
-      "P",
-      "O",
-      "J"
-    ],
-    [
-      "#",
-      "T",
-      "A",
-      "K",
-      "E"
-    ],
-    [
-      "K",
-      "A",
-      "N",
-      "O",
-      "N"
-    ],
-    [
-      "O",
-      "R",
-      "E",
-      "L",
+      "D",
+      "U",
+      "M",
       "#"
     ],
     [
-      "D",
-      "I",
-      "L",
+      "M",
       "O",
+      "Z",
+      "E",
+      "K"
+    ],
+    [
+      "O",
+      "P",
+      "E",
+      "R",
+      "A"
+    ],
+    [
+      "L",
+      "I",
+      "M",
+      "I",
+      "T"
+    ],
+    [
+      "#",
+      "S",
+      "I",
+      "T",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Místo, kde se dvě části stýkají; také autobus, který právě ujel"
+      "cells": 3,
+      "clue": "Stavba k bydlení; nebo obchodní ~"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Rovněž, taktéž"
+      "col": 0,
+      "cells": 5,
+      "clue": "Orgán myšlení"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Dělo z dob plachetnic"
+      "clue": "Zpívané jevištní dílo"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Dravec ve státním znaku"
+      "cells": 5,
+      "clue": "Nejzazší mez"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Výsledek tvůrčí práce"
+      "col": 1,
+      "cells": 3,
+      "clue": "Pletivo z nití; nebo internet"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Pokročilý věk"
+      "clue": "Psaní v obálce"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Plochý díl; také ovládací deska"
+      "clue": "Vymezená část země, teritorium"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Kolem dokola"
+      "clue": "Zjišťovat rozměr"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Pouze, nic víc; také japonská měna"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Šifra; posloupnost znaků k odemčení"
+      "clue": "Škůdce ve skříni"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Kdo vykonává popravu"
     }
   ]
 }

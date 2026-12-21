@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "K",
-      "V",
-      "E",
-      "T",
-      "#"
-    ],
-    [
-      "U",
-      "S",
-      "T",
-      "A",
-      "#"
-    ],
-    [
-      "S",
-      "T",
-      "A",
-      "L",
-      "E"
-    ],
-    [
       "#",
+      "M",
       "U",
+      "Z",
+      "#"
+    ],
+    [
       "P",
-      "I",
+      "O",
+      "Z",
+      "A",
       "R"
     ],
     [
-      "#",
-      "P",
-      "A",
+      "U",
+      "T",
+      "E",
       "R",
-      "A"
+      "Y"
+    ],
+    [
+      "L",
+      "I",
+      "M",
+      "I",
+      "T"
+    ],
+    [
+      "#",
+      "V",
+      "I",
+      "T",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 4,
-      "clue": "Barevná část rostliny"
+      "col": 1,
+      "cells": 3,
+      "clue": "Dospělý člověk, kterému se říká pán"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 4,
-      "clue": "Otvor s rty a zuby"
+      "cells": 5,
+      "clue": "Nekontrolovaný oheň"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Bez přestání"
+      "clue": "Druhý den týdne"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Nejzazší mez"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Netvor sající krev"
-    },
-    {
-      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 4,
-      "clue": "Vodní plyn nad hrncem"
+      "cells": 3,
+      "clue": "Splétat věnec z kvítí"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Jeden odlomený či oddělený díl"
+      "col": 1,
+      "cells": 5,
+      "clue": "Pohnutka; opakující se prvek"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Vejití; nebo poplatek za vpuštění"
+      "clue": "Vymezená část země, teritorium"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
+      "col": 3,
       "cells": 5,
-      "clue": "Úsek cesty nebo vývoje, fáze"
+      "clue": "Vydávat jasné světlo"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Nádobí, ze kterého se jí"
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Polovina (~ litru)"
     },
     {
-      "num": 7,
-      "row": 2,
+      "num": 5,
+      "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Dějinné období, epocha"
+      "clue": "Zarývat se do země jako krtek"
     }
   ]
 }

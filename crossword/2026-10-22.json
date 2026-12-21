@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "S",
+      "L",
+      "O",
+      "Z",
+      "E",
+      "#"
+    ],
+    [
+      "O",
       "R",
-      "S",
+      "E",
+      "L",
+      "#"
+    ],
+    [
+      "D",
+      "E",
+      "L",
+      "I",
       "T"
     ],
     [
       "#",
-      "K",
-      "O",
+      "C",
+      "E",
       "T",
-      "E"
+      "A"
     ],
     [
-      "K",
-      "A",
-      "M",
-      "E",
-      "N"
-    ],
-    [
-      "E",
-      "L",
-      "A",
-      "N",
-      "#"
-    ],
-    [
-      "R",
-      "A",
+      "#",
+      "H",
       "N",
       "A",
-      "#"
+      "T"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Chlupatý pokryv zvířete"
+      "clue": "Knižně postel; také divadelní box"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Mládě, které si hraje s klubkem"
+      "clue": "Dravec ve státním znaku"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Tvrdý kus horniny; spadl mi ze srdce"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Nadšený rozmach do práce"
+      "clue": "Rozčleňovat na části"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Poranění; také úder"
+      "clue": "Menší vojenská jednotka"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Nutit k pohybu vpřed"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Holý kamenný útvar; pevný jako ~"
+      "col": 0,
+      "cells": 3,
+      "clue": "Plavidlo; také hlavní prostor kostela"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Rozsáhlé prozaické dílo"
+      "clue": "Plod v tvrdé skořápce"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Svislá plocha místnosti; také lezecká"
+      "clue": "Barva listů a trávy; městská roste v parcích"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Ukazovací zájmeno rodu mužského (~ dům)"
+      "col": 3,
+      "cells": 5,
+      "clue": "Nejlepší vrstva ve svém oboru"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Nízká dřevina bez kmene"
+      "clue": "Měnit se z ledu ve vodu"
     }
   ]
 }

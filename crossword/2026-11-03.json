@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "P",
-      "U",
-      "S",
-      "T",
-      "#"
-    ],
-    [
-      "U",
-      "N",
-      "O",
-      "R",
-      "#"
-    ],
-    [
-      "L",
-      "E",
-      "K",
-      "A",
-      "R"
-    ],
-    [
       "#",
-      "S",
-      "O",
       "V",
+      "O",
+      "D",
       "A"
     ],
     [
       "#",
+      "C",
+      "L",
+      "E",
+      "N"
+    ],
+    [
+      "L",
+      "E",
       "T",
+      "N",
+      "I"
+    ],
+    [
+      "E",
       "L",
       "A",
-      "K"
+      "N",
+      "#"
+    ],
+    [
+      "Z",
+      "A",
+      "R",
+      "I",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Doba odříkání před Velikonocemi"
+      "clue": "Sloučenina vodíku a kyslíku"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Nejkratší měsíc"
+      "clue": "Ten, kdo patří do spolku"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Ten, kdo léčí pacienty"
+      "clue": "Patřící do nejteplejšího období"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Nadšený rozmach do práce"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Noční pták s velkýma očima"
-    },
-    {
-      "num": 9,
       "row": 4,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Síla na jednotku plochy"
+      "clue": "Devátý měsíc roku"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Polovina (~ litru)"
+      "col": 1,
+      "cells": 5,
+      "clue": "Hmyz, který dělá med"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Zvednout břemeno; odvléct člověka"
+      "clue": "Stůl v čele kostela"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
+      "col": 3,
       "cells": 5,
-      "clue": "Dravý pták; nebo česká tělovýchovná organizace"
+      "clue": "Vztahující se k jednomu dni"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Zelený porost louky"
-    },
-    {
-      "num": 7,
-      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Sladkovodní korýš; znamení zvěrokruhu"
+      "clue": "Zesilující zápor (~ ryba, ~ rak)"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Vědomá nepravda"
     }
   ]
 }

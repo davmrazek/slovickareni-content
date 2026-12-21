@@ -5,78 +5,78 @@
   "cols": 9,
   "grid": [
     [
-      "P",
+      "#",
+      "#",
+      "H",
       "O",
-      "K",
-      "O",
-      "J",
+      "N",
+      "#",
+      "D",
+      "A",
+      "V"
+    ],
+    [
       "#",
       "M",
-      "H",
-      "D"
-    ],
-    [
-      "O",
-      "S",
-      "O",
-      "B",
-      "A",
+      "E",
+      "N",
+      "E",
       "#",
       "A",
-      "L",
-      "E"
+      "D",
+      "A"
     ],
     [
-      "P",
-      "A",
-      "R",
-      "A",
-      "#",
-      "S",
       "T",
+      "A",
+      "K",
+      "E",
+      "#",
+      "P",
+      "L",
       "A",
       "N"
     ],
     [
-      "#",
-      "M",
-      "Y",
-      "#",
-      "#",
-      "V",
-      "A",
-      "S",
-      "#"
-    ],
-    [
-      "#",
       "E",
-      "T",
+      "L",
       "A",
-      "P",
-      "A",
+      "N",
       "#",
-      "#",
+      "O",
+      "S",
+      "M",
       "#"
     ],
     [
-      "P",
-      "L",
-      "O",
-      "D",
+      "N",
       "I",
       "T",
       "#",
-      "P",
-      "C"
+      "#",
+      "C",
+      "I",
+      "#",
+      "#"
     ],
     [
-      "T",
-      "Y",
-      "#",
-      "O",
-      "V",
+      "D",
+      "N",
       "E",
+      "S",
+      "N",
+      "I",
+      "#",
+      "Z",
+      "S"
+    ],
+    [
+      "R",
+      "A",
+      "#",
+      "P",
+      "A",
+      "T",
       "R",
       "I",
       "T"
@@ -84,362 +84,362 @@
     [
       "#",
       "#",
-      "#",
       "P",
       "O",
-      "K",
-      "U",
-      "S",
-      "#"
-    ],
-    [
-      "#",
-      "N",
-      "I",
-      "C",
       "#",
       "#",
-      "C",
-      "M",
-      "#"
-    ],
-    [
-      "M",
-      "O",
-      "R",
       "E",
-      "#",
-      "D",
-      "N",
-      "E",
-      "S"
-    ],
-    [
-      "A",
-      "H",
-      "A",
-      "#",
-      "R",
-      "U",
-      "I",
-      "N",
+      "V",
       "A"
     ],
     [
-      "J",
-      "A",
-      "K",
       "#",
-      "S",
-      "O",
+      "Z",
+      "A",
+      "L",
+      "#",
       "K",
+      "N",
+      "I",
+      "R"
+    ],
+    [
+      "D",
       "O",
-      "L"
+      "M",
+      "U",
+      "#",
+      "R",
+      "A",
+      "N",
+      "Y"
+    ],
+    [
+      "V",
+      "N",
+      "E",
+      "#",
+      "C",
+      "E",
+      "T",
+      "A",
+      "#"
+    ],
+    [
+      "D",
+      "A",
+      "T",
+      "#",
+      "D",
+      "V",
+      "A",
+      "#",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 5,
-      "clue": "Místnost"
+      "col": 2,
+      "cells": 3,
+      "clue": "Štvanice"
     },
     {
-      "num": 6,
+      "num": 4,
       "row": 0,
       "col": 6,
       "cells": 3,
-      "clue": "Tramvaje a autobusy (zkr.)"
+      "clue": "Zástup"
     },
     {
-      "num": 9,
+      "num": 7,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Jedinec"
+      "col": 1,
+      "cells": 4,
+      "clue": "Míň"
     },
     {
-      "num": 10,
+      "num": 8,
       "row": 1,
       "col": 6,
       "cells": 3,
-      "clue": "Pivo svrchně kvašené"
+      "clue": "Programovací jazyk"
     },
     {
-      "num": 11,
+      "num": 9,
       "row": 2,
       "col": 0,
       "cells": 4,
-      "clue": "Horká mlha"
+      "clue": "Též"
     },
     {
-      "num": 12,
+      "num": 10,
       "row": 2,
       "col": 5,
       "cells": 4,
-      "clue": "Plachtový přístřešek"
+      "clue": "Projekt"
     },
     {
-      "num": 13,
+      "num": 11,
       "row": 3,
-      "col": 1,
-      "cells": 2,
-      "clue": "Zájmeno 1. osoby mn. č."
+      "col": 0,
+      "cells": 4,
+      "clue": "Zápal"
     },
     {
-      "num": 14,
+      "num": 12,
       "row": 3,
       "col": 5,
       "cells": 3,
-      "clue": "Přivlastňovací zájmeno (vy)"
+      "clue": "Počet nohou pavouka"
+    },
+    {
+      "num": 13,
+      "row": 4,
+      "col": 0,
+      "cells": 3,
+      "clue": "Vlákno příběhu"
+    },
+    {
+      "num": 14,
+      "row": 4,
+      "col": 5,
+      "cells": 2,
+      "clue": "Vylučovací spojka"
     },
     {
       "num": 15,
-      "row": 4,
-      "col": 1,
-      "cells": 5,
-      "clue": "Fáze"
+      "row": 5,
+      "col": 0,
+      "cells": 6,
+      "clue": "Současný"
     },
     {
       "num": 18,
       "row": 5,
-      "col": 0,
-      "cells": 6,
-      "clue": "Rodit"
-    },
-    {
-      "num": 19,
-      "row": 5,
       "col": 7,
       "cells": 2,
-      "clue": "Osobní počítač (zkr.)"
+      "clue": "Škola pro děti (zkr.)"
+    },
+    {
+      "num": 20,
+      "row": 6,
+      "col": 0,
+      "cells": 2,
+      "clue": "Egyptský bůh slunce"
     },
     {
       "num": 21,
       "row": 6,
-      "col": 0,
-      "cells": 2,
-      "clue": "Zájmeno 2. osoby"
-    },
-    {
-      "num": 22,
-      "row": 6,
       "col": 3,
       "cells": 6,
-      "clue": "Validovat"
+      "clue": "Přináležet"
+    },
+    {
+      "num": 23,
+      "row": 7,
+      "col": 2,
+      "cells": 2,
+      "clue": "Poté"
     },
     {
       "num": 24,
       "row": 7,
-      "col": 3,
-      "cells": 5,
-      "clue": "Experiment"
+      "col": 6,
+      "cells": 3,
+      "clue": "Adamova družka"
     },
     {
       "num": 25,
       "row": 8,
       "col": 1,
       "cells": 3,
-      "clue": "Nula"
+      "clue": "Smutek"
+    },
+    {
+      "num": 26,
+      "row": 8,
+      "col": 5,
+      "cells": 4,
+      "clue": "Ozdoba horního rtu"
     },
     {
       "num": 27,
-      "row": 8,
-      "col": 6,
-      "cells": 2,
-      "clue": "Délková jednotka (zn.)"
+      "row": 9,
+      "col": 0,
+      "cells": 4,
+      "clue": "K sobě do bytu"
     },
     {
       "num": 28,
       "row": 9,
-      "col": 0,
+      "col": 5,
       "cells": 4,
-      "clue": "Pontus (lat.)"
+      "clue": "Časný"
     },
     {
       "num": 29,
-      "row": 9,
-      "col": 5,
+      "row": 10,
+      "col": 0,
+      "cells": 3,
+      "clue": "Mimo"
+    },
+    {
+      "num": 30,
+      "row": 10,
+      "col": 4,
       "cells": 4,
-      "clue": "V tento den"
+      "clue": "Vojenský útvar"
     },
     {
       "num": 31,
-      "row": 10,
+      "row": 11,
       "col": 0,
       "cells": 3,
-      "clue": "Heuréka (citosl.)"
+      "clue": "Věnovat"
     },
     {
       "num": 32,
-      "row": 10,
-      "col": 4,
-      "cells": 5,
-      "clue": "Troska"
-    },
-    {
-      "num": 33,
       "row": 11,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Tibetský tur"
-    },
-    {
-      "num": 34,
-      "row": 11,
-      "col": 4,
-      "cells": 5,
-      "clue": "Tyršova jednota"
+      "clue": "Dvojka"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Pravoslavný kněz"
+      "col": 2,
+      "cells": 6,
+      "clue": "Řecká bohyně"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
-      "cells": 7,
-      "clue": "Opuštěný"
+      "col": 3,
+      "cells": 4,
+      "clue": "Ten tamhle"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
-      "cells": 6,
-      "clue": "Řečiště"
+      "col": 4,
+      "cells": 2,
+      "clue": "Chem. zn. neonu"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 3,
-      "cells": 3,
-      "clue": "Jeden i druhý"
+      "col": 6,
+      "cells": 5,
+      "clue": "Příští"
     },
     {
       "num": 5,
       "row": 0,
-      "col": 4,
-      "cells": 2,
-      "clue": "Zájmeno 1. osoby"
+      "col": 7,
+      "cells": 4,
+      "clue": "Prvočlověk"
     },
     {
       "num": 6,
       "row": 0,
-      "col": 6,
-      "cells": 4,
-      "clue": "Mentolová bylina"
+      "col": 8,
+      "cells": 3,
+      "clue": "Dodávka"
     },
     {
       "num": 7,
-      "row": 0,
-      "col": 7,
-      "cells": 4,
-      "clue": "Vokál"
+      "row": 1,
+      "col": 1,
+      "cells": 6,
+      "clue": "Červená bobule"
     },
     {
-      "num": 8,
-      "row": 0,
-      "col": 8,
-      "cells": 3,
-      "clue": "Opak noci"
+      "num": 9,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Výběrové řízení"
     },
     {
-      "num": 12,
+      "num": 10,
       "row": 2,
       "col": 5,
-      "cells": 6,
-      "clue": "Den volna"
+      "cells": 5,
+      "clue": "Cit"
     },
     {
       "num": 16,
-      "row": 4,
+      "row": 5,
       "col": 3,
-      "cells": 6,
-      "clue": "Přijetí za vlastní"
+      "cells": 5,
+      "clue": "Dohromady"
     },
     {
       "num": 17,
-      "row": 4,
+      "row": 5,
       "col": 4,
-      "cells": 4,
-      "clue": "Plzeňské zlato"
+      "cells": 2,
+      "clue": "Předložka s 6. pádem"
     },
     {
       "num": 18,
       "row": 5,
-      "col": 0,
-      "cells": 2,
-      "clue": "Kód Portugalska"
+      "col": 7,
+      "cells": 6,
+      "clue": "Výživná látka"
     },
     {
       "num": 19,
       "row": 5,
-      "col": 7,
-      "cells": 7,
-      "clue": "Hláska"
-    },
-    {
-      "num": 20,
-      "row": 5,
       "col": 8,
-      "cells": 2,
-      "clue": "Česká televize (zkr.)"
+      "cells": 5,
+      "clue": "Letitý"
     },
     {
-      "num": 23,
+      "num": 22,
       "row": 6,
       "col": 6,
       "cells": 6,
-      "clue": "Utěrka"
+      "clue": "Znovuzrozená (ženské jméno)"
+    },
+    {
+      "num": 23,
+      "row": 7,
+      "col": 2,
+      "cells": 5,
+      "clue": "Vzpomínky"
     },
     {
       "num": 25,
       "row": 8,
       "col": 1,
       "cells": 4,
-      "clue": "Pracka"
+      "clue": "Pásmo"
     },
     {
       "num": 26,
       "row": 8,
-      "col": 2,
+      "col": 5,
       "cells": 4,
-      "clue": "Stát s Bagdádem"
+      "clue": "Rod (přen.)"
     },
     {
-      "num": 28,
+      "num": 27,
       "row": 9,
       "col": 0,
       "cells": 3,
-      "clue": "Máchova báseň"
-    },
-    {
-      "num": 29,
-      "row": 9,
-      "col": 5,
-      "cells": 3,
-      "clue": "Dvojice hudebníků"
+      "clue": "Nosič filmu (zkr.)"
     },
     {
       "num": 30,
-      "row": 9,
-      "col": 8,
-      "cells": 3,
-      "clue": "Taneční místnost"
-    },
-    {
-      "num": 32,
       "row": 10,
       "col": 4,
       "cells": 2,
-      "clue": "Kód Srbska"
+      "clue": "Kompaktní disk"
     }
   ]
 }

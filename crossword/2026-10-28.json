@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "P",
-      "L",
-      "O",
-      "T"
-    ],
-    [
-      "#",
-      "R",
-      "E",
-      "P",
-      "A"
-    ],
-    [
-      "P",
+      "Z",
       "A",
-      "T",
-      "E",
-      "K"
+      "D",
+      "A",
+      "#"
     ],
     [
       "U",
-      "V",
-      "E",
+      "K",
+      "O",
       "R",
       "#"
     ],
     [
       "B",
       "O",
-      "T",
+      "L",
+      "E",
+      "T"
+    ],
+    [
+      "#",
+      "R",
       "A",
-      "#"
+      "N",
+      "A"
+    ],
+    [
+      "#",
+      "D",
+      "R",
+      "A",
+      "K"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Ohrazení pozemku"
+      "clue": "Zadní strana trupu"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Kořenová zelenina, ze které se vaří cukr"
+      "clue": "Na újmu (na ~ kvality)"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Poslední pracovní den"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Půjčka od banky"
+      "clue": "Působit bolest"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Obuv na nohu"
+      "clue": "Poranění; také úder"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Bájný okřídlený plaz; také hračka na provázku"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Soubor zákonů; nárok"
+      "col": 0,
+      "cells": 3,
+      "clue": "Nástroj ke kousání v ústech"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Pohybovat se vzduchem"
+      "clue": "Souzvuk více tónů"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Zpívané jevištní dílo"
+      "clue": "Americká měna"
     },
     {
       "num": 4,
       "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Kruhové jeviště pro zápasy a představení"
+    },
+    {
+      "num": 7,
+      "row": 2,
       "col": 4,
       "cells": 3,
       "clue": "Tímto způsobem"
-    },
-    {
-      "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 3,
-      "clue": "Anglická hospoda"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "R",
-      "O",
-      "K",
-      "#"
-    ],
-    [
-      "K",
-      "A",
-      "B",
-      "A",
-      "T"
-    ],
-    [
       "E",
-      "M",
-      "I",
       "S",
-      "E"
-    ],
-    [
-      "Z",
       "E",
-      "L",
-      "E",
-      "N"
+      "J"
     ],
     [
       "#",
-      "C",
-      "I",
+      "T",
+      "E",
       "L",
+      "E"
+    ],
+    [
+      "R",
+      "A",
+      "D",
+      "I",
+      "T"
+    ],
+    [
+      "O",
+      "P",
+      "E",
+      "T",
+      "#"
+    ],
+    [
+      "D",
+      "A",
+      "T",
+      "A",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Období dvanácti měsíců; nový vítá ohňostroj"
+      "cells": 4,
+      "clue": "Volná úvaha na papíře"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Svrchní zimní oděv; také kapela z Teplic"
+      "col": 1,
+      "cells": 4,
+      "clue": "Mládě krávy"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
+      "clue": "Dávat doporučení"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 5,
-      "clue": "Barva listů a trávy; městská roste v parcích"
+      "cells": 4,
+      "clue": "Znovu, podruhé"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
-      "cells": 3,
-      "clue": "Místo, kam směřuje cesta; meta"
+      "col": 0,
+      "cells": 4,
+      "clue": "Uložené údaje"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Vymezení rozsahu; v jakém ~i se to odehrává"
+      "clue": "Úsek cesty nebo vývoje, fáze"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Pšenice, žito a podobné plodiny"
+      "clue": "Spočívat na židli"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Štěkavý průvodce nachlazení"
+      "clue": "Nejlepší vrstva ve svém oboru"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Vyjadřuje přání: ~ by to byla pravda"
-    },
-    {
-      "num": 5,
-      "row": 1,
+      "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Ukazovací zájmeno rodu mužského (~ dům)"
+      "clue": "Pohybovat se dopravním prostředkem"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Příbuzenská linie; také mluvnická kategorie"
     }
   ]
 }

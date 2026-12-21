@@ -5,35 +5,35 @@
   "grid": [
     [
       "#",
-      "P",
-      "O",
+      "T",
+      "E",
       "D",
       "#"
     ],
     [
-      "K",
+      "P",
+      "A",
+      "T",
+      "E",
+      "R"
+    ],
+    [
       "O",
+      "B",
+      "A",
+      "V",
+      "A"
+    ],
+    [
+      "P",
+      "A",
       "P",
       "E",
-      "C"
-    ],
-    [
-      "O",
-      "K",
-      "O",
-      "L",
-      "O"
-    ],
-    [
-      "D",
-      "U",
-      "R",
-      "A",
       "Z"
     ],
     [
       "#",
-      "S",
+      "K",
       "A",
       "T",
       "#"
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Předložka označující nižší polohu"
+      "clue": "V tomto okamžiku"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Vyvýšenina v krajině"
+      "clue": "Kostěný sloup zad"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Kolem dokola"
+      "clue": "Strach z budoucího"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Kladený význam"
+      "clue": "Hlava katolické církve"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Knižně oděv, roucho"
+      "clue": "Kdo vykonává popravu"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Zkouška, experiment"
+      "clue": "Rostlina, ze které se vyrábějí cigarety"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Ten, o koho se lze opřít"
+      "clue": "Úsek cesty nebo vývoje, fáze"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vykonávat činnost"
+      "clue": "Číslo před desítkou"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Šifra; posloupnost znaků k odemčení"
+      "clue": "Hudba z rádiových hitparád"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Vztažné zájmeno: řekl to nahlas, ~ nikdo nečekal"
+      "clue": "Svérázná povaha kraje nebo stavby"
     }
   ]
 }

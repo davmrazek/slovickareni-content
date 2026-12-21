@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "S",
-      "P",
-      "O",
-      "J"
-    ],
-    [
-      "#",
-      "T",
-      "A",
-      "K",
-      "E"
-    ],
-    [
-      "K",
-      "A",
-      "N",
-      "O",
-      "N"
-    ],
-    [
-      "O",
-      "R",
-      "E",
-      "L",
+      "M",
+      "U",
+      "J",
       "#"
     ],
     [
-      "P",
-      "I",
-      "V",
+      "K",
       "O",
+      "M",
+      "I",
+      "N"
+    ],
+    [
+      "U",
+      "C",
+      "E",
+      "N",
+      "I"
+    ],
+    [
+      "S",
+      "A",
+      "L",
+      "A",
+      "T"
+    ],
+    [
+      "#",
+      "L",
+      "Y",
+      "K",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Místo, kde se dvě části stýkají; také autobus, který právě ujel"
+      "cells": 3,
+      "clue": "Přivlastňovací zájmeno první osoby"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Rovněž, taktéž"
+      "col": 0,
+      "cells": 5,
+      "clue": "Odvádí kouř nad střechu"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Dělo z dob plachetnic"
+      "clue": "Osvojování znalostí"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Dravec ve státním znaku"
+      "cells": 5,
+      "clue": "Mísa nakrájené zeleniny"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Nápoj z chmele a sladu"
+      "col": 1,
+      "cells": 3,
+      "clue": "Vodivá pletiva pod kůrou stromů (2. pád mn. č.)"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Pokročilý věk"
+      "clue": "Bažina, mokřad"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Nádoba na smažení"
+      "clue": "Vyrobený, ne přírodní"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Kolem dokola"
+      "clue": "Jiným způsobem, odlišně"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Pouze, nic víc; také japonská měna"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Úder nohou, např. do míče"
+      "clue": "Jeden odlomený či oddělený díl"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Tenké vlákno na šití; také ~ příběhu"
     }
   ]
 }

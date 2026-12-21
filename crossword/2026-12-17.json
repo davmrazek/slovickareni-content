@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "C",
-      "O",
-      "Z",
+      "D",
+      "E",
+      "N",
       "#"
     ],
     [
-      "L",
-      "I",
-      "S",
-      "I",
-      "T"
-    ],
-    [
-      "O",
-      "S",
-      "T",
-      "R",
-      "E"
-    ],
-    [
-      "G",
+      "B",
       "A",
       "R",
       "A",
       "Z"
     ],
     [
+      "O",
+      "V",
+      "O",
+      "C",
+      "E"
+    ],
+    [
+      "B",
+      "A",
+      "Z",
+      "E",
+      "N"
+    ],
+    [
       "#",
-      "R",
-      "Y",
       "T",
+      "E",
+      "Z",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Vztažné zájmeno: řekl to nahlas, ~ nikdo nečekal"
+      "clue": "Doba mezi dvěma nocemi, 24 hodin"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Být odlišný"
+      "clue": "Rozhodující zápas o postup"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Prudce a rázně"
+      "clue": "Sladké plody stromů"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Přístřešek pro auto"
+      "clue": "Nádrž na plavání"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Zarývat se do země jako krtek"
+      "clue": "Knižně: také"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Panovník říše"
+      "clue": "Poskytovat, věnovat"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Dobře řezající; také pálivý"
+      "clue": "Rozrušování půdy vodou a větrem"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Upřeně a udiveně hledět"
+      "clue": "A potom, a nato"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Záznam událostí v počítači"
+      "clue": "Luštěnina; také závodní sáně řítící se ledovým korytem"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Knižně: také"
+      "clue": "Buddhistický směr meditace"
     }
   ]
 }

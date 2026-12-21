@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "K",
-      "O",
-      "L",
-      "O",
-      "#"
-    ],
-    [
+      "#",
       "U",
-      "T",
-      "E",
-      "S",
-      "#"
-    ],
-    [
-      "N",
-      "I",
-      "K",
-      "A",
-      "M"
+      "V",
+      "O",
+      "D"
     ],
     [
       "#",
-      "S",
-      "A",
-      "D",
+      "L",
+      "I",
+      "P",
       "A"
     ],
     [
-      "#",
-      "K",
       "R",
+      "O",
+      "D",
+      "I",
+      "T"
+    ],
+    [
+      "U",
+      "H",
+      "E",
+      "L",
+      "#"
+    ],
+    [
+      "S",
       "A",
-      "J"
+      "T",
+      "Y",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Otáčivá součást vozu; také jízdní stroj"
+      "clue": "Začátek knihy či proslovu"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Strmá skalní stěna nad mořem"
+      "clue": "Národní strom Čechů"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Na žádné místo"
+      "clue": "Přivádět na svět"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Rozevření dvou přímek"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Souprava věcí k sobě"
-    },
-    {
-      "num": 9,
       "row": 4,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Územní celek s hejtmanem"
+      "clue": "Dámský oděv jednodílný"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Domácí kopytník tažný a jezdecký"
+      "col": 1,
+      "cells": 5,
+      "clue": "Zadání k řešení; nebo role"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Stopa prstu na sklenici"
+      "clue": "Vnímat očima"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
+      "col": 3,
       "cells": 5,
-      "clue": "Ten, kdo léčí pacienty"
+      "clue": "Pod vlivem alkoholu"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Malé sídlo, obvykle rekreační"
-    },
-    {
-      "num": 7,
-      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Pátý měsíc v roce; lásky čas"
+      "clue": "Poskytnout, věnovat"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Obyvatel největší země světa"
     }
   ]
 }

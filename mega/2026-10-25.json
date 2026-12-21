@@ -5,462 +5,413 @@
   "cols": 9,
   "grid": [
     [
-      "T",
-      "I",
-      "H",
-      "A",
       "#",
-      "#",
-      "K",
-      "U",
-      "N"
-    ],
-    [
-      "I",
-      "V",
-      "A",
-      "N",
       "#",
       "D",
-      "A",
-      "L",
-      "E"
-    ],
-    [
-      "P",
       "O",
-      "#",
-      "G",
-      "R",
+      "L",
       "A",
-      "F",
+      "R",
       "#",
       "#"
     ],
     [
       "#",
-      "#",
+      "R",
+      "E",
+      "T",
+      "E",
+      "Z",
+      "E",
       "C",
-      "L",
-      "O",
-      "V",
-      "E",
-      "K",
       "#"
     ],
     [
-      "B",
-      "U",
-      "T",
-      "I",
-      "K",
-      "#",
-      "#",
-      "O",
-      "N"
-    ],
-    [
-      "A",
-      "S",
-      "I",
-      "E",
-      "#",
-      "#",
-      "K",
-      "D",
-      "E"
-    ],
-    [
-      "B",
-      "I",
-      "T",
-      "#",
-      "#",
       "P",
-      "R",
-      "A",
-      "H"
-    ],
-    [
-      "A",
-      "L",
-      "#",
-      "#",
-      "B",
-      "R",
       "A",
       "N",
+      "A",
+      "K",
+      "#",
+      "Z",
+      "A",
+      "K"
+    ],
+    [
+      "O",
+      "N",
+      "I",
+      "#",
+      "#",
+      "L",
+      "I",
+      "P",
       "A"
     ],
     [
+      "D",
+      "O",
       "#",
-      "I",
-      "Z",
-      "R",
+      "U",
+      "N",
       "A",
+      "S",
       "E",
-      "L",
+      "T"
+    ],
+    [
       "#",
+      "#",
+      "S",
+      "N",
+      "I",
+      "M",
+      "E",
+      "K",
+      "#"
+    ],
+    [
+      "#",
+      "O",
+      "T",
+      "A",
+      "K",
+      "A",
+      "R",
+      "#",
+      "#"
+    ],
+    [
+      "S",
+      "T",
+      "A",
+      "V",
+      "E",
+      "T",
+      "#",
+      "P",
+      "A"
+    ],
+    [
+      "U",
+      "R",
+      "N",
+      "A",
+      "#",
+      "#",
+      "L",
+      "A",
+      "K"
+    ],
+    [
+      "T",
+      "O",
+      "K",
+      "#",
+      "S",
+      "P",
+      "O",
+      "R",
+      "T"
+    ],
+    [
+      "#",
+      "K",
+      "O",
+      "N",
+      "T",
+      "A",
+      "K",
+      "T",
       "#"
     ],
     [
       "#",
       "#",
-      "M",
-      "A",
-      "R",
-      "S",
-      "#",
-      "M",
-      "L"
-    ],
-    [
-      "H",
-      "N",
-      "E",
-      "D",
-      "#",
-      "T",
-      "I",
-      "S",
-      "E"
-    ],
-    [
-      "M",
-      "I",
-      "T",
-      "#",
-      "#",
+      "V",
+      "L",
       "O",
-      "T",
-      "E",
-      "C"
+      "N",
+      "I",
+      "#",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 4,
-      "clue": "Břemeno"
+      "col": 2,
+      "cells": 5,
+      "clue": "Zelenáč (slang.)"
     },
     {
-      "num": 5,
-      "row": 0,
-      "col": 6,
-      "cells": 3,
-      "clue": "Oř"
+      "num": 6,
+      "row": 1,
+      "col": 1,
+      "cells": 7,
+      "clue": "Sled znaků"
     },
     {
       "num": 8,
-      "row": 1,
+      "row": 2,
       "col": 0,
-      "cells": 4,
-      "clue": "Lendl křestním jménem"
+      "cells": 5,
+      "clue": "Štamprle"
     },
     {
       "num": 9,
-      "row": 1,
-      "col": 5,
-      "cells": 4,
-      "clue": "Dál"
-    },
-    {
-      "num": 10,
       "row": 2,
-      "col": 0,
-      "cells": 2,
-      "clue": "Poté"
+      "col": 6,
+      "cells": 3,
+      "clue": "Školák"
     },
     {
       "num": 11,
-      "row": 2,
-      "col": 3,
+      "row": 3,
+      "col": 0,
+      "cells": 3,
+      "clue": "Zájmeno 3. osoby mn. č."
+    },
+    {
+      "num": 12,
+      "row": 3,
+      "col": 5,
       "cells": 4,
-      "clue": "Hrabě (něm.)"
+      "clue": "Národní strom"
     },
     {
       "num": 13,
-      "row": 3,
-      "col": 2,
-      "cells": 6,
-      "clue": "Tvor"
-    },
-    {
-      "num": 15,
       "row": 4,
       "col": 0,
-      "cells": 5,
-      "clue": "Módní obchůdek"
+      "cells": 2,
+      "clue": "Předložka směru"
+    },
+    {
+      "num": 14,
+      "row": 4,
+      "col": 3,
+      "cells": 6,
+      "clue": "Odvléci"
+    },
+    {
+      "num": 16,
+      "row": 5,
+      "col": 2,
+      "cells": 6,
+      "clue": "Fotografie"
     },
     {
       "num": 17,
-      "row": 4,
-      "col": 7,
-      "cells": 2,
-      "clue": "Zájmeno 3. osoby"
+      "row": 6,
+      "col": 1,
+      "cells": 6,
+      "clue": "Přemyslovské jméno"
+    },
+    {
+      "num": 18,
+      "row": 7,
+      "col": 0,
+      "cells": 6,
+      "clue": "Budovat"
     },
     {
       "num": 19,
-      "row": 5,
-      "col": 0,
-      "cells": 4,
-      "clue": "Největší světadíl"
-    },
-    {
-      "num": 20,
-      "row": 5,
-      "col": 6,
-      "cells": 3,
-      "clue": "Na kterém místě"
+      "row": 7,
+      "col": 7,
+      "cells": 2,
+      "clue": "Dětské sbohem"
     },
     {
       "num": 21,
-      "row": 6,
+      "row": 8,
       "col": 0,
-      "cells": 3,
-      "clue": "Tlouct"
+      "cells": 4,
+      "clue": "Nádoba na popel"
     },
     {
       "num": 22,
-      "row": 6,
-      "col": 5,
-      "cells": 4,
-      "clue": "Vchod"
+      "row": 8,
+      "col": 6,
+      "cells": 3,
+      "clue": "Nátěr"
     },
     {
       "num": 23,
-      "row": 7,
+      "row": 9,
       "col": 0,
-      "cells": 2,
-      "clue": "Chem. zn. hliníku"
+      "cells": 3,
+      "clue": "Proud"
     },
     {
       "num": 24,
-      "row": 7,
+      "row": 9,
       "col": 4,
       "cells": 5,
-      "clue": "Portál"
+      "clue": "Tělovýchova"
     },
     {
-      "num": 25,
-      "row": 8,
+      "num": 26,
+      "row": 10,
       "col": 1,
-      "cells": 6,
-      "clue": "Jákobovo jméno"
+      "cells": 7,
+      "clue": "Styk"
     },
     {
       "num": 28,
-      "row": 9,
+      "row": 11,
       "col": 2,
-      "cells": 4,
-      "clue": "Bůh války"
-    },
-    {
-      "num": 29,
-      "row": 9,
-      "col": 7,
-      "cells": 2,
-      "clue": "Mililitr (zn.)"
-    },
-    {
-      "num": 31,
-      "row": 10,
-      "col": 0,
-      "cells": 4,
-      "clue": "Vzápětí"
-    },
-    {
-      "num": 33,
-      "row": 10,
-      "col": 5,
-      "cells": 4,
-      "clue": "Potichu"
-    },
-    {
-      "num": 35,
-      "row": 11,
-      "col": 0,
-      "cells": 3,
-      "clue": "Držet"
-    },
-    {
-      "num": 36,
-      "row": 11,
-      "col": 5,
-      "cells": 4,
-      "clue": "Páter"
+      "cells": 5,
+      "clue": "Minulého roku"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Rada"
+      "col": 2,
+      "cells": 4,
+      "clue": "Události"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 3,
       "cells": 3,
-      "clue": "Jahelka křestním jménem"
+      "clue": "Šik křestním jménem"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
-      "cells": 2,
-      "clue": "Hektar (zn.)"
+      "col": 4,
+      "cells": 3,
+      "clue": "Medikament"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 3,
-      "cells": 6,
-      "clue": "Albion"
+      "col": 5,
+      "cells": 2,
+      "clue": "Teprve"
     },
     {
       "num": 5,
       "row": 0,
       "col": 6,
-      "cells": 4,
-      "clue": "Turek"
+      "cells": 7,
+      "clue": "Inscenátor"
     },
     {
       "num": 6,
-      "row": 0,
-      "col": 7,
-      "cells": 2,
-      "clue": "Brť"
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Úsvit"
     },
     {
       "num": 7,
-      "row": 0,
-      "col": 8,
-      "cells": 2,
-      "clue": "Chem. zn. neonu"
+      "row": 1,
+      "col": 7,
+      "cells": 5,
+      "clue": "Autor R.U.R."
     },
     {
-      "num": 9,
-      "row": 1,
-      "col": 5,
+      "num": 8,
+      "row": 2,
+      "col": 0,
       "cells": 3,
-      "clue": "Zástup"
+      "clue": "Níže než"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 8,
+      "cells": 3,
+      "clue": "Popravčí"
     },
     {
       "num": 12,
-      "row": 2,
-      "col": 4,
-      "cells": 3,
-      "clue": "Léto (zast.)"
-    },
-    {
-      "num": 13,
       "row": 3,
-      "col": 2,
-      "cells": 4,
-      "clue": "Vážit si"
+      "col": 5,
+      "cells": 5,
+      "clue": "Drtit"
     },
     {
       "num": 14,
-      "row": 3,
-      "col": 7,
+      "row": 4,
+      "col": 3,
       "cells": 5,
-      "clue": "Město Malé mořské víly"
+      "clue": "Malátnost"
     },
     {
       "num": 15,
       "row": 4,
-      "col": 0,
+      "col": 4,
       "cells": 4,
-      "clue": "Stařena"
+      "clue": "Řecká bohyně vítězství"
     },
     {
       "num": 16,
-      "row": 4,
+      "row": 5,
+      "col": 2,
+      "cells": 7,
+      "clue": "Obec v okrese Domažlice"
+    },
+    {
+      "num": 17,
+      "row": 6,
       "col": 1,
       "cells": 5,
-      "clue": "Snaha"
+      "clue": "Nevolník"
     },
     {
       "num": 18,
-      "row": 4,
-      "col": 8,
+      "row": 7,
+      "col": 0,
+      "cells": 3,
+      "clue": "Kamení pod skálou"
+    },
+    {
+      "num": 19,
+      "row": 7,
+      "col": 7,
       "cells": 4,
-      "clue": "Láska"
+      "clue": "Notový hlas nástroje"
     },
     {
       "num": 20,
-      "row": 5,
-      "col": 6,
-      "cells": 4,
-      "clue": "Monarcha"
+      "row": 7,
+      "col": 8,
+      "cells": 3,
+      "clue": "Dějství"
     },
     {
       "num": 22,
-      "row": 6,
-      "col": 5,
-      "cells": 6,
-      "clue": "Leč"
+      "row": 8,
+      "col": 6,
+      "cells": 4,
+      "clue": "Severský bůh lsti"
     },
     {
       "num": 24,
-      "row": 7,
+      "row": 9,
       "col": 4,
       "cells": 3,
-      "clue": "Jednotka tlaku"
+      "clue": "Počet haléřů v koruně"
     },
     {
-      "num": 26,
-      "row": 8,
-      "col": 2,
-      "cells": 4,
-      "clue": "Spleť"
+      "num": 25,
+      "row": 9,
+      "col": 5,
+      "cells": 3,
+      "clue": "Řecký bůh stád"
     },
     {
       "num": 27,
-      "row": 8,
+      "row": 10,
       "col": 3,
-      "cells": 3,
-      "clue": "Řeholní společenství"
-    },
-    {
-      "num": 29,
-      "row": 9,
-      "col": 7,
-      "cells": 3,
-      "clue": "Bohoslužba"
-    },
-    {
-      "num": 30,
-      "row": 9,
-      "col": 8,
-      "cells": 3,
-      "clue": "Nýbrž (kniž.)"
-    },
-    {
-      "num": 31,
-      "row": 10,
-      "col": 0,
       "cells": 2,
-      "clue": "Nu"
-    },
-    {
-      "num": 32,
-      "row": 10,
-      "col": 1,
-      "cells": 2,
-      "clue": "Chem. zn. niklu"
-    },
-    {
-      "num": 34,
-      "row": 10,
-      "col": 6,
-      "cells": 2,
-      "clue": "Kód Itálie"
+      "clue": "Kód Nizozemska"
     }
   ]
 }

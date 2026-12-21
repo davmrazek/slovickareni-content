@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "M",
-      "U",
-      "J",
+      "R",
+      "O",
+      "K",
       "#"
     ],
     [
-      "K",
-      "O",
-      "M",
-      "I",
-      "N"
-    ],
-    [
-      "U",
-      "C",
-      "E",
-      "N",
-      "I"
-    ],
-    [
-      "S",
-      "A",
       "L",
+      "A",
+      "K",
       "A",
       "T"
     ],
     [
-      "#",
+      "E",
+      "M",
+      "O",
+      "C",
+      "E"
+    ],
+    [
+      "Z",
+      "E",
       "L",
-      "Y",
-      "K",
+      "E",
+      "N"
+    ],
+    [
+      "#",
+      "C",
+      "I",
+      "T",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Přivlastňovací zájmeno první osoby"
+      "clue": "Období dvanácti měsíců; nový vítá ohňostroj"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Odvádí kouř nad střechu"
+      "clue": "Vábit k sobě"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Osvojování znalostí"
+      "clue": "Cit, silné hnutí mysli"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Mísa nakrájené zeleniny"
+      "clue": "Barva listů a trávy; městská roste v parcích"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Vodivá pletiva pod kůrou stromů (2. pád mn. č.)"
+      "clue": "Emoce; nebo schopnost vnímat"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Bažina, mokřad"
+      "clue": "Vymezení rozsahu; v jakém ~i se to odehrává"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Vyrobený, ne přírodní"
+      "clue": "Prostředí kolem nějakého místa"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Jiným způsobem, odlišně"
+      "clue": "Porážet stromy"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Jeden odlomený či oddělený díl"
+      "clue": "Vědomá nepravda"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Tenké vlákno na šití; také ~ příběhu"
+      "clue": "Ukazovací zájmeno rodu mužského (~ dům)"
     }
   ]
 }

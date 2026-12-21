@@ -4,39 +4,39 @@
   "size": 5,
   "grid": [
     [
-      "L",
-      "O",
-      "Z",
-      "E",
-      "#"
-    ],
-    [
-      "O",
-      "R",
-      "E",
-      "L",
-      "#"
-    ],
-    [
-      "D",
-      "E",
-      "L",
-      "I",
-      "T"
-    ],
-    [
-      "#",
-      "C",
+      "K",
+      "V",
       "E",
       "T",
-      "A"
+      "#"
+    ],
+    [
+      "U",
+      "S",
+      "T",
+      "A",
+      "#"
+    ],
+    [
+      "S",
+      "T",
+      "A",
+      "L",
+      "E"
     ],
     [
       "#",
-      "H",
-      "N",
+      "U",
+      "P",
+      "I",
+      "R"
+    ],
+    [
+      "#",
+      "P",
       "A",
-      "T"
+      "R",
+      "A"
     ]
   ],
   "across": [
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Knižně postel; také divadelní box"
+      "clue": "Barevná část rostliny"
     },
     {
       "num": 5,
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Dravec ve státním znaku"
+      "clue": "Otvor s rty a zuby"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Rozčleňovat na části"
+      "clue": "Bez přestání"
     },
     {
       "num": 8,
       "row": 3,
       "col": 1,
       "cells": 4,
-      "clue": "Menší vojenská jednotka"
+      "clue": "Netvor sající krev"
     },
     {
       "num": 9,
       "row": 4,
       "col": 1,
       "cells": 4,
-      "clue": "Nutit k pohybu vpřed"
+      "clue": "Vodní plyn nad hrncem"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 0,
       "cells": 3,
-      "clue": "Plavidlo; také hlavní prostor kostela"
+      "clue": "Jeden odlomený či oddělený díl"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Plod v tvrdé skořápce"
+      "clue": "Vejití; nebo poplatek za vpuštění"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Barva listů a trávy; městská roste v parcích"
+      "clue": "Úsek cesty nebo vývoje, fáze"
     },
     {
       "num": 4,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Nejlepší vrstva ve svém oboru"
+      "clue": "Nádobí, ze kterého se jí"
     },
     {
       "num": 7,
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Měnit se z ledu ve vodu"
+      "clue": "Dějinné období, epocha"
     }
   ]
 }

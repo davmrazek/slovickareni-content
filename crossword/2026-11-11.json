@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "S",
-      "T",
+      "O",
+      "C",
       "A",
-      "J"
+      "S"
     ],
     [
       "#",
-      "M",
-      "I",
-      "R",
-      "A"
-    ],
-    [
-      "S",
-      "A",
-      "C",
+      "P",
       "E",
-      "K"
+      "R",
+      "I"
     ],
     [
-      "M",
       "L",
-      "H",
+      "O",
+      "K",
+      "E",
+      "T"
+    ],
+    [
+      "U",
+      "R",
       "A",
+      "N",
       "#"
     ],
     [
-      "S",
+      "P",
+      "A",
       "T",
-      "O",
-      "L",
+      "A",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Přístřešek pro koně"
+      "clue": "Zadní přívěsek zvířete"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Rozsah, stupeň něčeho"
+      "clue": "Pokryv ptačího těla"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Malý papírový nebo igelitový obal"
+      "clue": "Kloub uprostřed paže"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Oblak u země"
+      "clue": "Radioaktivní kov z Jáchymova; také planeta"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Nábytek k jídlu"
+      "clue": "Zadní část chodidla"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Sklovitý povlak na plechovém hrnci"
+      "clue": "Ten, o koho se lze opřít"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Naprostý klid bez zvuku"
+      "clue": "Trpělivě vyhlížet"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Ohraničený soubor budov"
+      "clue": "Kruhové jeviště pro zápasy a představení"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Tázací příslovce způsobu; nebo tibetský tur"
+      "clue": "Pletivo z nití; nebo internet"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Krátká textová zpráva"
+      "clue": "Ukořistěná věc"
     }
   ]
 }

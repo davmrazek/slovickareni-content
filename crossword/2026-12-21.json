@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "C",
       "O",
-      "Z",
+      "S",
+      "M",
       "#"
     ],
     [
-      "L",
-      "I",
-      "S",
-      "I",
-      "T"
+      "O",
+      "T",
+      "V",
+      "O",
+      "R"
     ],
     [
-      "O",
-      "S",
-      "T",
+      "H",
       "R",
+      "A",
+      "B",
       "E"
     ],
     [
-      "B",
-      "A",
-      "R",
-      "A",
-      "Z"
+      "M",
+      "O",
+      "T",
+      "I",
+      "V"
     ],
     [
       "#",
-      "R",
+      "K",
       "Y",
-      "T",
+      "L",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Vztažné zájmeno: řekl to nahlas, ~ nikdo nečekal"
+      "clue": "Číslo mezi sedmi a devíti"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Být odlišný"
+      "clue": "Průchozí díra"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Prudce a rázně"
+      "clue": "Šlechtický titul, vyšší než baron"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Rozhodující zápas o postup"
+      "clue": "Pohnutka; opakující se prvek"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Zarývat se do země jako krtek"
+      "clue": "Nosný hřbet lodi pod hladinou"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Panovník říše"
+      "clue": "Člověk držený v úplné nesvobodě"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Dobře řezající; také pálivý"
+      "clue": "Uctívaný církví"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Upřeně a udiveně hledět"
+      "clue": "Telefon, který nosíme v kapse"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Vysoký oblouk míčku přes soupeře"
+      "clue": "Jednotka elektrického odporu"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Knižně: také"
+      "clue": "Hlasitý zvuk zvířete"
     }
   ]
 }

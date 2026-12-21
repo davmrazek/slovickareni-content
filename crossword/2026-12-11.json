@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
+      "Z",
+      "A",
       "D",
-      "U",
-      "M",
+      "A",
       "#"
     ],
     [
-      "T",
+      "U",
+      "K",
+      "O",
+      "R",
+      "#"
+    ],
+    [
+      "B",
+      "O",
+      "L",
       "E",
-      "S",
-      "I",
       "T"
     ],
     [
-      "U",
-      "L",
-      "I",
-      "C",
-      "E"
-    ],
-    [
-      "N",
+      "#",
+      "R",
       "A",
-      "L",
-      "E",
-      "Z"
+      "N",
+      "A"
     ],
     [
       "#",
-      "T",
-      "I",
-      "K",
-      "#"
+      "D",
+      "R",
+      "A",
+      "T"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 3,
-      "clue": "Stavba k bydlení; nebo obchodní ~"
+      "col": 0,
+      "cells": 4,
+      "clue": "Zadní strana trupu"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
       "col": 0,
-      "cells": 5,
-      "clue": "Působit radost"
+      "cells": 4,
+      "clue": "Na újmu (na ~ kvality)"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Cesta mezi domy; slepá nikam nevede"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 5,
-      "clue": "Objevený předmět; lékařský závěr"
+      "clue": "Působit bolest"
     },
     {
       "num": 8,
+      "row": 3,
+      "col": 1,
+      "cells": 4,
+      "clue": "Poranění; také úder"
+    },
+    {
+      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 3,
-      "clue": "Nervový záškub oka"
+      "cells": 4,
+      "clue": "Tenký kovový provazec"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Vykonávat činnost"
+      "col": 0,
+      "cells": 3,
+      "clue": "Nástroj ke kousání v ústech"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Vynaložená námaha"
+      "clue": "Souzvuk více tónů"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Malý míč, např. pingpongový"
+      "clue": "Americká měna"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Hluboké tiché místo v řece"
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Kruhové jeviště pro zápasy a představení"
     },
     {
-      "num": 5,
-      "row": 1,
+      "num": 7,
+      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Knižně: také"
+      "clue": "Měnit se z ledu ve vodu"
     }
   ]
 }

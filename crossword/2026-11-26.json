@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "V",
-      "T",
-      "I",
-      "P"
-    ],
-    [
-      "#",
-      "L",
-      "E",
       "D",
+      "O",
+      "B",
       "A"
     ],
     [
-      "B",
-      "A",
-      "S",
-      "E",
+      "#",
+      "C",
+      "L",
+      "U",
       "N"
     ],
     [
-      "U",
-      "S",
+      "L",
+      "E",
       "T",
+      "N",
+      "I"
+    ],
+    [
+      "U",
+      "R",
       "A",
+      "D",
       "#"
     ],
     [
-      "S",
-      "T",
-      "O",
-      "L",
+      "P",
+      "A",
+      "R",
+      "A",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Krátký příběh k zasmání"
+      "clue": "Časový úsek dějin"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Nanejvýš, jedině"
+      "clue": "Malé plavidlo s vesly"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Dílo ve verších"
+      "clue": "Patřící do nejteplejšího období"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Otvor s rty a zuby"
+      "clue": "Instituce vyřizující razítka"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Nábytek k jídlu"
+      "clue": "Vodní plyn nad hrncem"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Rodná země"
+      "clue": "Ženský potomek"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Směs mouky a vody před pečením"
+      "clue": "Stůl v čele kostela"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vzor dokonalosti, kterého nelze dosáhnout"
+      "clue": "Vrchní oděv do chladu"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Zdvořilé oslovení muže"
+      "clue": "Zesilující zápor (~ ryba, ~ rak)"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Hovorově autobus"
+      "clue": "Ukořistěná věc"
     }
   ]
 }

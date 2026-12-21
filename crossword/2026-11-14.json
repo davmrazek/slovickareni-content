@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "H",
-      "N",
-      "E",
-      "D"
-    ],
-    [
-      "#",
-      "M",
-      "A",
-      "M",
-      "A"
-    ],
-    [
-      "P",
-      "O",
-      "C",
-      "I",
+      "S",
+      "R",
+      "S",
       "T"
     ],
     [
-      "U",
-      "T",
-      "E",
+      "#",
+      "P",
+      "A",
+      "K",
+      "A"
+    ],
+    [
+      "N",
+      "I",
+      "K",
+      "A",
+      "M"
+    ],
+    [
+      "O",
       "S",
+      "E",
+      "L",
       "#"
     ],
     [
-      "B",
-      "A",
-      "Z",
+      "C",
       "E",
+      "V",
+      "A",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Bez odkladu"
+      "clue": "Chlupatý pokryv zvířete"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Důvěrně matka"
+      "clue": "Jednoduchý stroj na zvedání břemen"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Vnitřní prožitek"
+      "clue": "Na žádné místo"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Strmá skalní stěna nad mořem"
+      "clue": "Dlouhouchý příbuzný koně"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Základna; opak kyseliny"
+      "clue": "Trubice pro krev"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Látka, z níž se skládají tělesa"
+      "clue": "Pravděpodobněji"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "A potom, a nato"
+      "clue": "Truhla, do níž se ukládá zesnulý"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
+      "clue": "Holý kamenný útvar; pevný jako ~"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Poskytnout, věnovat"
+      "clue": "Na onom místě, opak sem"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Anglická hospoda"
+      "clue": "Doba mezi večerem a ránem; bývá svatební i probdělá"
     }
   ]
 }

@@ -5,448 +5,455 @@
   "cols": 9,
   "grid": [
     [
-      "#",
-      "Z",
-      "L",
       "A",
-      "B",
+      "I",
+      "D",
+      "S",
       "#",
-      "K",
+      "O",
+      "P",
+      "S",
+      "#"
+    ],
+    [
+      "S",
+      "V",
+      "A",
+      "H",
+      "#",
+      "S",
       "R",
-      "K"
+      "U",
+      "B"
     ],
     [
       "#",
-      "V",
-      "I",
-      "N",
       "O",
-      "#",
-      "D",
+      "B",
       "A",
+      "#",
+      "M",
+      "I",
+      "L",
+      "E"
+    ],
+    [
+      "#",
+      "#",
+      "E",
+      "N",
+      "Z",
+      "Y",
+      "M",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "C",
+      "L",
+      "E",
+      "N",
+      "#",
+      "O",
+      "B",
       "R"
     ],
     [
-      "V",
-      "Y",
-      "#",
-      "D",
-      "R",
       "C",
+      "I",
+      "#",
+      "T",
+      "A",
+      "#",
+      "#",
       "E",
-      "N",
-      "Y"
+      "E"
     ],
     [
-      "R",
+      "A",
+      "Z",
+      "#",
+      "#",
+      "C",
+      "M",
+      "#",
+      "T",
+      "C"
+    ],
+    [
       "S",
-      "#",
-      "R",
-      "E",
-      "T",
-      "#",
-      "C",
-      "T"
-    ],
-    [
-      "C",
-      "E",
-      "D",
-      "E",
-      "C",
-      "K",
-      "O",
-      "#",
-      "#"
-    ],
-    [
-      "H",
-      "N",
-      "U",
-      "J",
-      "#",
-      "#",
-      "P",
-      "H",
-      "#"
-    ],
-    [
-      "#",
       "I",
-      "E",
-      "#",
-      "#",
-      "L",
-      "E",
-      "O",
-      "S"
-    ],
-    [
-      "#",
-      "#",
-      "L",
-      "O",
-      "P",
-      "A",
       "T",
-      "K",
-      "A"
-    ],
-    [
-      "U",
-      "D",
       "#",
       "K",
-      "O",
+      "A",
       "V",
-      "#",
-      "E",
-      "S"
-    ],
-    [
-      "K",
-      "O",
-      "N",
-      "O",
-      "P",
-      "I",
-      "#",
-      "J",
-      "A"
-    ],
-    [
-      "O",
-      "B",
       "A",
+      "#"
+    ],
+    [
+      "#",
       "#",
       "U",
+      "D",
+      "A",
       "N",
       "I",
-      "K",
+      "#",
       "#"
     ],
     [
       "R",
       "A",
-      "D",
+      "S",
+      "A",
       "#",
-      "D",
       "A",
       "T",
-      "A",
+      "P",
       "#"
+    ],
+    [
+      "S",
+      "N",
+      "I",
+      "T",
+      "#",
+      "M",
+      "A",
+      "R",
+      "S"
+    ],
+    [
+      "#",
+      "O",
+      "T",
+      "A",
+      "#",
+      "A",
+      "T",
+      "O",
+      "M"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Koryto"
+      "clue": "Syndrom imunodeficience"
     },
     {
       "num": 5,
       "row": 0,
-      "col": 6,
+      "col": 5,
       "cells": 3,
-      "clue": "Hrdlo"
+      "clue": "Římská bohyně hojnosti"
     },
     {
       "num": 8,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Ryzlink"
+      "clue": "Úbočí"
     },
     {
       "num": 9,
       "row": 1,
-      "col": 6,
-      "cells": 3,
-      "clue": "Věnování"
-    },
-    {
-      "num": 10,
-      "row": 2,
-      "col": 0,
-      "cells": 2,
-      "clue": "Zdvořilé oslovení"
+      "col": 5,
+      "cells": 4,
+      "clue": "Dřevěnice"
     },
     {
       "num": 11,
       "row": 2,
-      "col": 3,
-      "cells": 6,
-      "clue": "Rozmačkaný"
+      "col": 1,
+      "cells": 3,
+      "clue": "Dva zároveň"
+    },
+    {
+      "num": 12,
+      "row": 2,
+      "col": 5,
+      "cells": 4,
+      "clue": "Anglická délková míra"
     },
     {
       "num": 13,
       "row": 3,
-      "col": 0,
-      "cells": 2,
-      "clue": "Srbsko (kód)"
-    },
-    {
-      "num": 14,
-      "row": 3,
-      "col": 3,
-      "cells": 3,
-      "clue": "Horní ~"
+      "col": 2,
+      "cells": 5,
+      "clue": "Biokatalyzátor"
     },
     {
       "num": 15,
-      "row": 3,
-      "col": 7,
-      "cells": 2,
-      "clue": "Veřejnoprávní televize (zkr.)"
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Úd"
     },
     {
       "num": 16,
       "row": 4,
-      "col": 0,
-      "cells": 7,
-      "clue": "Placka"
+      "col": 6,
+      "cells": 3,
+      "clue": "Titán"
     },
     {
       "num": 19,
       "row": 5,
       "col": 0,
-      "cells": 4,
-      "clue": "Mrva"
+      "cells": 2,
+      "clue": "Vylučovací spojka"
     },
     {
       "num": 20,
       "row": 5,
-      "col": 6,
+      "col": 3,
       "cells": 2,
-      "clue": "Vodíkový exponent"
+      "clue": "Značka tantalu"
+    },
+    {
+      "num": 21,
+      "row": 5,
+      "col": 7,
+      "cells": 2,
+      "clue": "Kód Estonska"
     },
     {
       "num": 22,
       "row": 6,
-      "col": 1,
+      "col": 0,
       "cells": 2,
-      "clue": "Kód Irska"
+      "clue": "Časová spojka"
     },
     {
       "num": 23,
       "row": 6,
-      "col": 5,
-      "cells": 4,
-      "clue": "Janáček křestním jménem"
+      "col": 4,
+      "cells": 2,
+      "clue": "Setina metru (zn.)"
     },
     {
       "num": 25,
+      "row": 6,
+      "col": 7,
+      "cells": 2,
+      "clue": "Značka technecia"
+    },
+    {
+      "num": 26,
       "row": 7,
-      "col": 2,
-      "cells": 7,
-      "clue": "Obracečka"
+      "col": 0,
+      "cells": 3,
+      "clue": "Spojovat nití"
     },
     {
       "num": 28,
-      "row": 8,
-      "col": 0,
-      "cells": 2,
-      "clue": "Končetina"
+      "row": 7,
+      "col": 4,
+      "cells": 4,
+      "clue": "Kofeinový nápoj"
     },
     {
       "num": 30,
       "row": 8,
-      "col": 3,
-      "cells": 3,
-      "clue": "Železo i cín"
-    },
-    {
-      "num": 31,
-      "row": 8,
-      "col": 7,
-      "cells": 2,
-      "clue": "Snížené E"
+      "col": 2,
+      "cells": 5,
+      "clue": "Donášení"
     },
     {
       "num": 32,
       "row": 9,
       "col": 0,
-      "cells": 6,
-      "clue": "Cannabis"
+      "cells": 4,
+      "clue": "Brva"
     },
     {
       "num": 34,
       "row": 9,
-      "col": 7,
-      "cells": 2,
-      "clue": "Ego"
-    },
-    {
-      "num": 35,
-      "row": 10,
-      "col": 0,
+      "col": 5,
       "cells": 3,
-      "clue": "Jeden i druhý"
+      "clue": "A tak podobně (zkr.)"
     },
     {
       "num": 36,
       "row": 10,
-      "col": 4,
+      "col": 0,
       "cells": 4,
-      "clue": "Útěk"
+      "clue": "Mít sny"
     },
     {
-      "num": 38,
-      "row": 11,
-      "col": 0,
-      "cells": 3,
-      "clue": "Vyznamenání"
+      "num": 37,
+      "row": 10,
+      "col": 5,
+      "cells": 4,
+      "clue": "Rudá planeta"
     },
     {
       "num": 39,
       "row": 11,
-      "col": 4,
+      "col": 1,
+      "cells": 3,
+      "clue": "Pavel křestním jménem"
+    },
+    {
+      "num": 40,
+      "row": 11,
+      "col": 5,
       "cells": 4,
-      "clue": "Informace"
+      "clue": "Stavební kámen hmoty"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 7,
-      "clue": "Vzestup"
+      "col": 0,
+      "cells": 2,
+      "clue": "Obec v Karlovarském kraji"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 2,
-      "clue": "Chem. zn. lithia"
+      "col": 1,
+      "cells": 3,
+      "clue": "Jahelka křestním jménem"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
-      "cells": 6,
-      "clue": "Tarkovskij křestním jménem"
+      "col": 2,
+      "cells": 5,
+      "clue": "Belzebub"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 5,
-      "clue": "Frajer"
+      "col": 3,
+      "cells": 6,
+      "clue": "Obstarávat"
     },
     {
       "num": 5,
       "row": 0,
-      "col": 6,
-      "cells": 3,
-      "clue": "Tázací příslovce místa"
+      "col": 5,
+      "cells": 4,
+      "clue": "Pořadím za sedmým"
     },
     {
       "num": 6,
       "row": 0,
-      "col": 7,
-      "cells": 4,
-      "clue": "Hacienda"
+      "col": 6,
+      "cells": 5,
+      "clue": "Bezprostředně"
     },
     {
       "num": 7,
       "row": 0,
-      "col": 8,
-      "cells": 4,
-      "clue": "Obal"
+      "col": 7,
+      "cells": 3,
+      "clue": "Kuchyňské koření"
     },
     {
       "num": 10,
-      "row": 2,
-      "col": 0,
-      "cells": 4,
-      "clue": "Kopec"
+      "row": 1,
+      "col": 8,
+      "cells": 2,
+      "clue": "Kód Belgie"
     },
     {
-      "num": 12,
-      "row": 2,
-      "col": 5,
-      "cells": 3,
-      "clue": "Tisková agentura (zkr.)"
+      "num": 14,
+      "row": 3,
+      "col": 4,
+      "cells": 6,
+      "clue": "Firma výrobku"
+    },
+    {
+      "num": 15,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Nepovědomý"
     },
     {
       "num": 17,
       "row": 4,
-      "col": 2,
+      "col": 7,
       "cells": 4,
-      "clue": "Souboj"
+      "clue": "Řecké písmeno"
     },
     {
       "num": 18,
       "row": 4,
-      "col": 6,
-      "cells": 4,
-      "clue": "Znovu"
+      "col": 8,
+      "cells": 3,
+      "clue": "Jazyk"
     },
     {
-      "num": 21,
+      "num": 19,
       "row": 5,
-      "col": 7,
-      "cells": 7,
-      "clue": "Hůl na led"
-    },
-    {
-      "num": 23,
-      "row": 6,
-      "col": 5,
-      "cells": 6,
-      "clue": "Záplava (přen.)"
+      "col": 0,
+      "cells": 3,
+      "clue": "Doba"
     },
     {
       "num": 24,
       "row": 6,
-      "col": 8,
-      "cells": 4,
-      "clue": "Domácky Alexandr"
-    },
-    {
-      "num": 26,
-      "row": 7,
-      "col": 3,
-      "cells": 3,
-      "clue": "Smyčka"
+      "col": 5,
+      "cells": 6,
+      "clue": "Metropole Bahrajnu"
     },
     {
       "num": 27,
       "row": 7,
-      "col": 4,
+      "col": 2,
       "cells": 5,
-      "clue": "Impulz"
-    },
-    {
-      "num": 28,
-      "row": 8,
-      "col": 0,
-      "cells": 4,
-      "clue": "Neprospěch"
+      "clue": "Předvídat"
     },
     {
       "num": 29,
+      "row": 7,
+      "col": 6,
+      "cells": 5,
+      "clue": "Zdravit příchozí"
+    },
+    {
+      "num": 31,
       "row": 8,
-      "col": 1,
+      "col": 3,
       "cells": 4,
-      "clue": "Epocha"
+      "clue": "Údaje"
+    },
+    {
+      "num": 32,
+      "row": 9,
+      "col": 0,
+      "cells": 2,
+      "clue": "Srbsko (kód)"
     },
     {
       "num": 33,
       "row": 9,
-      "col": 2,
+      "col": 1,
       "cells": 3,
-      "clue": "Opak pod (předložka)"
+      "clue": "Ba"
     },
     {
-      "num": 37,
+      "num": 35,
+      "row": 9,
+      "col": 7,
+      "cells": 3,
+      "clue": "Předložka se 4. pádem"
+    },
+    {
+      "num": 38,
       "row": 10,
-      "col": 6,
+      "col": 8,
       "cells": 2,
-      "clue": "Kód Itálie"
+      "clue": "Značka samaria"
     }
   ]
 }

@@ -5,36 +5,36 @@
   "grid": [
     [
       "#",
-      "S",
       "P",
+      "L",
       "O",
-      "J"
-    ],
-    [
-      "#",
-      "K",
-      "O",
-      "P",
-      "I"
-    ],
-    [
-      "D",
-      "O",
-      "J",
-      "E",
       "T"
     ],
     [
+      "#",
+      "R",
+      "E",
+      "P",
+      "A"
+    ],
+    [
+      "P",
+      "A",
+      "T",
+      "E",
+      "K"
+    ],
+    [
       "U",
-      "D",
+      "V",
       "E",
       "R",
       "#"
     ],
     [
-      "M",
-      "A",
-      "M",
+      "K",
+      "Y",
+      "T",
       "A",
       "#"
     ]
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Místo, kde se dvě části stýkají; také autobus, který právě ujel"
+      "clue": "Ohrazení pozemku"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Dlouhá bodná zbraň jezdce"
+      "clue": "Kořenová zelenina, ze které se vaří cukr"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Dorazit na místo vozem"
+      "clue": "Poslední pracovní den"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Prudká rána; také ~ hodin o půlnoci"
+      "clue": "Půjčka od banky"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Důvěrně matka"
+      "clue": "Vepřové stehno na řízky i do udírny"
     }
   ],
   "down": [
@@ -82,14 +82,14 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Způsobená ztráta; také mladoboleslavská značka"
+      "clue": "Nefalšovaný; opak levého"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Obecná představa označená slovem"
+      "clue": "Pohybovat se vzduchem"
     },
     {
       "num": 3,
@@ -103,14 +103,14 @@
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Pohybovat se pěšky"
+      "clue": "Tímto způsobem"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Stavba k bydlení; nebo obchodní ~"
+      "clue": "Kotouček v ledním hokeji"
     }
   ]
 }

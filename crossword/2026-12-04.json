@@ -5,36 +5,36 @@
   "grid": [
     [
       "#",
+      "M",
+      "U",
       "J",
-      "E",
-      "N",
       "#"
     ],
     [
       "S",
       "A",
-      "M",
-      "A",
-      "N"
-    ],
-    [
-      "O",
-      "K",
-      "O",
-      "L",
-      "I"
-    ],
-    [
       "T",
-      "O",
-      "C",
+      "E",
+      "K"
+    ],
+    [
+      "U",
+      "L",
+      "E",
+      "V",
+      "A"
+    ],
+    [
+      "M",
+      "I",
+      "R",
       "I",
       "T"
     ],
     [
       "#",
-      "Z",
-      "E",
+      "R",
+      "Y",
       "T",
       "#"
     ]
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Pouze, nic víc; také japonská měna"
+      "clue": "Přivlastňovací zájmeno první osoby"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Léčitel kmene, který bubnuje a upadá do transu"
+      "clue": "Čtvercový kus látky na hlavu"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Prostředí kolem nějakého místa"
+      "clue": "Pocit po odeznění tíhy"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Otáčet dokola; natáčet film"
+      "clue": "Zaměřovat na cíl"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Pro tchána i tchyni manžel jejich dcery"
+      "clue": "Zarývat se do země jako krtek"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Knižně: a rovněž, a též"
+      "clue": "Kdo maluje obrazy nebo stěny"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Cit, silné hnutí mysli"
+      "clue": "Druhý den týdne"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Naplnit sklenici až po okraj"
+      "clue": "Ukazovat se navenek (~ se)"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Krátká reportáž ve zprávách"
+      "clue": "Nežádoucí zvuk v pozadí; také ~ lesa"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Tenké vlákno na šití; také ~ příběhu"
+      "clue": "Kdo vykonává popravu"
     }
   ]
 }

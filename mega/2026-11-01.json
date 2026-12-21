@@ -5,476 +5,441 @@
   "cols": 9,
   "grid": [
     [
-      "D",
-      "A",
-      "N",
       "#",
-      "#",
-      "M",
-      "A",
-      "S",
-      "T"
-    ],
-    [
-      "O",
       "B",
-      "E",
-      "C",
-      "#",
-      "A",
-      "U",
+      "I",
       "T",
-      "O"
-    ],
-    [
-      "M",
-      "Y",
       "#",
-      "L",
-      "E",
       "S",
-      "#",
-      "O",
-      "N"
-    ],
-    [
-      "#",
-      "#",
-      "V",
       "E",
-      "R",
-      "A",
-      "#",
       "#",
       "#"
     ],
     [
-      "N",
-      "A",
-      "Z",
-      "N",
-      "A",
-      "K",
       "#",
-      "U",
-      "D"
+      "E",
+      "H",
+      "M",
+      "#",
+      "O",
+      "V",
+      "C",
+      "E"
     ],
     [
-      "A",
+      "T",
+      "R",
       "N",
+      "#",
+      "#",
+      "K",
+      "R",
+      "A",
+      "M"
+    ],
+    [
+      "V",
+      "L",
+      "E",
+      "V",
       "O",
       "#",
-      "#",
-      "R",
-      "I",
-      "T",
+      "O",
+      "S",
       "A"
     ],
     [
-      "S",
+      "R",
       "I",
-      "R",
-      "E",
-      "#",
-      "#",
       "D",
-      "E",
-      "N"
-    ],
-    [
-      "A",
-      "Z",
+      "I",
+      "C",
       "#",
-      "V",
-      "Z",
+      "P",
       "T",
-      "E",
-      "K",
-      "Y"
+      "#"
     ],
     [
+      "Z",
+      "N",
       "#",
-      "#",
-      "#",
-      "R",
-      "U",
-      "K",
+      "C",
+      "E",
+      "N",
       "A",
       "#",
       "#"
     ],
     [
-      "H",
-      "G",
       "#",
-      "O",
-      "B",
-      "A",
       "#",
+      "S",
       "E",
-      "S"
+      "N",
+      "O",
+      "#",
+      "S",
+      "N"
     ],
     [
+      "#",
+      "C",
+      "T",
+      "#",
+      "I",
+      "V",
+      "A",
+      "N",
+      "A"
+    ],
+    [
+      "C",
+      "A",
       "R",
+      "#",
+      "T",
+      "Y",
+      "R",
+      "A",
+      "T"
+    ],
+    [
+      "T",
+      "R",
+      "A",
+      "T",
+      "#",
+      "#",
       "E",
       "S",
-      "P",
-      "#",
-      "N",
-      "O",
-      "V",
-      "Y"
+      "O"
     ],
     [
+      "K",
       "A",
-      "N",
-      "N",
+      "C",
       "A",
       "#",
+      "V",
+      "N",
+      "E",
+      "#"
+    ],
+    [
       "#",
-      "D",
+      "#",
+      "H",
+      "M",
+      "#",
+      "S",
       "A",
-      "R"
+      "T",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
+      "col": 1,
       "cells": 3,
-      "clue": "Odvod státu"
+      "clue": "Tlouct"
     },
     {
       "num": 4,
       "row": 0,
       "col": 5,
-      "cells": 4,
-      "clue": "Balzám"
+      "cells": 2,
+      "clue": "Kód Švédska"
     },
     {
-      "num": 8,
+      "num": 6,
       "row": 1,
-      "col": 0,
-      "cells": 4,
-      "clue": "Ves"
+      "col": 1,
+      "cells": 3,
+      "clue": "Odkašlání"
     },
     {
-      "num": 10,
+      "num": 7,
       "row": 1,
       "col": 5,
       "cells": 4,
-      "clue": "Fáro (hovor.)"
+      "clue": "Bečící zvíře"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Osten"
     },
     {
       "num": 11,
       "row": 2,
-      "col": 0,
-      "cells": 2,
-      "clue": "Zájmeno 1. osoby mn. č."
+      "col": 5,
+      "cells": 4,
+      "clue": "Harampádí"
     },
     {
       "num": 12,
-      "row": 2,
-      "col": 3,
-      "cells": 3,
-      "clue": "Bor"
-    },
-    {
-      "num": 14,
-      "row": 2,
-      "col": 7,
-      "cells": 2,
-      "clue": "Muž"
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Po levici"
     },
     {
       "num": 15,
       "row": 3,
-      "col": 2,
-      "cells": 4,
-      "clue": "Čáslavská křestním jménem"
+      "col": 6,
+      "cells": 3,
+      "clue": "Hřídel kola"
     },
     {
       "num": 16,
       "row": 4,
       "col": 0,
-      "cells": 6,
-      "clue": "Narážka"
+      "cells": 5,
+      "clue": "Pilot vozu"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 6,
+      "cells": 2,
+      "clue": "Chem. zn. platiny"
     },
     {
       "num": 18,
-      "row": 4,
-      "col": 7,
-      "cells": 2,
-      "clue": "Člen těla"
-    },
-    {
-      "num": 20,
       "row": 5,
       "col": 0,
-      "cells": 3,
-      "clue": "Ba"
+      "cells": 2,
+      "clue": "Chemická značka zinku"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 3,
+      "cells": 4,
+      "clue": "Odměna"
     },
     {
       "num": 21,
-      "row": 5,
-      "col": 5,
+      "row": 6,
+      "col": 2,
       "cells": 4,
-      "clue": "Hayworthová křestním jménem"
+      "clue": "Otava"
     },
     {
-      "num": 23,
+      "num": 22,
       "row": 6,
-      "col": 0,
-      "cells": 4,
-      "clue": "Rozloha"
+      "col": 7,
+      "cells": 2,
+      "clue": "Znak stanna"
+    },
+    {
+      "num": 24,
+      "row": 7,
+      "col": 1,
+      "cells": 2,
+      "clue": "Veřejnoprávní televize (zkr.)"
     },
     {
       "num": 25,
-      "row": 6,
-      "col": 6,
-      "cells": 3,
-      "clue": "Čtyřiadvacet hodin"
-    },
-    {
-      "num": 26,
       "row": 7,
-      "col": 0,
-      "cells": 2,
-      "clue": "Teprve"
+      "col": 4,
+      "cells": 5,
+      "clue": "Chýlková křestním jménem"
     },
     {
       "num": 27,
-      "row": 7,
-      "col": 3,
-      "cells": 6,
-      "clue": "Od zlosti (puknout ~)"
+      "row": 8,
+      "col": 0,
+      "cells": 3,
+      "clue": "Ruský samovládce"
     },
     {
-      "num": 30,
+      "num": 28,
       "row": 8,
-      "col": 3,
+      "col": 4,
+      "cells": 5,
+      "clue": "Mučit"
+    },
+    {
+      "num": 29,
+      "row": 9,
+      "col": 0,
       "cells": 4,
-      "clue": "Pravice"
+      "clue": "Železnice"
     },
     {
       "num": 31,
       "row": 9,
+      "col": 6,
+      "cells": 3,
+      "clue": "Mistr svého oboru"
+    },
+    {
+      "num": 32,
+      "row": 10,
       "col": 0,
-      "cells": 2,
-      "clue": "Chem. zn. rtuti"
+      "cells": 4,
+      "clue": "Hračka na bič"
     },
     {
       "num": 33,
-      "row": 9,
-      "col": 3,
+      "row": 10,
+      "col": 5,
       "cells": 3,
-      "clue": "Dva zároveň"
+      "clue": "Mimo"
     },
     {
       "num": 34,
-      "row": 9,
-      "col": 7,
+      "row": 11,
+      "col": 2,
       "cells": 2,
-      "clue": "Kód Španělska"
+      "clue": "Nu"
     },
     {
-      "num": 36,
-      "row": 10,
-      "col": 0,
-      "cells": 4,
-      "clue": "Lépe řečeno (zkr.)"
-    },
-    {
-      "num": 38,
-      "row": 10,
+      "num": 35,
+      "row": 11,
       "col": 5,
-      "cells": 4,
-      "clue": "Čerstvý"
-    },
-    {
-      "num": 40,
-      "row": 11,
-      "col": 0,
-      "cells": 4,
-      "clue": "Karenina"
-    },
-    {
-      "num": 41,
-      "row": 11,
-      "col": 6,
       "cells": 3,
-      "clue": "Talent"
+      "clue": "Oděv"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Katedrála"
+      "col": 1,
+      "cells": 6,
+      "clue": "Německá metropole"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
-      "cells": 3,
-      "clue": "Kéž (zast.)"
+      "col": 2,
+      "cells": 5,
+      "clue": "Hned"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
+      "col": 3,
       "cells": 2,
-      "clue": "Zápor"
+      "clue": "Chem. zn. thulia"
     },
     {
       "num": 4,
       "row": 0,
       "col": 5,
-      "cells": 6,
-      "clue": "Krveprolití"
+      "cells": 3,
+      "clue": "Soupeř"
     },
     {
       "num": 5,
       "row": 0,
       "col": 6,
-      "cells": 2,
-      "clue": "Chem. zn. zlata"
+      "cells": 6,
+      "clue": "Dívka unesená býkem (myt.)"
     },
     {
-      "num": 6,
-      "row": 0,
+      "num": 8,
+      "row": 1,
       "col": 7,
-      "cells": 3,
-      "clue": "Počet haléřů v koruně"
-    },
-    {
-      "num": 7,
-      "row": 0,
-      "col": 8,
-      "cells": 3,
-      "clue": "Barevný odstín"
+      "cells": 4,
+      "clue": "Díl"
     },
     {
       "num": 9,
       "row": 1,
-      "col": 3,
+      "col": 8,
+      "cells": 3,
+      "clue": "Destinnová křestním jménem"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 0,
       "cells": 4,
-      "clue": "Úd"
+      "clue": "Kastel"
     },
     {
       "num": 13,
-      "row": 2,
-      "col": 4,
-      "cells": 3,
-      "clue": "Epocha"
-    },
-    {
-      "num": 15,
       "row": 3,
+      "col": 3,
+      "cells": 4,
+      "clue": "Hojněji"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 4,
+      "cells": 6,
+      "clue": "Vyzdvihnout"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 5,
+      "cells": 4,
+      "clue": "Nynější"
+    },
+    {
+      "num": 21,
+      "row": 6,
       "col": 2,
-      "cells": 4,
-      "clue": "Ideál"
-    },
-    {
-      "num": 16,
-      "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Kosmická agentura USA (zkr.)"
-    },
-    {
-      "num": 17,
-      "row": 4,
-      "col": 1,
-      "cells": 4,
-      "clue": "Bez toho, aby"
-    },
-    {
-      "num": 18,
-      "row": 4,
-      "col": 7,
-      "cells": 4,
-      "clue": "Dezerce"
-    },
-    {
-      "num": 19,
-      "row": 4,
-      "col": 8,
-      "cells": 4,
-      "clue": "Stanovený"
+      "cells": 6,
+      "clue": "Hrůza"
     },
     {
       "num": 22,
-      "row": 5,
-      "col": 6,
+      "row": 6,
+      "col": 7,
+      "cells": 6,
+      "clue": "Tolerovat"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 8,
       "cells": 4,
-      "clue": "Myšlenka"
+      "clue": "Potom"
     },
     {
       "num": 24,
-      "row": 6,
-      "col": 3,
-      "cells": 6,
-      "clue": "Starý kontinent"
-    },
-    {
-      "num": 28,
       "row": 7,
-      "col": 4,
-      "cells": 3,
-      "clue": "Stolička"
-    },
-    {
-      "num": 29,
-      "row": 7,
-      "col": 5,
+      "col": 1,
       "cells": 4,
-      "clue": "Soubor buněk"
+      "clue": "Linka"
     },
     {
-      "num": 31,
-      "row": 9,
+      "num": 26,
+      "row": 7,
+      "col": 6,
+      "cells": 5,
+      "clue": "Zápasiště"
+    },
+    {
+      "num": 27,
+      "row": 8,
       "col": 0,
       "cells": 3,
-      "clue": "Drama"
+      "clue": "Tisková kancelář (zkr.)"
     },
     {
-      "num": 32,
+      "num": 30,
       "row": 9,
-      "col": 1,
+      "col": 3,
       "cells": 3,
-      "clue": "Úsek DNA"
+      "clue": "Onde"
     },
     {
-      "num": 34,
-      "row": 9,
-      "col": 7,
-      "cells": 3,
-      "clue": "Adamova družka"
-    },
-    {
-      "num": 35,
-      "row": 9,
-      "col": 8,
-      "cells": 3,
-      "clue": "Eidam"
-    },
-    {
-      "num": 37,
+      "num": 33,
       "row": 10,
-      "col": 2,
+      "col": 5,
       "cells": 2,
-      "clue": "Chem. zn. cínu"
-    },
-    {
-      "num": 39,
-      "row": 10,
-      "col": 6,
-      "cells": 2,
-      "clue": "Předložka původu"
+      "clue": "Versus (zkr.)"
     }
   ]
 }

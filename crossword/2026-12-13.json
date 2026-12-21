@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "O",
+      "P",
+      "A",
       "K",
-      "O",
       "#"
     ],
     [
-      "O",
-      "S",
-      "O",
-      "B",
-      "A"
+      "K",
+      "A",
+      "N",
+      "A",
+      "L"
     ],
     [
       "U",
-      "T",
-      "V",
-      "A",
-      "R"
+      "M",
+      "E",
+      "N",
+      "I"
     ],
     [
-      "T",
-      "R",
-      "A",
-      "V",
-      "A"
+      "N",
+      "E",
+      "B",
+      "O",
+      "T"
     ],
     [
       "#",
-      "E",
-      "R",
-      "A",
+      "T",
+      "O",
+      "N",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Zrakový orgán; také poutko na provaze"
+      "clue": "Potom, následně"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Jednotlivý člověk"
+      "clue": "Umělé vodní koryto; nebo stoka"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Vytvořený tvar či celek"
+      "clue": "Malířství, hudba, sochařství — jedním slovem"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Zelený porost louky"
+      "clue": "Spojka příčiny: protože, vždyť"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Dějinné období, epocha"
+      "clue": "Zvuk určité výšky"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Prudce a rázně"
+      "clue": "Schopnost vybavit si minulé; nebo RAM v počítači"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Řemeslník, který kuje železo"
+      "clue": "Vylučovací spojka (buď – ~)"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Strach z budoucího"
+      "clue": "Dělo z dob plachetnic"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Míč mimo hřiště (anglicky)"
+      "clue": "Domácí kopytník tažný a jezdecký"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Velký barevný papoušek"
+      "clue": "Nalévat; nebo ~ jako z konve"
     }
   ]
 }

@@ -5,36 +5,36 @@
   "grid": [
     [
       "#",
-      "P",
-      "O",
-      "D",
+      "M",
+      "U",
+      "J",
       "#"
     ],
     [
-      "R",
+      "S",
       "A",
-      "K",
+      "M",
       "E",
-      "V"
+      "C"
     ],
     [
-      "O",
-      "S",
-      "O",
-      "B",
+      "U",
+      "L",
+      "E",
+      "V",
       "A"
     ],
     [
-      "K",
-      "A",
+      "P",
+      "I",
       "L",
-      "U",
-      "Z"
+      "I",
+      "R"
     ],
     [
       "#",
-      "Z",
-      "I",
+      "R",
+      "Y",
       "T",
       "#"
     ]
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Předložka označující nižší polohu"
+      "clue": "Přivlastňovací zájmeno první osoby"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Truhla, do níž se ukládá zesnulý"
+      "clue": "Zvíře mužského pohlaví"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Jednotlivý člověk"
+      "clue": "Pocit po odeznění tíhy"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Louže vody po dešti"
+      "clue": "Mohutná svislá podpěra mostu"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Být naživu"
+      "clue": "Zarývat se do země jako krtek"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Krytý průchod mezi ulicemi; také úsek textu"
+      "clue": "Kdo maluje obrazy nebo stěny"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Prostředí kolem nějakého místa"
+      "clue": "Vyrobený, ne přírodní"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "První veřejné vystoupení umělce"
+      "clue": "Ukazovat se navenek (~ se)"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Období dvanácti měsíců; nový vítá ohňostroj"
+      "clue": "Mrchožravý dravec"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Pruh pojiva držící kosti u sebe; před výkonem se přeje zlomit"
+      "clue": "Ruský panovník, třeba Petr Veliký"
     }
   ]
 }

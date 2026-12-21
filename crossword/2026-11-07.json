@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "O",
       "S",
-      "U",
-      "D"
+      "P",
+      "O",
+      "J"
     ],
     [
       "#",
-      "S",
+      "T",
       "A",
-      "L",
-      "A"
+      "K",
+      "E"
     ],
     [
-      "P",
+      "K",
       "A",
-      "M",
-      "E",
-      "T"
+      "N",
+      "O",
+      "N"
     ],
     [
       "O",
-      "D",
+      "R",
       "E",
-      "V",
+      "L",
       "#"
     ],
     [
-      "T",
-      "A",
-      "T",
-      "A",
+      "P",
+      "I",
+      "V",
+      "O",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Předurčený běh života"
+      "clue": "Místo, kde se dvě části stýkají; také autobus, který právě ujel"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Dlouhý pruh látky kolem krku"
+      "clue": "Rovněž, taktéž"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Schopnost vybavit si minulé; nebo RAM v počítači"
+      "clue": "Dělo z dob plachetnic"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Vše, co se obléká"
+      "clue": "Dravec ve státním znaku"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Důvěrně otec"
+      "clue": "Nápoj z chmele a sladu"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Malé sídlo, obvykle rekreační"
+      "clue": "Pokročilý věk"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Měkká tkanina s hustým vlasem; nebo revoluce z roku 1989"
+      "clue": "Nádoba na smažení"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Pocit po odeznění tíhy"
+      "clue": "Kolem dokola"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Poskytnout, věnovat"
+      "clue": "Pouze, nic víc; také japonská měna"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Tekutina na kůži při horku"
+      "clue": "Úder nohou, např. do míče"
     }
   ]
 }

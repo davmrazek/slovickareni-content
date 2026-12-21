@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "K",
-      "R",
+      "J",
       "E",
-      "V"
-    ],
-    [
-      "#",
-      "R",
-      "O",
-      "L",
-      "E"
-    ],
-    [
-      "R",
-      "I",
-      "D",
-      "I",
-      "C"
-    ],
-    [
-      "O",
-      "Z",
-      "I",
-      "T",
+      "N",
       "#"
     ],
     [
-      "V",
+      "S",
+      "A",
+      "M",
+      "A",
+      "N"
+    ],
+    [
+      "O",
+      "K",
+      "O",
+      "L",
+      "I"
+    ],
+    [
+      "T",
+      "O",
+      "C",
+      "I",
+      "T"
+    ],
+    [
+      "#",
+      "Z",
       "E",
       "T",
-      "A",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Rudá tekutina v cévách"
+      "cells": 3,
+      "clue": "Pouze, nic víc; také japonská měna"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Postava, kterou herec ztvárňuje"
+      "col": 0,
+      "cells": 5,
+      "clue": "Léčitel kmene, který bubnuje a upadá do transu"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Ten, kdo sedí za volantem"
+      "clue": "Prostředí kolem nějakého místa"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Znovu se probrat k životu"
+      "cells": 5,
+      "clue": "Otáčet dokola; natáčet film"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Celek zakončený tečkou"
+      "col": 1,
+      "cells": 3,
+      "clue": "Pro tchána i tchyni manžel jejich dcery"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Vážné zhoršení poměrů"
+      "clue": "Knižně: a rovněž, a též"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Přivádět na svět"
+      "clue": "Cit, silné hnutí mysli"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Nejlepší vrstva ve svém oboru"
+      "clue": "Naplnit sklenici až po okraj"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Předmět; nebo záležitost"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Knižně: hrob"
+      "clue": "Krátká reportáž ve zprávách"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Tenké vlákno na šití; také ~ příběhu"
     }
   ]
 }

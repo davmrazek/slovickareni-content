@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "K",
-      "L",
+      "Z",
+      "A",
+      "D",
+      "A",
+      "#"
+    ],
+    [
       "U",
-      "B"
+      "K",
+      "O",
+      "R",
+      "#"
+    ],
+    [
+      "B",
+      "O",
+      "L",
+      "E",
+      "T"
     ],
     [
       "#",
       "R",
-      "O",
-      "S",
-      "A"
+      "A",
+      "N",
+      "O"
     ],
     [
+      "#",
       "D",
-      "I",
-      "V",
-      "I",
-      "T"
-    ],
-    [
-      "U",
-      "Z",
-      "E",
-      "L",
-      "#"
-    ],
-    [
-      "P",
-      "E",
-      "C",
-      "I",
-      "#"
+      "R",
+      "A",
+      "K"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Sportovní či zájmový spolek"
+      "clue": "Zadní strana trupu"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Kapky na trávě za svítání"
+      "clue": "Na újmu (na ~ kvality)"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Být překvapen (~ se)"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Zavázaný provaz"
+      "clue": "Působit bolest"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Připravovat pokrm v troubě"
+      "clue": "Začátek dne"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Bájný okřídlený plaz; také hračka na provázku"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Vážné zhoršení poměrů"
+      "col": 0,
+      "cells": 3,
+      "clue": "Nástroj ke kousání v ústech"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Ten, kdo stopuje a skolí zvěř"
+      "clue": "Souzvuk více tónů"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Vynaložená námaha"
+      "clue": "Americká měna"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Pociťovat strach (~ se)"
+      "col": 3,
+      "cells": 5,
+      "clue": "Kruhové jeviště pro zápasy a představení"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Zvuk těžkého kroku"
+      "clue": "Plynutí vody; nebo proud elektřiny"
     }
   ]
 }

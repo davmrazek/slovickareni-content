@@ -5,36 +5,36 @@
   "grid": [
     [
       "#",
-      "S",
       "P",
-      "O",
-      "J"
+      "A",
+      "S",
+      "T"
     ],
     [
       "#",
-      "L",
-      "I",
-      "P",
+      "R",
+      "U",
+      "K",
       "A"
     ],
     [
-      "S",
-      "A",
-      "L",
-      "E",
-      "K"
+      "P",
+      "O",
+      "T",
+      "O",
+      "M"
     ],
     [
+      "A",
+      "T",
       "O",
-      "B",
-      "O",
-      "R",
+      "L",
       "#"
     ],
     [
-      "K",
-      "Y",
-      "T",
+      "S",
+      "I",
+      "R",
       "A",
       "#"
     ]
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Místo, kde se dvě části stýkají; také autobus, který právě ujel"
+      "clue": "Nastražené zařízení na zvíře"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Národní strom Čechů"
+      "clue": "Horní končetina s pěti prsty"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Nádobka na čaj s ouškem"
+      "clue": "Následně, později"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Oblast lidské činnosti"
+      "clue": "Korálový ostrov ve tvaru prstence"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Vepřové stehno na řízky i do udírny"
+      "clue": "Žlutý prvek zapáchající po zápalkách"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Bez síly"
+      "clue": "Předložka odporu"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Kdo řídí letadlo"
+      "clue": "Ten, kdo dílo vytvořil"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Zpívané jevištní dílo"
+      "clue": "Budova, kde se učí; podle staré komedie základ života"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Tázací příslovce způsobu; nebo tibetský tur"
+      "clue": "Na onom místě, opak sem"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Soupeř, protivník"
+      "clue": "Řemen kolem beder; také doklad na cesty"
     }
   ]
 }

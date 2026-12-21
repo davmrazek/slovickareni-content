@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "R",
       "O",
       "K",
+      "O",
       "#"
     ],
     [
-      "N",
-      "A",
-      "P",
       "O",
-      "J"
+      "S",
+      "O",
+      "B",
+      "A"
     ],
     [
       "U",
-      "D",
-      "O",
-      "L",
-      "I"
+      "T",
+      "V",
+      "A",
+      "R"
     ],
     [
-      "Z",
-      "I",
+      "T",
       "R",
       "A",
-      "T"
+      "V",
+      "A"
     ],
     [
       "#",
-      "T",
+      "E",
+      "R",
       "A",
-      "C",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Období dvanácti měsíců; nový vítá ohňostroj"
+      "clue": "Zrakový orgán; také poutko na provaze"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Co se pije"
+      "clue": "Jednotlivý člověk"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Níže položené místo mezi kopci"
+      "clue": "Vytvořený tvar či celek"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Upřeně a udiveně hledět"
+      "clue": "Zelený porost louky"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Podnos na roznášení"
+      "clue": "Dějinné období, epocha"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Dávat doporučení"
+      "clue": "Prudce a rázně"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Ten, o koho se lze opřít"
+      "clue": "Řemeslník, který kuje železo"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Kulaté pečivo s tvarohem a povidly"
+      "clue": "Strach z budoucího"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Nástroj ke krájení"
+      "clue": "Míč mimo hřiště (anglicky)"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Pohybovat se pěšky"
+      "clue": "Velký barevný papoušek"
     }
   ]
 }

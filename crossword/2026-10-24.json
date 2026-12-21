@@ -5,36 +5,36 @@
   "grid": [
     [
       "#",
-      "V",
-      "O",
-      "D",
-      "A"
+      "H",
+      "N",
+      "E",
+      "D"
     ],
     [
       "#",
-      "C",
-      "L",
-      "E",
-      "N"
-    ],
-    [
-      "L",
-      "E",
-      "T",
-      "N",
-      "I"
-    ],
-    [
-      "E",
-      "L",
+      "M",
       "A",
-      "N",
+      "M",
+      "A"
+    ],
+    [
+      "P",
+      "O",
+      "C",
+      "I",
+      "T"
+    ],
+    [
+      "U",
+      "T",
+      "E",
+      "S",
       "#"
     ],
     [
-      "Z",
+      "B",
       "A",
-      "R",
+      "Z",
       "E",
       "#"
     ]
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Sloučenina vodíku a kyslíku"
+      "clue": "Bez odkladu"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Ten, kdo patří do spolku"
+      "clue": "Důvěrně matka"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Patřící do nejteplejšího období"
+      "clue": "Vnitřní prožitek"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Nadšený rozmach do práce"
+      "clue": "Strmá skalní stěna nad mořem"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Světelný jas na obzoru"
+      "clue": "Základna; opak kyseliny"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Hmyz, který dělá med"
+      "clue": "Látka, z níž se skládají tělesa"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Stůl v čele kostela"
+      "clue": "A potom, a nato"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Každý den"
+      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Zesilující zápor (~ ryba, ~ rak)"
+      "clue": "Poskytnout, věnovat"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Vědomá nepravda"
+      "clue": "Anglická hospoda"
     }
   ]
 }

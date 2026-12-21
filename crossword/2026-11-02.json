@@ -5,36 +5,36 @@
   "grid": [
     [
       "#",
-      "O",
-      "S",
-      "U",
-      "D"
-    ],
-    [
-      "#",
-      "S",
+      "P",
       "A",
-      "L",
-      "A"
-    ],
-    [
-      "K",
-      "A",
-      "C",
-      "E",
+      "S",
       "T"
     ],
     [
-      "O",
-      "D",
-      "E",
-      "V",
-      "#"
+      "#",
+      "R",
+      "U",
+      "K",
+      "A"
     ],
     [
       "P",
+      "O",
+      "T",
+      "O",
+      "M"
+    ],
+    [
       "A",
-      "K",
+      "T",
+      "O",
+      "L",
+      "#"
+    ],
+    [
+      "V",
+      "I",
+      "R",
       "A",
       "#"
     ]
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Předurčený běh života"
+      "clue": "Nastražené zařízení na zvíře"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Dlouhý pruh látky kolem krku"
+      "clue": "Horní končetina s pěti prsty"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Porážet stromy"
+      "clue": "Následně, později"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Vše, co se obléká"
+      "clue": "Korálový ostrov ve tvaru prstence"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Jednoduchý stroj na zvedání břemen"
+      "clue": "Přesvědčení bez důkazu"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Malé sídlo, obvykle rekreační"
+      "clue": "Předložka odporu"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Malý papírový nebo igelitový obal"
+      "clue": "Ten, kdo dílo vytvořil"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Pocit po odeznění tíhy"
+      "clue": "Budova, kde se učí; podle staré komedie základ života"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Poskytnout, věnovat"
+      "clue": "Na onom místě, opak sem"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Úder nohou, např. do míče"
+      "clue": "Pták s okatým vějířem"
     }
   ]
 }

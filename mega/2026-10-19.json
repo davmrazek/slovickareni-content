@@ -6,134 +6,134 @@
   "grid": [
     [
       "#",
+      "P",
+      "R",
       "O",
-      "D",
-      "#",
-      "H",
-      "U",
-      "L",
+      "T",
+      "O",
+      "N",
       "#",
       "#"
     ],
     [
+      "#",
+      "R",
+      "E",
+      "D",
+      "I",
+      "T",
+      "E",
+      "L",
+      "#"
+    ],
+    [
+      "R",
       "O",
-      "B",
+      "K",
+      "#",
+      "#",
+      "A",
+      "C",
+      "H",
+      "#"
+    ],
+    [
+      "U",
+      "D",
+      "A",
+      "N",
+      "I",
+      "#",
+      "H",
+      "A",
+      "J"
+    ],
+    [
+      "S",
+      "E",
+      "#",
+      "A",
+      "S",
+      "M",
+      "A",
+      "R",
+      "A"
+    ],
+    [
+      "T",
+      "J",
+      "#",
+      "V",
+      "L",
+      "A",
+      "T",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "D",
+      "I",
+      "A",
       "R",
       "#",
+      "D",
+      "K"
+    ],
+    [
       "O",
-      "L",
-      "O",
-      "V",
+      "B",
+      "E",
+      "C",
+      "N",
+      "I",
+      "#",
+      "C",
       "O"
     ],
     [
       "N",
       "A",
-      "Z",
-      "O",
-      "R",
+      "D",
       "#",
-      "S",
-      "Y",
-      "R"
-    ],
-    [
-      "#",
-      "#",
-      "I",
-      "V",
-      "O",
-      "#",
-      "#",
-      "L",
-      "I"
-    ],
-    [
-      "#",
-      "S",
-      "T",
+      "D",
       "E",
-      "R",
-      "K",
-      "#",
-      "I",
-      "S"
+      "S",
+      "E",
+      "T"
     ],
     [
-      "S",
-      "M",
-      "E",
-      "R",
       "#",
-      "O",
-      "V",
-      "C",
+      "S",
+      "I",
+      "P",
+      "#",
+      "#",
+      "P",
+      "R",
       "E"
     ],
     [
-      "C",
+      "#",
+      "A",
+      "N",
+      "D",
       "I",
       "L",
-      "I",
-      "#",
-      "U",
-      "N",
-      "I",
-      "K"
-    ],
-    [
       "E",
-      "S",
-      "#",
-      "T",
-      "O",
-      "P",
-      "I",
-      "T",
+      "K",
       "#"
     ],
     [
-      "N",
-      "E",
       "#",
       "#",
-      "S",
-      "E",
-      "M",
-      "#",
-      "#"
-    ],
-    [
       "A",
-      "N",
-      "O",
-      "#",
-      "T",
-      "L",
-      "A",
-      "M",
-      "A"
-    ],
-    [
+      "F",
       "R",
-      "Y",
-      "T",
       "I",
-      "R",
-      "#",
-      "N",
-      "I",
-      "C"
-    ],
-    [
-      "#",
-      "#",
+      "K",
       "A",
-      "N",
-      "I",
-      "#",
-      "I",
-      "T",
       "#"
     ]
   ],
@@ -142,169 +142,141 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 2,
-      "clue": "Opak do (předložka)"
-    },
-    {
-      "num": 3,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Vycházková opora"
-    },
-    {
-      "num": 6,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Velikán"
+      "cells": 6,
+      "clue": "Nukleon"
     },
     {
       "num": 7,
       "row": 1,
-      "col": 4,
-      "cells": 5,
-      "clue": "Těžký kov"
+      "col": 1,
+      "cells": 7,
+      "clue": "Vedoucí"
+    },
+    {
+      "num": 9,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Léto (zast.)"
     },
     {
       "num": 10,
       "row": 2,
+      "col": 5,
+      "cells": 3,
+      "clue": "Vzdech"
+    },
+    {
+      "num": 11,
+      "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Stanovisko"
-    },
-    {
-      "num": 12,
-      "row": 2,
-      "col": 6,
-      "cells": 3,
-      "clue": "Mléčný výrobek"
-    },
-    {
-      "num": 13,
-      "row": 3,
-      "col": 2,
-      "cells": 3,
-      "clue": "Viktor, brankář"
+      "clue": "Denunciace"
     },
     {
       "num": 14,
       "row": 3,
-      "col": 7,
-      "cells": 2,
-      "clue": "Chem. zn. lithia"
+      "col": 6,
+      "cells": 3,
+      "clue": "Remízek"
     },
     {
-      "num": 15,
+      "num": 16,
       "row": 4,
-      "col": 1,
-      "cells": 5,
-      "clue": "Drobné kamení"
+      "col": 0,
+      "cells": 2,
+      "clue": "Zvratné zájmeno"
     },
     {
       "num": 17,
       "row": 4,
-      "col": 7,
-      "cells": 2,
-      "clue": "Islámský stát (zkr.)"
-    },
-    {
-      "num": 18,
-      "row": 5,
-      "col": 0,
-      "cells": 4,
-      "clue": "Orientace"
+      "col": 3,
+      "cells": 6,
+      "clue": "Metropole Eritreje"
     },
     {
       "num": 19,
       "row": 5,
-      "col": 5,
+      "col": 0,
+      "cells": 2,
+      "clue": "To jest (zkr.)"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 3,
       "cells": 4,
-      "clue": "Bečící zvíře"
+      "clue": "Vanout"
     },
     {
       "num": 21,
       "row": 6,
-      "col": 0,
+      "col": 2,
       "cells": 4,
-      "clue": "Aneb"
+      "clue": "Kalendář"
     },
     {
       "num": 22,
       "row": 6,
-      "col": 5,
-      "cells": 4,
-      "clue": "Útěk"
-    },
-    {
-      "num": 23,
-      "row": 7,
-      "col": 0,
+      "col": 7,
       "cells": 2,
-      "clue": "Snížené E"
+      "clue": "Jutská země (kód)"
     },
     {
       "num": 24,
       "row": 7,
-      "col": 3,
-      "cells": 5,
-      "clue": "Vytápět"
+      "col": 0,
+      "cells": 6,
+      "clue": "Komunální"
     },
     {
       "num": 26,
-      "row": 8,
-      "col": 0,
+      "row": 7,
+      "col": 7,
       "cells": 2,
-      "clue": "Chem. zn. neonu"
+      "clue": "Chem. zn. kobaltu"
     },
     {
       "num": 27,
       "row": 8,
-      "col": 4,
+      "col": 0,
       "cells": 3,
-      "clue": "Na toto místo"
+      "clue": "Výše než"
     },
     {
       "num": 28,
-      "row": 9,
-      "col": 0,
-      "cells": 3,
-      "clue": "Přitakání"
+      "row": 8,
+      "col": 4,
+      "cells": 5,
+      "clue": "Počet přikázání"
     },
     {
       "num": 30,
       "row": 9,
-      "col": 4,
-      "cells": 5,
-      "clue": "Chřtán zvířete"
+      "col": 1,
+      "cells": 3,
+      "clue": "Střela luku"
+    },
+    {
+      "num": 32,
+      "row": 9,
+      "col": 6,
+      "cells": 3,
+      "clue": "Spor (kniž.)"
     },
     {
       "num": 33,
       "row": 10,
-      "col": 0,
-      "cells": 5,
-      "clue": "Obrněný jezdec"
-    },
-    {
-      "num": 35,
-      "row": 10,
-      "col": 6,
-      "cells": 3,
-      "clue": "Nula"
+      "col": 1,
+      "cells": 7,
+      "clue": "Cherubínek"
     },
     {
       "num": 36,
       "row": 11,
       "col": 2,
-      "cells": 3,
-      "clue": "Zesílený zápor"
-    },
-    {
-      "num": 37,
-      "row": 11,
-      "col": 6,
-      "cells": 2,
-      "clue": "Kód Itálie"
+      "cells": 6,
+      "clue": "Světadíl Kilimandžára"
     }
   ],
   "down": [
@@ -312,127 +284,148 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Jeden i druhý"
+      "cells": 6,
+      "clue": "Odbyt"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
-      "cells": 7,
-      "clue": "Majitel"
+      "cells": 4,
+      "clue": "Tok"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 4,
-      "cells": 5,
-      "clue": "Film hrůzy"
+      "col": 3,
+      "cells": 2,
+      "clue": "Předložka původu"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 5,
+      "col": 4,
       "cells": 2,
-      "clue": "Brť"
+      "clue": "Chem. zn. titanu"
     },
     {
       "num": 5,
       "row": 0,
-      "col": 6,
+      "col": 5,
       "cells": 3,
-      "clue": "Loterijní lístek"
+      "clue": "Pavel křestním jménem"
     },
     {
       "num": 6,
-      "row": 1,
-      "col": 0,
-      "cells": 2,
-      "clue": "Zájmeno 3. osoby"
+      "row": 0,
+      "col": 6,
+      "cells": 6,
+      "clue": "Dovolit"
     },
     {
       "num": 8,
       "row": 1,
       "col": 7,
-      "cells": 7,
-      "clue": "Vykreslit"
+      "cells": 4,
+      "clue": "Prášil"
     },
     {
       "num": 9,
-      "row": 1,
-      "col": 8,
-      "cells": 6,
-      "clue": "Tvrdý problém (hovor.)"
+      "row": 2,
+      "col": 0,
+      "cells": 4,
+      "clue": "Zvětšování"
     },
     {
-      "num": 11,
-      "row": 2,
+      "num": 12,
+      "row": 3,
       "col": 3,
+      "cells": 5,
+      "clue": "Mimoto"
+    },
+    {
+      "num": 13,
+      "row": 3,
+      "col": 4,
       "cells": 6,
-      "clue": "Zkontrolovat"
+      "clue": "Ostrov gejzírů"
     },
     {
       "num": 15,
-      "row": 4,
-      "col": 1,
-      "cells": 7,
-      "clue": "Namíchaný"
-    },
-    {
-      "num": 16,
-      "row": 4,
-      "col": 5,
-      "cells": 6,
-      "clue": "Lázeň"
+      "row": 3,
+      "col": 8,
+      "cells": 2,
+      "clue": "Zájmeno 1. osoby"
     },
     {
       "num": 18,
-      "row": 5,
-      "col": 0,
-      "cells": 6,
-      "clue": "Předloha filmu"
+      "row": 4,
+      "col": 5,
+      "cells": 5,
+      "clue": "Jméno Terezie (panovnice)"
     },
     {
-      "num": 20,
-      "row": 5,
-      "col": 6,
-      "cells": 7,
-      "clue": "Smyslové poznání"
+      "num": 21,
+      "row": 6,
+      "col": 2,
+      "cells": 6,
+      "clue": "Řeka v ČR"
+    },
+    {
+      "num": 22,
+      "row": 6,
+      "col": 7,
+      "cells": 6,
+      "clue": "Dítko ženského rodu"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 8,
+      "cells": 4,
+      "clue": "Kočičí mládě"
+    },
+    {
+      "num": 24,
+      "row": 7,
+      "col": 0,
+      "cells": 2,
+      "clue": "Muž"
     },
     {
       "num": 25,
       "row": 7,
-      "col": 4,
-      "cells": 5,
-      "clue": "Čepel"
+      "col": 1,
+      "cells": 4,
+      "clue": "Kontrabas"
     },
     {
       "num": 29,
-      "row": 9,
-      "col": 2,
-      "cells": 3,
-      "clue": "Šik křestním jménem"
+      "row": 8,
+      "col": 6,
+      "cells": 4,
+      "clue": "Slanina"
     },
     {
       "num": 31,
       "row": 9,
-      "col": 7,
+      "col": 3,
       "cells": 3,
-      "clue": "Vlastnit"
-    },
-    {
-      "num": 32,
-      "row": 9,
-      "col": 8,
-      "cells": 2,
-      "clue": "Třebas (kniž.)"
+      "clue": "Přenosný dokument (zkr.)"
     },
     {
       "num": 34,
       "row": 10,
-      "col": 3,
+      "col": 4,
       "cells": 2,
-      "clue": "Chem. zn. india"
+      "clue": "Chem. zn. iridia"
+    },
+    {
+      "num": 35,
+      "row": 10,
+      "col": 5,
+      "cells": 2,
+      "clue": "Tázací částice (kniž.)"
     }
   ]
 }

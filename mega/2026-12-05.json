@@ -6,134 +6,134 @@
   "grid": [
     [
       "#",
-      "S",
-      "T",
-      "U",
-      "P",
-      "E",
-      "N",
-      "#",
-      "#"
-    ],
-    [
       "#",
       "P",
-      "O",
       "R",
-      "U",
       "S",
-      "I",
-      "T",
-      "#"
+      "#",
+      "#",
+      "J",
+      "A"
     ],
     [
-      "S",
-      "O",
       "K",
-      "O",
-      "L",
-      "#",
-      "K",
+      "U",
+      "R",
       "A",
-      "T"
+      "K",
+      "#",
+      "C",
+      "I",
+      "N"
     ],
     [
       "E",
-      "R",
-      "I",
-      "K",
-      "#",
-      "#",
+      "S",
       "O",
+      "#",
+      "#",
+      "P",
+      "I",
+      "T",
+      "I"
+    ],
+    [
+      "R",
+      "E",
+      "V",
+      "#",
+      "V",
+      "U",
+      "Z",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "T",
+      "A",
       "K",
+      "T",
+      "#",
+      "I",
+      "V",
       "O"
     ],
     [
-      "D",
-      "N",
-      "O",
-      "#",
-      "V",
+      "B",
+      "R",
       "Z",
-      "L",
+      "D",
+      "I",
+      "T",
+      "#",
+      "S",
+      "N"
+    ],
+    [
+      "B",
+      "I",
+      "#",
+      "O",
+      "P",
+      "R",
+      "O",
+      "T",
+      "I"
+    ],
+    [
+      "C",
+      "T",
+      "K",
+      "#",
+      "N",
+      "I",
+      "V",
+      "A",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "A",
+      "B",
       "Y",
-      "K"
+      "#",
+      "E",
+      "V",
+      "A"
     ],
     [
       "M",
-      "Y",
-      "#",
-      "#",
       "O",
-      "N",
+      "D",
+      "A",
+      "#",
+      "#",
+      "R",
+      "A",
+      "D"
+    ],
+    [
+      "O",
+      "B",
+      "R",
+      "#",
+      "U",
+      "L",
       "I",
-      "#",
-      "#"
+      "T",
+      "A"
     ],
     [
-      "#",
-      "#",
-      "P",
-      "O",
-      "D",
-      "#",
-      "#",
-      "K",
-      "S"
-    ],
-    [
-      "V",
-      "L",
-      "A",
-      "D",
+      "C",
       "A",
       "#",
-      "K",
-      "O",
-      "P"
-    ],
-    [
-      "L",
-      "E",
+      "#",
+      "Z",
+      "I",
       "T",
       "#",
-      "#",
-      "K",
-      "O",
-      "L",
-      "O"
-    ],
-    [
-      "K",
-      "D",
-      "E",
-      "#",
-      "P",
-      "R",
-      "S",
-      "E",
-      "T"
-    ],
-    [
-      "#",
-      "A",
-      "N",
-      "D",
-      "R",
-      "O",
-      "I",
-      "D",
-      "#"
-    ],
-    [
-      "#",
-      "#",
-      "T",
-      "R",
-      "O",
-      "J",
-      "K",
-      "A",
       "#"
     ]
   ],
@@ -141,291 +141,333 @@
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 6,
-      "clue": "Úroveň"
+      "col": 2,
+      "cells": 3,
+      "clue": "Ňadro"
     },
     {
-      "num": 7,
+      "num": 4,
+      "row": 0,
+      "col": 7,
+      "cells": 2,
+      "clue": "Ego"
+    },
+    {
+      "num": 6,
       "row": 1,
-      "col": 1,
-      "cells": 7,
-      "clue": "Poškodit"
+      "col": 0,
+      "cells": 5,
+      "clue": "Nikotinista"
+    },
+    {
+      "num": 8,
+      "row": 1,
+      "col": 6,
+      "cells": 3,
+      "clue": "Skutek"
     },
     {
       "num": 9,
       "row": 2,
       "col": 0,
-      "cells": 5,
-      "clue": "Tyršova jednota"
+      "cells": 3,
+      "clue": "Nejvyšší karta"
     },
     {
       "num": 10,
       "row": 2,
-      "col": 6,
+      "col": 5,
+      "cells": 4,
+      "clue": "Nápoj"
+    },
+    {
+      "num": 11,
+      "row": 3,
+      "col": 0,
       "cells": 3,
-      "clue": "Popravčí"
+      "clue": "Hukot"
     },
     {
       "num": 12,
       "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Satie křestním jménem"
+      "col": 4,
+      "cells": 3,
+      "clue": "Vagon"
     },
     {
       "num": 13,
-      "row": 3,
-      "col": 6,
-      "cells": 3,
-      "clue": "Smyčka"
-    },
-    {
-      "num": 14,
       "row": 4,
-      "col": 0,
-      "cells": 3,
-      "clue": "Spodek nádoby"
+      "col": 1,
+      "cells": 4,
+      "clue": "Rytmus"
     },
     {
       "num": 15,
       "row": 4,
-      "col": 4,
-      "cells": 5,
-      "clue": "Štkaní"
-    },
-    {
-      "num": 17,
-      "row": 5,
-      "col": 0,
-      "cells": 2,
-      "clue": "Zájmeno 1. osoby mn. č."
+      "col": 6,
+      "cells": 3,
+      "clue": "Viktor, brankář"
     },
     {
       "num": 18,
       "row": 5,
-      "col": 4,
-      "cells": 3,
-      "clue": "Zájmeno 3. osoby mn. č."
+      "col": 0,
+      "cells": 6,
+      "clue": "Zdržovat"
     },
     {
-      "num": 19,
-      "row": 6,
-      "col": 2,
-      "cells": 3,
-      "clue": "Níže než"
+      "num": 20,
+      "row": 5,
+      "col": 7,
+      "cells": 2,
+      "clue": "Znak stanna"
     },
     {
       "num": 21,
       "row": 6,
-      "col": 7,
+      "col": 0,
       "cells": 2,
-      "clue": "Kus (zkr.)"
+      "clue": "Chem. zn. bismutu"
     },
     {
-      "num": 23,
+      "num": 22,
+      "row": 6,
+      "col": 3,
+      "cells": 6,
+      "clue": "Naproti"
+    },
+    {
+      "num": 24,
       "row": 7,
       "col": 0,
-      "cells": 5,
-      "clue": "Kabinet"
-    },
-    {
-      "num": 25,
-      "row": 7,
-      "col": 6,
       "cells": 3,
-      "clue": "Úder do míče"
+      "clue": "Tisková agentura (zkr.)"
     },
     {
       "num": 26,
-      "row": 8,
-      "col": 0,
-      "cells": 3,
-      "clue": "Rok (2. p. mn. č.)"
+      "row": 7,
+      "col": 4,
+      "cells": 4,
+      "clue": "Říční luh"
     },
     {
       "num": 27,
       "row": 8,
-      "col": 5,
-      "cells": 4,
-      "clue": "Bicykl"
-    },
-    {
-      "num": 28,
-      "row": 9,
-      "col": 0,
+      "col": 2,
       "cells": 3,
-      "clue": "Tázací příslovce místa"
+      "clue": "Spojka účelová"
     },
     {
       "num": 29,
+      "row": 8,
+      "col": 6,
+      "cells": 3,
+      "clue": "Pilarová, zpěvačka"
+    },
+    {
+      "num": 31,
       "row": 9,
+      "col": 0,
+      "cells": 4,
+      "clue": "Poslední výkřik"
+    },
+    {
+      "num": 33,
+      "row": 9,
+      "col": 6,
+      "cells": 3,
+      "clue": "Vyznamenání"
+    },
+    {
+      "num": 34,
+      "row": 10,
+      "col": 0,
+      "cells": 3,
+      "clue": "Velikán"
+    },
+    {
+      "num": 35,
+      "row": 10,
       "col": 4,
       "cells": 5,
-      "clue": "Lít z nebe"
+      "clue": "Domek hlemýždě"
     },
     {
-      "num": 30,
-      "row": 10,
-      "col": 1,
-      "cells": 7,
-      "clue": "Mobilní systém"
-    },
-    {
-      "num": 32,
+      "num": 37,
       "row": 11,
-      "col": 2,
-      "cells": 6,
-      "clue": "Bronz (hovor.)"
+      "col": 0,
+      "cells": 2,
+      "clue": "Kód Kanady"
+    },
+    {
+      "num": 38,
+      "row": 11,
+      "col": 4,
+      "cells": 3,
+      "clue": "Bydlet"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 6,
-      "clue": "Diskutabilní"
+      "clue": "Motouz"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Japonská metropole"
+      "col": 3,
+      "cells": 2,
+      "clue": "Egyptský bůh slunce"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
-      "cells": 4,
-      "clue": "Kupón"
+      "col": 4,
+      "cells": 2,
+      "clue": "Kód Slovenska"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
+      "col": 7,
       "cells": 3,
-      "clue": "Polovina"
+      "clue": "Ubírat se"
     },
     {
       "num": 5,
       "row": 0,
-      "col": 5,
-      "cells": 2,
-      "clue": "Kód Španělska"
+      "col": 8,
+      "cells": 3,
+      "clue": "Zesílený zápor"
     },
     {
       "num": 6,
-      "row": 0,
-      "col": 6,
-      "cells": 6,
-      "clue": "Rozhodně ne"
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Šípek"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 1,
+      "cells": 7,
+      "clue": "Uspořit"
     },
     {
       "num": 8,
       "row": 1,
-      "col": 7,
+      "col": 6,
       "cells": 4,
-      "clue": "Též (hovor.)"
+      "clue": "Nepovědomý"
     },
     {
-      "num": 9,
+      "num": 10,
       "row": 2,
-      "col": 0,
-      "cells": 4,
-      "clue": "Počet trpaslíků"
+      "col": 5,
+      "cells": 2,
+      "clue": "Chem. zn. plutonia"
     },
     {
-      "num": 11,
-      "row": 2,
-      "col": 8,
-      "cells": 3,
-      "clue": "Proud"
-    },
-    {
-      "num": 15,
-      "row": 4,
+      "num": 12,
+      "row": 3,
       "col": 4,
-      "cells": 4,
-      "clue": "Aqua (lat.)"
+      "cells": 6,
+      "clue": "Žertovný"
+    },
+    {
+      "num": 14,
+      "row": 4,
+      "col": 3,
+      "cells": 3,
+      "clue": "Která osoba?"
     },
     {
       "num": 16,
       "row": 4,
-      "col": 5,
-      "cells": 2,
-      "clue": "Značka prvku s protonovým číslem 30"
+      "col": 7,
+      "cells": 7,
+      "clue": "Zvedat se z postele"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 8,
+      "cells": 3,
+      "clue": "Zájmeno 3. osoby mn. č."
+    },
+    {
+      "num": 18,
+      "row": 5,
+      "col": 0,
+      "cells": 3,
+      "clue": "Londýnský vysílač (zkr.)"
     },
     {
       "num": 19,
-      "row": 6,
-      "col": 2,
-      "cells": 6,
-      "clue": "Ochrana vynálezu"
-    },
-    {
-      "num": 20,
-      "row": 6,
-      "col": 3,
-      "cells": 2,
-      "clue": "Opak do (předložka)"
-    },
-    {
-      "num": 21,
-      "row": 6,
-      "col": 7,
-      "cells": 6,
-      "clue": "Vánoční píseň"
-    },
-    {
-      "num": 22,
-      "row": 6,
-      "col": 8,
-      "cells": 4,
-      "clue": "Reklamní klip"
+      "row": 5,
+      "col": 5,
+      "cells": 3,
+      "clue": "Počet mušketýrů"
     },
     {
       "num": 23,
-      "row": 7,
-      "col": 0,
-      "cells": 3,
-      "clue": "Canis lupus"
-    },
-    {
-      "num": 24,
-      "row": 7,
-      "col": 1,
-      "cells": 4,
-      "clue": "Jen (~ že)"
+      "row": 6,
+      "col": 6,
+      "cells": 6,
+      "clue": "Zkontrolovat"
     },
     {
       "num": 25,
       "row": 7,
-      "col": 6,
-      "cells": 5,
-      "clue": "Nákupní ~"
-    },
-    {
-      "num": 27,
-      "row": 8,
-      "col": 5,
+      "col": 2,
       "cells": 4,
-      "clue": "Uniforma"
+      "clue": "Širší výběr"
     },
     {
-      "num": 29,
-      "row": 9,
-      "col": 4,
+      "num": 28,
+      "row": 8,
+      "col": 3,
+      "cells": 2,
+      "clue": "Dokonce (kniž.)"
+    },
+    {
+      "num": 30,
+      "row": 8,
+      "col": 8,
       "cells": 3,
-      "clue": "Za (lat.)"
+      "clue": "Lovelaceová, průkopnice programování"
     },
     {
       "num": 31,
+      "row": 9,
+      "col": 0,
+      "cells": 3,
+      "clue": "Vláda"
+    },
+    {
+      "num": 32,
+      "row": 9,
+      "col": 1,
+      "cells": 3,
+      "clue": "Jeden i druhý"
+    },
+    {
+      "num": 35,
       "row": 10,
-      "col": 3,
+      "col": 4,
       "cells": 2,
-      "clue": "Titul před jménem (zkr.)"
+      "clue": "Již"
+    },
+    {
+      "num": 36,
+      "row": 10,
+      "col": 5,
+      "cells": 2,
+      "clue": "Chem. zn. lithia"
     }
   ]
 }

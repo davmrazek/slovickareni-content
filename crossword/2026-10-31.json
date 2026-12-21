@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "P",
-      "A",
       "S",
-      "T"
+      "T",
+      "U",
+      "D"
     ],
     [
       "#",
-      "R",
+      "P",
       "U",
-      "K",
+      "S",
       "A"
     ],
     [
-      "P",
-      "O",
-      "T",
-      "O",
-      "M"
+      "C",
+      "I",
+      "N",
+      "I",
+      "T"
     ],
     [
-      "A",
-      "T",
       "O",
+      "S",
+      "E",
       "L",
       "#"
     ],
     [
-      "S",
+      "Z",
+      "E",
+      "L",
       "I",
-      "R",
-      "A",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Nastražené zařízení na zvíře"
+      "clue": "Pocit trapnosti a červenání"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Horní končetina s pěti prsty"
+      "clue": "Polibek; hovorově ústa"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Následně, později"
+      "clue": "Konat, jednat"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Korálový ostrov ve tvaru prstence"
+      "clue": "Dlouhouchý příbuzný koně"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Žlutý prvek zapáchající po zápalkách"
+      "clue": "Košťálová zelenina do sudu"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Předložka odporu"
+      "clue": "Pravděpodobněji"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Ten, kdo dílo vytvořil"
+      "clue": "Průchod ražený skrz kopec"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Budova, kde se učí; podle staré komedie základ života"
+      "clue": "Vynaložená námaha"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Na onom místě, opak sem"
+      "clue": "Poskytnout, věnovat"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Řemen kolem beder; také doklad na cesty"
+      "clue": "Vztažné zájmeno: řekl to nahlas, ~ nikdo nečekal"
     }
   ]
 }

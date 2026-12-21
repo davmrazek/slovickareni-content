@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "S",
-      "T",
-      "A",
-      "T"
-    ],
-    [
-      "#",
       "M",
       "I",
-      "R",
-      "A"
-    ],
-    [
-      "S",
-      "A",
-      "C",
-      "E",
-      "K"
-    ],
-    [
-      "M",
-      "L",
-      "H",
-      "A",
+      "T",
       "#"
     ],
     [
       "S",
-      "T",
-      "Y",
+      "O",
+      "K",
+      "O",
+      "L"
+    ],
+    [
+      "U",
+      "D",
+      "O",
       "L",
+      "I"
+    ],
+    [
+      "M",
+      "E",
+      "N",
+      "I",
+      "T"
+    ],
+    [
+      "#",
+      "L",
+      "A",
+      "K",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Země s vládou a hranicemi; nebo se odehrát"
+      "cells": 3,
+      "clue": "Vlastnit; nebo ~ se k světu"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Rozsah, stupeň něčeho"
+      "col": 0,
+      "cells": 5,
+      "clue": "Dravý pták; nebo česká tělovýchovná organizace"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Malý papírový nebo igelitový obal"
+      "clue": "Níže položené místo mezi kopci"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Oblak u země"
+      "cells": 5,
+      "clue": "Přetvářet do jiné podoby; také ~ peníze v bance"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Osobitý způsob provedení"
+      "col": 1,
+      "cells": 3,
+      "clue": "Nátěr na nehty nebo na dřevo"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Sklovitý povlak na plechovém hrnci"
+      "clue": "Zmenšená napodobenina; nebo osoba předvádějící oděvy"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Vydávající málo zvuku"
+      "clue": "Náboženský obraz; nebo symbol na displeji"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Ohraničený soubor budov"
+      "clue": "Takové množství (~ práce)"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Tímto způsobem"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Krátká textová zpráva"
+      "clue": "Nežádoucí zvuk v pozadí; také ~ lesa"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Nalévat; nebo ~ jako z konve"
     }
   ]
 }

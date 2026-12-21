@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
+      "#",
       "P",
-      "U",
-      "D",
-      "A",
-      "#"
-    ],
-    [
-      "U",
-      "N",
-      "O",
-      "R",
-      "#"
-    ],
-    [
       "L",
-      "E",
-      "T",
-      "E",
+      "O",
       "T"
     ],
     [
       "#",
-      "S",
+      "R",
       "E",
-      "N",
-      "O"
+      "P",
+      "A"
     ],
     [
-      "#",
-      "T",
-      "K",
+      "P",
       "A",
-      "N"
+      "T",
+      "E",
+      "K"
+    ],
+    [
+      "U",
+      "V",
+      "E",
+      "R",
+      "#"
+    ],
+    [
+      "B",
+      "O",
+      "T",
+      "A",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Zemina; také prostor pod střechou"
+      "clue": "Ohrazení pozemku"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Nejkratší měsíc"
+      "clue": "Kořenová zelenina, ze které se vaří cukr"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Pohybovat se vzduchem"
+      "clue": "Poslední pracovní den"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Půjčka od banky"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Usušená tráva pro dobytek"
-    },
-    {
-      "num": 9,
       "row": 4,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Vrstva buněk stejné funkce"
+      "clue": "Obuv na nohu"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Polovina (~ litru)"
+      "col": 1,
+      "cells": 5,
+      "clue": "Soubor zákonů; nárok"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Zvednout břemeno; odvléct člověka"
+      "clue": "Pohybovat se vzduchem"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
+      "col": 3,
       "cells": 5,
-      "clue": "Lehké přiložení prstů"
+      "clue": "Zpívané jevištní dílo"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Kruhové jeviště pro zápasy a představení"
-    },
-    {
-      "num": 7,
-      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Zvuk určité výšky"
+      "clue": "Tímto způsobem"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Anglická hospoda"
     }
   ]
 }

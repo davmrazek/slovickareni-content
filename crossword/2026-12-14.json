@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "H",
-      "R",
-      "E",
-      "B"
-    ],
-    [
-      "#",
-      "M",
-      "A",
-      "M",
-      "A"
-    ],
-    [
-      "H",
-      "O",
       "D",
-      "I",
-      "T"
-    ],
-    [
-      "U",
-      "T",
       "E",
-      "S",
+      "N",
       "#"
     ],
     [
-      "T",
+      "S",
       "A",
-      "K",
+      "M",
+      "A",
+      "N"
+    ],
+    [
+      "U",
+      "S",
+      "I",
+      "L",
+      "I"
+    ],
+    [
+      "D",
       "E",
+      "S",
+      "E",
+      "T"
+    ],
+    [
+      "#",
+      "N",
+      "E",
+      "Z",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Kovová jehla zatloukaná kladivem; zlatý bývá vrcholem večera"
+      "cells": 3,
+      "clue": "Doba mezi dvěma nocemi, 24 hodin"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Důvěrně matka"
+      "col": 0,
+      "cells": 5,
+      "clue": "Léčitel kmene, který bubnuje a upadá do transu"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Vrhnout do dálky"
+      "clue": "Vynaložená námaha"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Strmá skalní stěna nad mořem"
+      "cells": 5,
+      "clue": "Počet prstů na rukou"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Rovněž, taktéž"
+      "col": 1,
+      "cells": 3,
+      "clue": "Spojka ve srovnání (větší ~ ty)"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Látka, z níž se skládají tělesa"
+      "clue": "Růžová tkáň, ze které rostou zuby"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Jedna vodorovná řada písmen"
+      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
+      "clue": "Objevený předmět; lékařský závěr"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Pociťovat strach (~ se)"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Závod na zpracování kovu"
+      "clue": "Dřevěná nádoba na pivo"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Tenké vlákno na šití; také ~ příběhu"
     }
   ]
 }

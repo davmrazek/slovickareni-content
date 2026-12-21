@@ -5,441 +5,462 @@
   "cols": 9,
   "grid": [
     [
-      "#",
-      "#",
-      "V",
-      "P",
-      "R",
-      "E",
-      "D",
-      "#",
-      "#"
-    ],
-    [
-      "#",
-      "O",
-      "S",
-      "L",
-      "A",
-      "V",
+      "M",
       "I",
       "T",
-      "#"
-    ],
-    [
-      "O",
-      "D",
       "#",
-      "U",
-      "D",
-      "A",
-      "V",
-      "A",
-      "T"
-    ],
-    [
-      "S",
-      "P",
-      "A",
-      "S",
-      "A",
       "#",
-      "I",
-      "N",
-      "U"
-    ],
-    [
-      "M",
-      "O",
       "C",
-      "#",
-      "#",
-      "M",
-      "Z",
-      "I",
-      "K"
-    ],
-    [
+      "C",
       "A",
-      "R",
-      "#",
-      "U",
-      "N",
-      "I",
-      "E",
-      "#",
       "#"
     ],
     [
-      "#",
-      "#",
-      "P",
-      "S",
-      "A",
-      "T",
-      "#",
-      "Z",
-      "S"
-    ],
-    [
-      "V",
-      "I",
-      "R",
-      "A",
-      "#",
-      "#",
-      "T",
-      "A",
-      "M"
-    ],
-    [
-      "L",
-      "V",
-      "I",
-      "#",
-      "V",
-      "S",
-      "U",
-      "D",
-      "E"
-    ],
-    [
+      "O",
       "K",
       "A",
       "P",
-      "E",
+      "#",
+      "H",
+      "I",
+      "V",
+      "#"
+    ],
+    [
+      "C",
+      "O",
+      "#",
       "L",
-      "A",
+      "O",
+      "U",
+      "P",
+      "E",
+      "Z"
+    ],
+    [
+      "I",
+      "N",
       "#",
       "A",
-      "T"
+      "K",
+      "T",
+      "#",
+      "N",
+      "A"
     ],
     [
       "#",
-      "N",
       "A",
-      "R",
-      "A",
+      "U",
+      "T",
+      "O",
+      "#",
+      "K",
+      "U",
+      "N"
+    ],
+    [
+      "#",
+      "#",
+      "C",
+      "I",
+      "#",
+      "S",
+      "M",
+      "E",
+      "R"
+    ],
+    [
       "Z",
+      "N",
       "I",
       "T",
+      "#",
+      "N",
+      "E",
+      "#",
       "#"
     ],
     [
+      "N",
+      "I",
+      "T",
       "#",
+      "P",
+      "A",
+      "N",
+      "I",
+      "#"
+    ],
+    [
+      "A",
+      "C",
       "#",
-      "D",
+      "B",
+      "E",
+      "Z",
+      "#",
+      "L",
+      "V"
+    ],
+    [
+      "K",
+      "O",
+      "C",
+      "I",
+      "C",
+      "I",
+      "#",
+      "U",
+      "L"
+    ],
+    [
+      "#",
+      "T",
+      "A",
+      "C",
+      "#",
+      "T",
+      "E",
+      "Z",
+      "E"
+    ],
+    [
+      "#",
       "A",
       "S",
-      "E",
-      "N",
+      "I",
       "#",
-      "#"
+      "#",
+      "S",
+      "E",
+      "K"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Kupředu"
-    },
-    {
-      "num": 6,
-      "row": 1,
-      "col": 1,
-      "cells": 7,
-      "clue": "Uctít večírkem"
-    },
-    {
-      "num": 8,
-      "row": 2,
-      "col": 0,
-      "cells": 2,
-      "clue": "Opak do (předložka)"
-    },
-    {
-      "num": 9,
-      "row": 2,
-      "col": 3,
-      "cells": 6,
-      "clue": "Uvádět"
-    },
-    {
-      "num": 11,
-      "row": 3,
-      "col": 0,
-      "cells": 5,
-      "clue": "Vykoupení"
-    },
-    {
-      "num": 13,
-      "row": 3,
-      "col": 6,
-      "cells": 3,
-      "clue": "Ostatně (kniž.)"
-    },
-    {
-      "num": 14,
-      "row": 4,
       "col": 0,
       "cells": 3,
-      "clue": "Vláda"
-    },
-    {
-      "num": 15,
-      "row": 4,
-      "col": 5,
-      "cells": 4,
-      "clue": "Chvilka"
-    },
-    {
-      "num": 16,
-      "row": 5,
-      "col": 0,
-      "cells": 2,
-      "clue": "Chem. zn. argonu"
-    },
-    {
-      "num": 17,
-      "row": 5,
-      "col": 3,
-      "cells": 4,
-      "clue": "Spolek"
-    },
-    {
-      "num": 19,
-      "row": 6,
-      "col": 2,
-      "cells": 4,
-      "clue": "Zapisovat"
-    },
-    {
-      "num": 20,
-      "row": 6,
-      "col": 7,
-      "cells": 2,
-      "clue": "Škola pro děti (zkr.)"
-    },
-    {
-      "num": 22,
-      "row": 7,
-      "col": 0,
-      "cells": 4,
-      "clue": "Konfese"
-    },
-    {
-      "num": 24,
-      "row": 7,
-      "col": 6,
-      "cells": 3,
-      "clue": "Na onom místě"
-    },
-    {
-      "num": 25,
-      "row": 8,
-      "col": 0,
-      "cells": 3,
-      "clue": "Statečný"
-    },
-    {
-      "num": 26,
-      "row": 8,
-      "col": 4,
-      "cells": 5,
-      "clue": "Na každém místě"
-    },
-    {
-      "num": 28,
-      "row": 9,
-      "col": 0,
-      "cells": 6,
-      "clue": "Soubor"
-    },
-    {
-      "num": 30,
-      "row": 9,
-      "col": 7,
-      "cells": 2,
-      "clue": "Nechť"
-    },
-    {
-      "num": 31,
-      "row": 10,
-      "col": 1,
-      "cells": 7,
-      "clue": "Vrazit"
-    },
-    {
-      "num": 33,
-      "row": 11,
-      "col": 2,
-      "cells": 5,
-      "clue": "Gingiva"
-    }
-  ],
-  "down": [
-    {
-      "num": 1,
-      "row": 0,
-      "col": 2,
-      "cells": 2,
-      "clue": "Versus (zkr.)"
-    },
-    {
-      "num": 2,
-      "row": 0,
-      "col": 3,
-      "cells": 4,
-      "clue": "Výhoda"
-    },
-    {
-      "num": 3,
-      "row": 0,
-      "col": 4,
-      "cells": 4,
-      "clue": "Doporučení"
+      "clue": "Držet"
     },
     {
       "num": 4,
       "row": 0,
       "col": 5,
       "cells": 3,
-      "clue": "Pilarová, zpěvačka"
+      "clue": "Přibližně (zkr.)"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Žlab"
+    },
+    {
+      "num": 9,
+      "row": 1,
+      "col": 5,
+      "cells": 3,
+      "clue": "Virus (zkr.)"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 0,
+      "cells": 2,
+      "clue": "Chem. zn. kobaltu"
+    },
+    {
+      "num": 11,
+      "row": 2,
+      "col": 3,
+      "cells": 6,
+      "clue": "Krádež"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 0,
+      "cells": 2,
+      "clue": "Kód Indie"
+    },
+    {
+      "num": 15,
+      "row": 3,
+      "col": 3,
+      "cells": 3,
+      "clue": "Nahé tělo v umění"
+    },
+    {
+      "num": 16,
+      "row": 3,
+      "col": 7,
+      "cells": 2,
+      "clue": "Chem. zn. sodíku"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Fáro (hovor.)"
+    },
+    {
+      "num": 19,
+      "row": 4,
+      "col": 6,
+      "cells": 3,
+      "clue": "Oř"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 2,
+      "cells": 2,
+      "clue": "Nebo (kniž.)"
+    },
+    {
+      "num": 21,
+      "row": 5,
+      "col": 5,
+      "cells": 4,
+      "clue": "Kurz"
+    },
+    {
+      "num": 22,
+      "row": 6,
+      "col": 0,
+      "cells": 4,
+      "clue": "Rozléhat se"
+    },
+    {
+      "num": 24,
+      "row": 6,
+      "col": 5,
+      "cells": 2,
+      "clue": "Zápor"
+    },
+    {
+      "num": 25,
+      "row": 7,
+      "col": 0,
+      "cells": 3,
+      "clue": "Vlákno příběhu"
+    },
+    {
+      "num": 26,
+      "row": 7,
+      "col": 4,
+      "cells": 4,
+      "clue": "Madam"
+    },
+    {
+      "num": 28,
+      "row": 8,
+      "col": 0,
+      "cells": 2,
+      "clue": "Ačkoli (kniž.)"
+    },
+    {
+      "num": 29,
+      "row": 8,
+      "col": 3,
+      "cells": 3,
+      "clue": "Předložka nedostatku"
+    },
+    {
+      "num": 30,
+      "row": 8,
+      "col": 7,
+      "cells": 2,
+      "clue": "Kód Lotyšska"
+    },
+    {
+      "num": 32,
+      "row": 9,
+      "col": 0,
+      "cells": 6,
+      "clue": "Mourkův"
+    },
+    {
+      "num": 34,
+      "row": 9,
+      "col": 7,
+      "cells": 2,
+      "clue": "Včelí příbytek"
+    },
+    {
+      "num": 35,
+      "row": 10,
+      "col": 1,
+      "cells": 3,
+      "clue": "Servírovací deska"
+    },
+    {
+      "num": 36,
+      "row": 10,
+      "col": 5,
+      "cells": 4,
+      "clue": "Tvrzení"
+    },
+    {
+      "num": 38,
+      "row": 11,
+      "col": 1,
+      "cells": 3,
+      "clue": "Přibližně"
+    },
+    {
+      "num": 39,
+      "row": 11,
+      "col": 6,
+      "cells": 3,
+      "clue": "Platební poukaz"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 0,
+      "cells": 4,
+      "clue": "Být schopen"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Symbol na ploše"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 2,
+      "cells": 2,
+      "clue": "Chem. zn. tantalu"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 5,
+      "cells": 4,
+      "clue": "Apetit"
     },
     {
       "num": 5,
       "row": 0,
       "col": 6,
-      "cells": 6,
-      "clue": "Úsek koncernu"
+      "cells": 3,
+      "clue": "Mikroprocesor"
     },
     {
       "num": 6,
-      "row": 1,
-      "col": 1,
-      "cells": 5,
-      "clue": "Vzdor"
-    },
-    {
-      "num": 7,
-      "row": 1,
+      "row": 0,
       "col": 7,
-      "cells": 4,
-      "clue": "Rozmrzání"
+      "cells": 6,
+      "clue": "Třída (fr.)"
     },
     {
       "num": 8,
-      "row": 2,
-      "col": 0,
-      "cells": 4,
-      "clue": "Číslice"
-    },
-    {
-      "num": 10,
-      "row": 2,
-      "col": 8,
-      "cells": 3,
-      "clue": "Lipid"
+      "row": 1,
+      "col": 3,
+      "cells": 6,
+      "clue": "Splácet"
     },
     {
       "num": 12,
-      "row": 3,
-      "col": 2,
-      "cells": 2,
-      "clue": "Třebas (kniž.)"
+      "row": 2,
+      "col": 4,
+      "cells": 3,
+      "clue": "Kukadlo"
     },
     {
-      "num": 15,
-      "row": 4,
-      "col": 5,
-      "cells": 3,
-      "clue": "Vlastnit"
-    },
-    {
-      "num": 17,
-      "row": 5,
-      "col": 3,
-      "cells": 3,
-      "clue": "Spojené státy (zkr.)"
+      "num": 13,
+      "row": 2,
+      "col": 8,
+      "cells": 4,
+      "clue": "Kategorie"
     },
     {
       "num": 18,
-      "row": 5,
-      "col": 4,
-      "cells": 2,
-      "clue": "Předložka s 6. pádem"
+      "row": 4,
+      "col": 2,
+      "cells": 4,
+      "clue": "Školit"
     },
     {
       "num": 19,
-      "row": 6,
-      "col": 2,
-      "cells": 6,
-      "clue": "Pád (mluvnice)"
-    },
-    {
-      "num": 20,
-      "row": 6,
-      "col": 7,
-      "cells": 5,
-      "clue": "Vložit údaje"
+      "row": 4,
+      "col": 6,
+      "cells": 4,
+      "clue": "Pokolení"
     },
     {
       "num": 21,
-      "row": 6,
-      "col": 8,
-      "cells": 4,
-      "clue": "Mít dovoleno"
+      "row": 5,
+      "col": 5,
+      "cells": 6,
+      "clue": "Pachtit se (~ se)"
     },
     {
       "num": 22,
-      "row": 7,
+      "row": 6,
       "col": 0,
-      "cells": 3,
-      "clue": "Canis lupus"
+      "cells": 4,
+      "clue": "Erb"
     },
     {
       "num": 23,
-      "row": 7,
+      "row": 6,
       "col": 1,
-      "cells": 4,
-      "clue": "Lendl křestním jménem"
-    },
-    {
-      "num": 24,
-      "row": 7,
-      "col": 6,
-      "cells": 2,
-      "clue": "Zde (hovor.)"
+      "cells": 6,
+      "clue": "Marnost"
     },
     {
       "num": 26,
-      "row": 8,
+      "row": 7,
       "col": 4,
-      "cells": 4,
-      "clue": "Chlup na hlavě"
+      "cells": 3,
+      "clue": "Tavicí ~"
     },
     {
       "num": 27,
-      "row": 8,
-      "col": 5,
-      "cells": 4,
-      "clue": "Černý povlak z komína"
+      "row": 7,
+      "col": 7,
+      "cells": 5,
+      "clue": "Klam"
     },
     {
       "num": 29,
-      "row": 9,
+      "row": 8,
       "col": 3,
-      "cells": 3,
-      "clue": "Letopočet"
+      "cells": 4,
+      "clue": "Soubor bubnů"
     },
     {
-      "num": 32,
+      "num": 31,
+      "row": 8,
+      "col": 8,
+      "cells": 4,
+      "clue": "Přívěs"
+    },
+    {
+      "num": 33,
+      "row": 9,
+      "col": 2,
+      "cells": 3,
+      "clue": "Doba"
+    },
+    {
+      "num": 37,
       "row": 10,
       "col": 6,
       "cells": 2,
-      "clue": "Chem. zn. india"
+      "clue": "Kód Španělska"
     }
   ]
 }

@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "P",
-      "A",
-      "K",
-      "A",
-      "#"
-    ],
-    [
-      "U",
-      "K",
-      "O",
+      "#",
       "R",
+      "O",
+      "K",
       "#"
     ],
     [
-      "L",
-      "O",
-      "V",
+      "K",
+      "A",
+      "B",
+      "A",
+      "T"
+    ],
+    [
       "E",
-      "C"
+      "M",
+      "I",
+      "S",
+      "E"
+    ],
+    [
+      "Z",
+      "E",
+      "L",
+      "E",
+      "N"
     ],
     [
       "#",
-      "R",
-      "A",
-      "N",
-      "O"
-    ],
-    [
-      "#",
-      "D",
-      "R",
-      "A",
-      "P"
+      "C",
+      "I",
+      "L",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 4,
-      "clue": "Jednoduchý stroj na zvedání břemen"
+      "col": 1,
+      "cells": 3,
+      "clue": "Období dvanácti měsíců; nový vítá ohňostroj"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 4,
-      "clue": "Na újmu (na ~ kvality)"
+      "cells": 5,
+      "clue": "Svrchní zimní oděv; také kapela z Teplic"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Ten, kdo stopuje a skolí zvěř"
+      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Barva listů a trávy; městská roste v parcích"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Začátek dne"
-    },
-    {
-      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 4,
-      "clue": "Ostrý nehet kočky nebo dravce"
+      "cells": 3,
+      "clue": "Místo, kam směřuje cesta; meta"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Polovina (~ litru)"
+      "col": 1,
+      "cells": 5,
+      "clue": "Vymezení rozsahu; v jakém ~i se to odehrává"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Souzvuk více tónů"
+      "clue": "Pšenice, žito a podobné plodiny"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
+      "col": 3,
       "cells": 5,
-      "clue": "Řemeslník, který kuje železo"
+      "clue": "Štěkavý průvodce nachlazení"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Kruhové jeviště pro zápasy a představení"
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Vyjadřuje přání: ~ by to byla pravda"
     },
     {
-      "num": 7,
-      "row": 2,
+      "num": 5,
+      "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Spletené vlasy"
+      "clue": "Ukazovací zájmeno rodu mužského (~ dům)"
     }
   ]
 }

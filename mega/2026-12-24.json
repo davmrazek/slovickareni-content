@@ -5,136 +5,136 @@
   "cols": 9,
   "grid": [
     [
-      "V",
+      "P",
+      "L",
       "A",
-      "N",
-      "A",
-      "#",
-      "#",
       "Z",
-      "A",
+      "#",
+      "#",
+      "P",
+      "O",
       "#"
     ],
     [
-      "O",
-      "B",
+      "M",
       "E",
-      "C",
+      "N",
+      "A",
       "#",
-      "K",
+      "T",
+      "A",
+      "N",
+      "K"
+    ],
+    [
+      "#",
+      "S",
+      "I",
+      "R",
+      "#",
+      "V",
+      "R",
+      "E",
+      "D"
+    ],
+    [
+      "M",
+      "O",
+      "T",
+      "I",
+      "V",
+      "#",
+      "A",
+      "N",
+      "O"
+    ],
+    [
+      "O",
+      "T",
+      "A",
+      "#",
+      "N",
+      "A",
+      "D",
+      "#",
+      "#"
+    ],
+    [
+      "R",
+      "H",
+      "#",
+      "#",
       "U",
-      "B",
-      "A"
-    ],
-    [
-      "S",
-      "E",
-      "K",
-      "#",
-      "#",
-      "A",
       "Z",
-      "Y",
-      "L"
-    ],
-    [
-      "K",
-      "L",
       "A",
-      "V",
-      "E",
       "S",
-      "A",
-      "#",
       "#"
     ],
     [
       "#",
+      "O",
+      "B",
+      "E",
+      "C",
       "#",
-      "M",
-      "I",
+      "#",
+      "T",
+      "A"
+    ],
+    [
+      "#",
+      "#",
+      "L",
+      "U",
+      "K",
+      "#",
+      "T",
+      "E",
+      "D"
+    ],
+    [
+      "D",
+      "V",
+      "A",
+      "#",
+      "A",
       "L",
       "E",
       "N",
-      "E",
-      "C"
-    ],
-    [
-      "P",
-      "R",
-      "#",
-      "C",
-      "I",
-      "#",
-      "A",
-      "H",
       "A"
     ],
     [
-      "R",
+      "V",
+      "I",
+      "Z",
       "E",
-      "V",
       "#",
-      "S",
-      "V",
-      "#",
-      "M",
-      "J"
-    ],
-    [
-      "S",
-      "T",
-      "Y",
-      "S",
-      "K",
+      "E",
+      "R",
       "A",
-      "T",
-      "#",
       "#"
     ],
     [
-      "#",
-      "#",
-      "H",
-      "L",
-      "A",
-      "S",
-      "I",
-      "T",
-      "E"
-    ],
-    [
-      "Z",
-      "A",
-      "R",
-      "I",
-      "#",
-      "#",
-      "S",
-      "A",
-      "L"
-    ],
-    [
-      "S",
-      "T",
-      "A",
-      "B",
-      "#",
-      "R",
+      "D",
+      "N",
       "E",
-      "K",
+      "S",
+      "#",
+      "S",
+      "O",
+      "V",
       "A"
     ],
     [
-      "#",
-      "P",
-      "T",
-      "#",
       "#",
       "O",
       "N",
-      "E",
-      "N"
+      "#",
+      "#",
+      "K",
+      "R",
+      "A",
+      "L"
     ]
   ],
   "across": [
@@ -143,154 +143,168 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Lázeň"
+      "clue": "Místo k opalování"
     },
     {
       "num": 5,
       "row": 0,
       "col": 6,
       "cells": 2,
-      "clue": "Předložka (… plotem)"
+      "clue": "Chem. zn. polonia"
     },
     {
       "num": 7,
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Ves"
+      "clue": "Platidlo"
     },
     {
       "num": 8,
       "row": 1,
       "col": 5,
       "cells": 4,
-      "clue": "Ostrov svobody"
+      "clue": "Obrněnec"
     },
     {
       "num": 10,
       "row": 2,
-      "col": 0,
+      "col": 1,
       "cells": 3,
-      "clue": "Platební poukaz"
+      "clue": "Anglický šlechtický titul"
     },
     {
       "num": 11,
       "row": 2,
       "col": 5,
       "cells": 4,
-      "clue": "Útočiště"
+      "clue": "Hnisavá rána"
     },
     {
       "num": 12,
       "row": 3,
       "col": 0,
-      "cells": 7,
-      "clue": "Tasta"
+      "cells": 5,
+      "clue": "Pohnutka"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 6,
+      "cells": 3,
+      "clue": "Ba"
     },
     {
       "num": 15,
       "row": 4,
-      "col": 2,
-      "cells": 7,
-      "clue": "Amant"
+      "col": 0,
+      "cells": 3,
+      "clue": "Pavel křestním jménem"
+    },
+    {
+      "num": 16,
+      "row": 4,
+      "col": 4,
+      "cells": 3,
+      "clue": "Výše než"
     },
     {
       "num": 18,
       "row": 5,
       "col": 0,
       "cells": 2,
-      "clue": "Styk s veřejností (zkr.)"
+      "clue": "Chem. zn. rhodia"
     },
     {
-      "num": 20,
+      "num": 19,
       "row": 5,
-      "col": 3,
-      "cells": 2,
-      "clue": "Vylučovací spojka"
+      "col": 4,
+      "cells": 4,
+      "clue": "Ohromení"
     },
     {
       "num": 21,
-      "row": 5,
-      "col": 6,
-      "cells": 3,
-      "clue": "Hle"
-    },
-    {
-      "num": 22,
       "row": 6,
-      "col": 0,
-      "cells": 3,
-      "clue": "Burácení"
+      "col": 1,
+      "cells": 4,
+      "clue": "Ves"
     },
     {
       "num": 24,
       "row": 6,
-      "col": 4,
+      "col": 7,
       "cells": 2,
-      "clue": "Severovýchod (zkr.)"
+      "clue": "Chem. zn. tantalu"
     },
     {
       "num": 26,
-      "row": 6,
-      "col": 7,
-      "cells": 2,
-      "clue": "Měrná jednotka (zkr.)"
+      "row": 7,
+      "col": 2,
+      "cells": 3,
+      "clue": "Zbraň Robina Hooda"
     },
     {
       "num": 27,
       "row": 7,
+      "col": 6,
+      "cells": 3,
+      "clue": "Nyní"
+    },
+    {
+      "num": 28,
+      "row": 8,
       "col": 0,
-      "cells": 7,
-      "clue": "Teskně vzpomínat (~ se)"
+      "cells": 3,
+      "clue": "Dvojka"
     },
     {
       "num": 30,
       "row": 8,
-      "col": 2,
-      "cells": 7,
-      "clue": "Zvučně"
+      "col": 4,
+      "cells": 5,
+      "clue": "Vrbová, herečka"
     },
     {
-      "num": 33,
+      "num": 32,
       "row": 9,
       "col": 0,
       "cells": 4,
-      "clue": "Devátý měsíc"
+      "clue": "Vidění"
+    },
+    {
+      "num": 34,
+      "row": 9,
+      "col": 5,
+      "cells": 3,
+      "clue": "Epocha"
     },
     {
       "num": 35,
-      "row": 9,
-      "col": 6,
-      "cells": 3,
-      "clue": "Síň"
+      "row": 10,
+      "col": 0,
+      "cells": 4,
+      "clue": "V tento den"
     },
     {
       "num": 36,
       "row": 10,
-      "col": 0,
-      "cells": 4,
-      "clue": "Generalita"
-    },
-    {
-      "num": 37,
-      "row": 10,
       "col": 5,
       "cells": 4,
-      "clue": "Veletok"
+      "clue": "Noční pták"
     },
     {
       "num": 38,
       "row": 11,
       "col": 1,
       "cells": 2,
-      "clue": "Chem. zn. platiny"
+      "clue": "Muž"
     },
     {
       "num": 39,
       "row": 11,
       "col": 5,
       "cells": 4,
-      "clue": "Ten (kniž.)"
+      "clue": "Panovník"
     }
   ],
   "down": [
@@ -298,162 +312,148 @@
       "num": 1,
       "row": 0,
       "col": 0,
-      "cells": 4,
-      "clue": "Parafín"
+      "cells": 2,
+      "clue": "Značka promethia"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Oběť první vraždy"
+      "cells": 7,
+      "clue": "Africký stát"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Kamsi"
+      "clue": "Ekbergová"
     },
     {
       "num": 4,
       "row": 0,
       "col": 3,
-      "cells": 2,
-      "clue": "Třebas (kniž.)"
+      "cells": 4,
+      "clue": "Devátý měsíc"
     },
     {
       "num": 5,
       "row": 0,
       "col": 6,
       "cells": 6,
-      "clue": "Navarová křestním jménem"
+      "clue": "Přehlídka"
     },
     {
       "num": 6,
       "row": 0,
       "col": 7,
-      "cells": 3,
-      "clue": "Kéž (zast.)"
+      "cells": 4,
+      "clue": "Ten (kniž.)"
     },
     {
       "num": 8,
       "row": 1,
       "col": 5,
-      "cells": 4,
-      "clue": "Hustý pokrm"
+      "cells": 2,
+      "clue": "Obrazovka (zkr.)"
     },
     {
       "num": 9,
       "row": 1,
       "col": 8,
-      "cells": 2,
-      "clue": "Chem. zn. hliníku"
+      "cells": 3,
+      "clue": "Tázací zájmeno (na osobu)"
+    },
+    {
+      "num": 12,
+      "row": 3,
+      "col": 0,
+      "cells": 3,
+      "clue": "Černá smrt"
     },
     {
       "num": 13,
       "row": 3,
-      "col": 3,
-      "cells": 3,
-      "clue": "Plus"
-    },
-    {
-      "num": 14,
-      "row": 3,
       "col": 4,
       "cells": 6,
-      "clue": "Přemyslovna, matka Karla IV. (jméno)"
-    },
-    {
-      "num": 16,
-      "row": 4,
-      "col": 7,
-      "cells": 3,
-      "clue": "Odkašlání"
+      "clue": "Babiččin mazlík"
     },
     {
       "num": 17,
       "row": 4,
-      "col": 8,
-      "cells": 3,
-      "clue": "Nálev z lístků"
+      "col": 5,
+      "cells": 2,
+      "clue": "Teprve"
     },
     {
-      "num": 18,
+      "num": 20,
       "row": 5,
-      "col": 0,
-      "cells": 3,
-      "clue": "Hruď"
+      "col": 7,
+      "cells": 7,
+      "clue": "Vodní tok v ČR"
     },
     {
-      "num": 19,
-      "row": 5,
-      "col": 1,
-      "cells": 3,
-      "clue": "Pysk"
+      "num": 22,
+      "row": 6,
+      "col": 2,
+      "cells": 6,
+      "clue": "Šašek"
     },
     {
       "num": 23,
       "row": 6,
-      "col": 2,
-      "cells": 6,
-      "clue": "Triumfovat"
+      "col": 3,
+      "cells": 2,
+      "clue": "Chem. zn. europia"
     },
     {
       "num": 25,
       "row": 6,
-      "col": 5,
+      "col": 8,
       "cells": 3,
-      "clue": "„Srdečně …“ (závěr dopisu)"
+      "clue": "Programovací jazyk"
     },
     {
-      "num": 28,
-      "row": 7,
-      "col": 3,
-      "cells": 4,
-      "clue": "Přísaha"
-    },
-    {
-      "num": 29,
+      "num": 27,
       "row": 7,
       "col": 6,
       "cells": 5,
-      "clue": "Stísněnost"
+      "clue": "Hrůzovláda"
+    },
+    {
+      "num": 28,
+      "row": 8,
+      "col": 0,
+      "cells": 3,
+      "clue": "Nosič filmu (zkr.)"
+    },
+    {
+      "num": 29,
+      "row": 8,
+      "col": 1,
+      "cells": 4,
+      "clue": "Mok z hroznů"
     },
     {
       "num": 31,
       "row": 8,
-      "col": 7,
+      "col": 5,
       "cells": 4,
-      "clue": "Rovněž"
-    },
-    {
-      "num": 32,
-      "row": 8,
-      "col": 8,
-      "cells": 4,
-      "clue": "Švih"
+      "clue": "Třpyt"
     },
     {
       "num": 33,
       "row": 9,
-      "col": 0,
+      "col": 3,
       "cells": 2,
-      "clue": "Škola pro děti (zkr.)"
-    },
-    {
-      "num": 34,
-      "row": 9,
-      "col": 1,
-      "cells": 3,
-      "clue": "A tak podobně (zkr.)"
+      "clue": "Kód Španělska"
     },
     {
       "num": 37,
       "row": 10,
-      "col": 5,
+      "col": 8,
       "cells": 2,
-      "clue": "Kód Rumunska"
+      "clue": "Znak aluminia"
     }
   ]
 }

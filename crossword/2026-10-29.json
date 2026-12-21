@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "P",
-      "R",
+      "#",
+      "V",
+      "T",
+      "I",
+      "P"
+    ],
+    [
+      "#",
+      "L",
       "E",
       "D",
-      "#"
+      "A"
     ],
     [
-      "R",
-      "O",
-      "T",
-      "A",
-      "#"
-    ],
-    [
-      "O",
       "B",
       "A",
-      "V",
-      "A"
+      "S",
+      "E",
+      "N"
     ],
     [
-      "#",
+      "U",
+      "S",
+      "T",
+      "A",
+      "#"
+    ],
+    [
+      "S",
+      "T",
       "O",
-      "P",
-      "A",
-      "R"
-    ],
-    [
-      "#",
-      "T",
-      "A",
-      "T",
-      "A"
+      "L",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Opak slova za"
+      "clue": "Krátký příběh k zasmání"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 0,
+      "col": 1,
       "cells": 4,
-      "clue": "Vojenská jednotka"
+      "clue": "Nanejvýš, jedině"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Strach z budoucího"
+      "clue": "Dílo ve verších"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Otvor s rty a zuby"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Lehká mlha nad krajinou; také puchýřek na rtu"
-    },
-    {
-      "num": 9,
       "row": 4,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Důvěrně otec"
+      "clue": "Nábytek k jídlu"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Předložka vyjadřující účel"
+      "col": 1,
+      "cells": 5,
+      "clue": "Rodná země"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Stroj konající práci za člověka; české slovo, které dobylo svět"
+      "clue": "Směs mouky a vody před pečením"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
+      "col": 3,
       "cells": 5,
-      "clue": "Úsek cesty nebo vývoje, fáze"
+      "clue": "Vzor dokonalosti, kterého nelze dosáhnout"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Poskytovat, věnovat"
-    },
-    {
-      "num": 7,
-      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Velký barevný papoušek"
+      "clue": "Zdvořilé oslovení muže"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Hovorově autobus"
     }
   ]
 }

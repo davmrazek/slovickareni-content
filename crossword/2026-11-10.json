@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "D",
-      "O",
-      "B",
-      "A"
-    ],
-    [
-      "#",
-      "C",
-      "L",
+      "M",
       "U",
-      "N"
-    ],
-    [
-      "L",
-      "E",
-      "T",
-      "N",
-      "I"
-    ],
-    [
-      "U",
-      "R",
-      "A",
-      "D",
+      "J",
       "#"
     ],
     [
-      "P",
+      "V",
+      "O",
+      "N",
+      "E",
+      "T"
+    ],
+    [
+      "O",
+      "B",
       "A",
-      "R",
+      "V",
+      "A"
+    ],
+    [
+      "Z",
+      "I",
+      "V",
+      "I",
+      "T"
+    ],
+    [
+      "#",
+      "L",
       "A",
+      "T",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Časový úsek dějin"
+      "cells": 3,
+      "clue": "Přivlastňovací zájmeno první osoby"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Malé plavidlo s vesly"
+      "col": 0,
+      "cells": 5,
+      "clue": "Šířit příjemný pach"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Patřící do nejteplejšího období"
+      "clue": "Strach z budoucího"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Instituce vyřizující razítka"
+      "cells": 5,
+      "clue": "Zajišťovat obživu"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Vodní plyn nad hrncem"
+      "col": 1,
+      "cells": 3,
+      "clue": "Tenká dřevěná lišta v plotě; nebo káravě vyčítat"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Ženský potomek"
+      "clue": "Telefon, který nosíme v kapse"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Stůl v čele kostela"
+      "clue": "Vyčerpání po námaze"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vrchní oděv do chladu"
+      "clue": "Ukazovat se navenek (~ se)"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Zesilující zápor (~ ryba, ~ rak)"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Ukořistěná věc"
+      "clue": "Povoz tažený koňmi"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Měnit se z ledu ve vodu"
     }
   ]
 }

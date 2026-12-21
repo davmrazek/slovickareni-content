@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "P",
+      "B",
+      "I",
+      "D",
       "A",
-      "S",
+      "#"
+    ],
+    [
+      "U",
+      "K",
+      "O",
+      "N",
+      "#"
+    ],
+    [
+      "D",
+      "O",
+      "J",
+      "E",
       "T"
     ],
     [
       "#",
-      "R",
-      "U",
-      "K",
-      "A"
+      "N",
+      "E",
+      "B",
+      "O"
     ],
     [
-      "P",
-      "O",
-      "T",
-      "O",
-      "M"
-    ],
-    [
+      "#",
       "A",
-      "T",
+      "M",
       "O",
-      "L",
-      "#"
-    ],
-    [
-      "V",
-      "I",
-      "R",
-      "A",
-      "#"
+      "K"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Nastražené zařízení na zvíře"
+      "clue": "Nouze a chudoba"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Horní končetina s pěti prsty"
+      "clue": "Jednotlivá provedená činnost"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Následně, později"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Korálový ostrov ve tvaru prstence"
+      "clue": "Dorazit na místo vozem"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Přesvědčení bez důkazu"
+      "clue": "Spojka vylučovací"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Stav nepříčetného běsnění"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Předložka odporu"
+      "col": 0,
+      "cells": 3,
+      "clue": "Rozkaz slovesa existence; nebo spojka výběru"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Ten, kdo dílo vytvořil"
+      "clue": "Náboženský obraz; nebo symbol na displeji"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Budova, kde se učí; podle staré komedie základ života"
+      "clue": "Vjem, který v nás něco zanechá"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Na onom místě, opak sem"
+      "col": 3,
+      "cells": 5,
+      "clue": "Vylučovací spojka (buď – ~)"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Pták s okatým vějířem"
+      "clue": "Plynutí vody; nebo proud elektřiny"
     }
   ]
 }

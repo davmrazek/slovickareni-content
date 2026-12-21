@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "V",
-      "K",
-      "U",
-      "S"
-    ],
-    [
-      "#",
-      "Z",
+      "C",
       "O",
-      "N",
-      "A"
-    ],
-    [
-      "S",
-      "A",
-      "L",
-      "A",
-      "M"
-    ],
-    [
-      "U",
-      "D",
-      "I",
-      "V",
+      "Z",
       "#"
     ],
     [
-      "M",
-      "U",
-      "K",
+      "L",
+      "I",
+      "S",
+      "I",
+      "T"
+    ],
+    [
+      "O",
+      "S",
+      "T",
+      "R",
+      "E"
+    ],
+    [
+      "G",
       "A",
+      "R",
+      "A",
+      "Z"
+    ],
+    [
+      "#",
+      "R",
+      "Y",
+      "T",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Cit pro krásné"
+      "cells": 3,
+      "clue": "Vztažné zájmeno: řekl to nahlas, ~ nikdo nečekal"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Vymezené pásmo"
+      "col": 0,
+      "cells": 5,
+      "clue": "Být odlišný"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Uzenina nakrájená na kolečka"
+      "clue": "Prudce a rázně"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Podivení nad nečekaným"
+      "cells": 5,
+      "clue": "Přístřešek pro auto"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Dlouhé a těžké utrpení"
+      "col": 1,
+      "cells": 3,
+      "clue": "Zarývat se do země jako krtek"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Na zadní straně, opak vpředu"
+      "clue": "Panovník říše"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Tázací zájmeno na množství"
+      "clue": "Dobře řezající; také pálivý"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vyčerpání po námaze"
+      "clue": "Upřeně a udiveně hledět"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Zcela bez doprovodu"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Nežádoucí zvuk v pozadí; také ~ lesa"
+      "clue": "Záznam událostí v počítači"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Knižně: také"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "P",
-      "A",
-      "K",
+      "N",
+      "O",
+      "C",
       "#"
     ],
     [
-      "K",
+      "Z",
       "A",
-      "N",
-      "A",
-      "L"
-    ],
-    [
-      "U",
-      "M",
-      "E",
-      "N",
-      "I"
-    ],
-    [
-      "N",
-      "E",
       "B",
+      "E",
+      "R"
+    ],
+    [
       "O",
-      "T"
+      "P",
+      "I",
+      "L",
+      "Y"
+    ],
+    [
+      "K",
+      "O",
+      "L",
+      "I",
+      "K"
     ],
     [
       "#",
+      "J",
+      "I",
       "T",
-      "O",
-      "N",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Potom, následně"
+      "clue": "Doba mezi večerem a ránem; bývá svatební i probdělá"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Umělé vodní koryto; nebo stoka"
+      "clue": "Výsek obrazu kamery"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Malířství, hudba, sochařství — jedním slovem"
+      "clue": "Pod vlivem alkoholu"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Spojka příčiny: protože, vždyť"
+      "clue": "Tázací zájmeno na množství"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Zvuk určité výšky"
+      "clue": "Pohybovat se pěšky"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Schopnost vybavit si minulé; nebo RAM v počítači"
+      "clue": "Co se pije"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Vylučovací spojka (buď – ~)"
+      "clue": "Pšenice, žito a podobné plodiny"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Dělo z dob plachetnic"
+      "clue": "Postavit se problému"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Domácí kopytník tažný a jezdecký"
+      "clue": "Velký pytel na vlnu nebo chmel"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Nalévat; nebo ~ jako z konve"
+      "clue": "Hromový řev davu či zvěře"
     }
   ]
 }

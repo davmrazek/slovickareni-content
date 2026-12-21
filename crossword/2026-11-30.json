@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "E",
-      "S",
-      "E",
+      "H",
+      "N",
+      "U",
       "J"
     ],
     [
       "#",
-      "T",
-      "E",
-      "L",
-      "E"
-    ],
-    [
-      "R",
+      "M",
       "A",
-      "D",
-      "I",
-      "T"
+      "S",
+      "A"
     ],
     [
+      "V",
       "O",
-      "P",
-      "E",
+      "Z",
+      "I",
+      "K"
+    ],
+    [
+      "A",
       "T",
+      "O",
+      "L",
       "#"
     ],
     [
-      "D",
+      "Z",
       "A",
-      "T",
-      "A",
+      "R",
+      "I",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Volná úvaha na papíře"
+      "clue": "Chlévská mrva rozhazovaná na pole"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Mládě krávy"
+      "clue": "Velké množství lidí či hmoty"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Dávat doporučení"
+      "clue": "Malý vůz na tlačení"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Znovu, podruhé"
+      "clue": "Korálový ostrov ve tvaru prstence"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Uložené údaje"
+      "clue": "Devátý měsíc roku"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Úsek cesty nebo vývoje, fáze"
+      "clue": "Látka, z níž se skládají tělesa"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Spočívat na židli"
+      "clue": "Osobní stanovisko"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Nejlepší vrstva ve svém oboru"
+      "clue": "Vynaložená námaha"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Pohybovat se dopravním prostředkem"
+      "clue": "Tázací příslovce způsobu; nebo tibetský tur"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Příbuzenská linie; také mluvnická kategorie"
+      "clue": "Pruh pojiva držící kosti u sebe; před výkonem se přeje zlomit"
     }
   ]
 }
