@@ -1,6 +1,6 @@
 # slovickareni-content
 
-Daily puzzle content for the **Slovíčkaření** app, served as static files over
+Daily puzzle content for the **Luštilka** app, served as static files over
 raw.githubusercontent.com. The app fetches only *today's* file, caches it, and falls
 back to the copy bundled in the build whenever this host is unreachable — so nothing
 here is load-bearing for an offline player.
