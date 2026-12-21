@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slovíčkaření: denní české hádanky</title>
+<meta name="description" content="Osm denních hádanek v češtině: křížovka, MegaKřížovka, Slovo dne, Souvislosti, Čísla, Počty, Kostky a Dvojice. Zdarma, bez reklam a bez účtu.">
+<meta property="og:title" content="Slovíčkaření: denní české hádanky">
+<meta property="og:description" content="Osm nových hádanek každý den o půlnoci. Zdarma, bez reklam, funguje i offline.">
+<meta property="og:image" content="icon.png">
+<meta property="og:locale" content="cs_CZ">
+<meta name="theme-color" content="#f7f2e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fraunces"; font-weight: 700; src: url(fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Archivo Narrow"; font-weight: 700; src: url(fonts/ArchivoNarrow_700Bold.ttf) format("truetype"); font-display: swap; }
+  :root { --bg: #f7f2e6; --surface: #fffcf5; --ink: #191813; --muted: #5f594e; --faint: #756e62; --rule: #e1d8c4; --green: #0b7353;
+    --c1: #1f5bab; --c2: #0e7058; --c3: #447a1f; --c4: #a3550a; --c5: #7a3fae; --c6: #0a6f80; --c7: #c03a2c; --c8: #3e58b0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15140f; --surface: #1d1c16; --ink: #f1ece0; --muted: #b5ad9c; --faint: #8b8372; --rule: #33302a; --green: #3fc49a;
+      --c1: #6aa8f0; --c2: #4fcaa5; --c3: #9fd25f; --c4: #f0a948; --c5: #c08ef0; --c6: #4cc6d8; --c7: #f2806f; --c8: #8fa8f0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  .eyebrow, .label { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .78rem; color: var(--muted); }
+  .masthead { display: flex; align-items: center; gap: .8rem; margin: .3rem 0 .6rem; }
+  .logo { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; width: 40px; height: 40px; flex: none; }
+  .logo i { background: var(--ink); border-radius: 3px; }
+  .logo i:last-child { background: var(--green); }
+  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 900; font-size: clamp(2.3rem, 8vw, 3.3rem); letter-spacing: -.03em; line-height: 1.05; margin: 0; }
+  .rule { height: 3px; background: var(--ink); margin: .8rem 0 1.4rem; }
+  .lede { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.2rem; }
+  .stores { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.4rem 0 .4rem; }
+  .store { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.2rem; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: .85rem; }
+  .store.soon { border-style: dashed; color: var(--muted); border-color: var(--faint); }
+  .note { color: var(--faint); font-size: .9rem; margin: 0; }
+  h2 { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--ink); padding-top: .6rem; margin: 2.6rem 0 .4rem; }
+  ol.games { list-style: none; padding: 0; margin: 0; }
+  ol.games li { display: grid; grid-template-columns: 2.2rem 1fr; align-items: baseline; padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  .num { font-family: "Archivo Narrow", sans-serif; font-weight: 700; color: var(--faint); font-size: .9rem; }
+  .game { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.3rem; }
+  .sub { color: var(--muted); font-size: .95rem; display: block; }
+  ul.facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0 1.5rem; }
+  ul.facts li { padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  ul.facts b { font-family: "Fraunces", Georgia, serif; font-weight: 700; display: block; font-size: 1.08rem; }
+  .share { background: var(--surface); border: 1px solid var(--rule); padding: 1rem 1.1rem; font-family: ui-monospace, Menlo, monospace; font-size: .95rem; white-space: pre-line; margin: .6rem 0 0; }
+  footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Denní hádanky v češtině</div>
+  <div class="masthead">
+    <div class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <h1>Slovíčkaření</h1>
+  </div>
+  <div class="rule"></div>
+
+  <p class="lede">Osm nových hádanek každý den o půlnoci. Křížovka, Slovo dne, Souvislosti a další, psané česky pro Čechy. Na pět až deset minut u kávy nebo v tramvaji.</p>
+
+  <!-- Store links: swap each .soon span for an <a class="store" href="..."> once the listing is live. -->
+  <div class="stores" id="stores">
+    <span class="store soon">App Store · brzy</span>
+    <span class="store soon">Google Play · brzy</span>
+  </div>
+  <p class="note">Aplikace právě prochází testováním. Brzy bude ke stažení pro iPhone i Android.</p>
+
+  <h2>Dnešní hry</h2>
+  <ol class="games">
+    <li><span class="num">01</span><span><span class="game" style="color:var(--c1)">Křížovka</span><span class="sub">Mini 5×5 podle tradice švédské křížovky</span></span></li>
+    <li><span class="num">02</span><span><span class="game" style="color:var(--c2)">MegaKřížovka</span><span class="sub">Velká 9×12, když máš chuť na víc</span></span></li>
+    <li><span class="num">03</span><span><span class="game" style="color:var(--c3)">Slovo dne</span><span class="sub">Uhodni české slovo na šest pokusů</span></span></li>
+    <li><span class="num">04</span><span><span class="game" style="color:var(--c4)">Čísla</span><span class="sub">Mini sudoku 6×6</span></span></li>
+    <li><span class="num">05</span><span><span class="game" style="color:var(--c5)">Souvislosti</span><span class="sub">Najdi čtyři skupiny po čtyřech slovech</span></span></li>
+    <li><span class="num">06</span><span><span class="game" style="color:var(--c6)">Počty</span><span class="sub">Slož cílové číslo</span></span></li>
+    <li><span class="num">07</span><span><span class="game" style="color:var(--c7)">Kostky</span><span class="sub">Rozlož 12 kostek domina</span></span></li>
+    <li><span class="num">08</span><span><span class="game" style="color:var(--c8)">Dvojice</span><span class="sub">Logická mřížka 8×8 se dvěma značkami</span></span></li>
+  </ol>
+
+  <h2>Proč Slovíčkaření</h2>
+  <ul class="facts">
+    <li><b>Zdarma a bez reklam</b>Žádné vyskakovací okno, žádné předplatné.</li>
+    <li><b>Bez účtu</b>Nic nevyplňuješ, série a statistiky zůstávají v telefonu.</li>
+    <li><b>Funguje offline</b>Hádanky jsou přímo v aplikaci, signál nepotřebuješ.</li>
+    <li><b>Opravdu česky</b>Zadání i slova píší rodilí mluvčí, ne překladač.</li>
+  </ul>
+
+  <h2>Sdílej výsledek, ne řešení</h2>
+  <p>Po dohrání můžeš poslat kamarádům výsledek bez prozrazení odpovědí:</p>
+  <div class="share" aria-label="Ukázka sdíleného výsledku">Slovíčkaření 21. 12. 2026
+✅✅✅✅✅➖✅✅  7/8  🔥 5</div>
+
+  <footer>
+    <p><a href="privacy.html">Zásady ochrany osobních údajů</a></p>
+  </footer>
+</main>
+</body>
+</html>
