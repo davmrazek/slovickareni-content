@@ -45,21 +45,21 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Stavba k bydlení; nebo obchodní ~"
+      "clue": "Bydlí se v něm"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Nádobí, ze kterého se jí"
+      "clue": "Hluboký nebo mělký"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Rozrušování půdy vodou a větrem"
+      "clue": "Odnos půdy deštěm"
     },
     {
       "num": 7,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Kdo vykonává popravu"
+      "clue": "Popravčí"
     }
   ],
   "down": [
@@ -89,7 +89,7 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Zadání k řešení; nebo role"
+      "clue": "Domácí ~"
     },
     {
       "num": 3,
@@ -103,7 +103,7 @@
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Ukazovací zájmeno rodu mužského (~ dům)"
+      "clue": "Zájmeno: ~ a ta"
     },
     {
       "num": 5,

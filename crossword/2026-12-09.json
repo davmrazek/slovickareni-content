@@ -45,7 +45,7 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Období dvanácti měsíců; nový vítá ohňostroj"
+      "clue": "Doba oběhu Země kolem Slunce"
     },
     {
       "num": 4,
@@ -59,14 +59,14 @@
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Cit, silné hnutí mysli"
+      "clue": "Pocit, který nelze ovládnout rozumem"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Barva listů a trávy; městská roste v parcích"
+      "clue": "Petržel na polévku"
     },
     {
       "num": 8,
@@ -89,7 +89,7 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Prostředí kolem nějakého místa"
+      "clue": "Krajina kolem města"
     },
     {
       "num": 3,
@@ -110,7 +110,7 @@
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Ukazovací zájmeno rodu mužského (~ dům)"
+      "clue": "Ukazovací zájmeno"
     }
   ]
 }

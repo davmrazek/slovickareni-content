@@ -66,7 +66,7 @@
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Korálový ostrov ve tvaru prstence"
+      "clue": "Ostrov s lagunou"
     },
     {
       "num": 8,
@@ -89,21 +89,21 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Ten, kdo dílo vytvořil"
+      "clue": "Kdo napsal knihu"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Budova, kde se učí; podle staré komedie základ života"
+      "clue": "Gymnázium nebo základka"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Na onom místě, opak sem"
+      "clue": "Ne zde"
     },
     {
       "num": 6,

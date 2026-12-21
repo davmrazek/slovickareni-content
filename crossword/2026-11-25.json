@@ -45,7 +45,7 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Pouze, nic víc; také japonská měna"
+      "clue": "Platidlo v Tokiu"
     },
     {
       "num": 4,
@@ -89,7 +89,7 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Cit, silné hnutí mysli"
+      "clue": "Radost, smutek nebo vztek"
     },
     {
       "num": 3,
@@ -110,7 +110,7 @@
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Tenké vlákno na šití; také ~ příběhu"
+      "clue": "Tenké vlákno"
     }
   ]
 }

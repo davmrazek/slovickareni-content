@@ -52,14 +52,14 @@
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Léčitel kmene, který bubnuje a upadá do transu"
+      "clue": "Kmenový kouzelník"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Vynaložená námaha"
+      "clue": "Námaha"
     },
     {
       "num": 7,
@@ -110,7 +110,7 @@
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Tenké vlákno na šití; také ~ příběhu"
+      "clue": "Šije se jí"
     }
   ]
 }
