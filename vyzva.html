@@ -49,6 +49,8 @@
   :focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
   main a { color: var(--green); }
   main a.store { color: var(--ink); }
+  .store.play { background: var(--ink); }
+  main a.store.play { color: var(--bg); }
   footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
   footer a { color: var(--muted); }
 
@@ -74,12 +76,10 @@
   </div>
   <p class="lede" id="dare">Kamarád ti poslal výsledek z denní hádanky. Zahraj si stejnou a zkus ho překonat.</p>
 
-  <!-- Launch day: swap the .soon span for a link to the playable web version ("Hrát zdarma"). -->
   <div class="stores" id="stores">
-    <span class="store soon">Brzy na lustilka.cz</span>
+    <a class="store play" id="play" href="hrat/">Hrát zdarma</a>
   </div>
-  <p class="note">Luštilka bude zdarma, bez reklam a bez účtu. Právě ji dolaďujeme, hrát se bude přímo v prohlížeči.</p>
-  <p><a href="./#zkus">Zatím si zkus jednu ukázkovou hádanku</a></p>
+  <p class="note">V prohlížeči, bez stahování a bez účtu.</p>
 
   <footer>
     <p>Výsledek je zapsaný přímo v odkazu. Tahle stránka ho nikam neposílá ani neukládá.</p>
@@ -106,6 +106,9 @@ function show() {
   const c = read();
   $("duel").hidden = !c;
   if (!c) return;
+  // the game shows the same challenge with a button to play it; this page is what chats preview
+  $("play").href = "hrat/vyzva" + location.hash;
+  location.replace($("play").href);
   const [title, color] = GAMES[c.game], [y, m, d] = c.day.split("-").map(Number);
   $("who").textContent = `${c.name || "Kamarád"} tě vyzývá`;
   $("game").textContent = title + (c.hard ? " (těžké)" : "");
