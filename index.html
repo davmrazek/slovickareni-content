@@ -3,15 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Luštilka: denní české hádanky</title>
-<meta name="description" content="Osm denních hádanek v češtině: křížovka, MegaKřížovka, Slovo dne, Souvislosti, Čísla, Počty, Kostky a Dvojice. Zdarma, bez reklam a bez účtu.">
+<title>Luštilka: české hádanky na každý den zdarma | křížovka, sudoku, Slovo dne</title>
+<meta name="description" content="Osm nových českých hádanek každý den: křížovka, Slovo dne, mini sudoku, Souvislosti a další. Zdarma, bez reklam a bez účtu. Jednu si zkus hned tady.">
 <meta property="og:title" content="Luštilka: denní české hádanky">
 <meta property="og:description" content="Osm nových hádanek každý den o půlnoci. Zdarma, bez reklam, funguje i offline.">
-<meta property="og:image" content="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Luštilka">
+<meta property="og:url" content="https://lustilka.cz/">
+<meta property="og:image" content="https://lustilka.cz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Luštilka: osm českých hádanek na každý den">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lustilka.cz/">
 <meta property="og:locale" content="cs_CZ">
 <meta name="theme-color" content="#f7f2e6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Luštilka", "url": "https://lustilka.cz/", "inLanguage": "cs"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kolik Luštilka stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Nic. Je zdarma, nemá reklamy ani nákupy v aplikaci."}}, {"@type": "Question", "name": "Musím se registrovat?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Účet neexistuje a série i statistiky se ukládají jen v tvém telefonu."}}, {"@type": "Question", "name": "Kdy vycházejí nové hádanky?", "acceptedAnswer": {"@type": "Answer", "text": "Každý den o půlnoci. Všech osm her dostane nové zadání a zmeškané dny si dohraješ v archivu."}}, {"@type": "Question", "name": "Funguje bez internetu?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Hádanky jsou přímo v aplikaci, takže si zahraješ i v metru nebo v letadle."}}, {"@type": "Question", "name": "Píše se v křížovce s háčky a čárkami?", "acceptedAnswer": {"@type": "Answer", "text": "Nemusíš je psát. Á, Ě i Š platí stejně jako A, E a S. CH jsou dvě písmena ve dvou políčkách."}}, {"@type": "Question", "name": "Jsou hry i v těžší verzi?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Slovo dne, Čísla, Počty, Kostky a Dvojice mají každý den i vlastní těžké zadání."}}, {"@type": "Question", "name": "Kdy bude Luštilka ke stažení?", "acceptedAnswer": {"@type": "Answer", "text": "Datum zatím neznáme. Až bude v App Storu a na Google Play, objeví se odkazy tady nahoře."}}]}]}</script>
 <style>
   @font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
   @font-face { font-family: "Fraunces"; font-weight: 700; src: url(fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
@@ -47,6 +57,24 @@
   ul.facts li { padding: .8rem 0; border-bottom: 1px solid var(--rule); }
   ul.facts b { font-family: "Fraunces", Georgia, serif; font-weight: 700; display: block; font-size: 1.08rem; }
   .share { background: var(--surface); border: 1px solid var(--rule); padding: 1rem 1.1rem; font-family: ui-monospace, Menlo, monospace; font-size: .95rem; white-space: pre-line; margin: .6rem 0 0; }
+  .try { background: var(--surface); border: 1px solid var(--rule); padding: 1.1rem; margin: .6rem 0 0; }
+  .try p { margin: 0 0 .8rem; }
+  .board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .board button { min-width: 0; min-height: 56px; padding: 0 2px; border: 1px solid var(--rule); border-radius: 6px; background: var(--bg); color: var(--ink); font: 700 clamp(.62rem, 2.9vw, .95rem) "Archivo Narrow", sans-serif; cursor: pointer; }
+  .board button[aria-pressed="true"] { background: #5a594e; color: #fff; }
+  .group { grid-column: 1 / -1; border-radius: 6px; padding: .6rem; text-align: center; color: #1f2230; font: 700 .9rem/1.4 "Archivo Narrow", sans-serif; }
+  .group b { display: block; font-size: 1.02rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: .9rem; }
+  .actions button { min-height: 44px; padding: 0 1.1rem; border: 1px solid var(--ink); background: none; color: var(--ink); font: 700 .85rem "Archivo Narrow", sans-serif; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+  .actions button.main { background: var(--ink); color: var(--bg); }
+  .actions button:disabled { opacity: .4; cursor: default; }
+  #say { color: var(--muted); font-size: .95rem; min-height: 1.5em; }
+  :focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+  details { border-bottom: 1px solid var(--rule); padding: .8rem 0; }
+  summary { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.08rem; cursor: pointer; }
+  details p { margin: .5rem 0 0; }
+  main a { color: var(--green); }
+  main a.store { color: var(--ink); }
   footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
   footer a { color: var(--muted); }
 </style>
@@ -60,16 +88,28 @@
   </div>
   <div class="rule"></div>
 
-  <p class="lede">Osm nových hádanek každý den o půlnoci. Křížovka, Slovo dne, Souvislosti a další, psané česky pro Čechy. Na pět až deset minut u kávy nebo v tramvaji.</p>
+  <p class="lede">Osm nových českých hádanek každý den o půlnoci. Křížovka, Slovo dne, Souvislosti a dalších pět her v jedné aplikaci. Jedna zabere pár minut u kávy nebo v tramvaji.</p>
 
   <!-- Store links: swap each .soon span for an <a class="store" href="..."> once the listing is live. -->
   <div class="stores" id="stores">
     <span class="store soon">App Store · brzy</span>
     <span class="store soon">Google Play · brzy</span>
   </div>
-  <p class="note">Aplikace právě prochází testováním. Brzy bude ke stažení pro iPhone i Android.</p>
+  <p class="note">Aplikaci právě dolaďujeme. Bude ke stažení pro iPhone i Android. Jednu hádanku si můžeš zahrát hned teď.</p>
 
-  <h2>Dnešní hry</h2>
+  <h2 id="zkus">Zkus si Souvislosti</h2>
+  <div class="try">
+    <p>Najdi čtyři skupiny po čtyřech slovech, která k sobě patří. Pozor, některá slova se hodí i jinam.</p>
+    <div class="board" id="board"></div>
+    <div class="actions" id="actions" hidden>
+      <button class="main" id="send" type="button" disabled>Odeslat</button>
+      <button id="mix" type="button">Zamíchat</button>
+      <span id="say" role="status"></span>
+    </div>
+    <noscript><p>Ukázka potřebuje zapnutý JavaScript.</p></noscript>
+  </div>
+
+  <h2>Osm her na každý den</h2>
   <ol class="games">
     <li><span class="num">01</span><span><span class="game" style="color:var(--c1)">Křížovka</span><span class="sub">Mini 5×5 podle tradice švédské křížovky</span></span></li>
     <li><span class="num">02</span><span><span class="game" style="color:var(--c2)">MegaKřížovka</span><span class="sub">Velká 9×12, když máš chuť na víc</span></span></li>
@@ -80,13 +120,14 @@
     <li><span class="num">07</span><span><span class="game" style="color:var(--c7)">Kostky</span><span class="sub">Rozlož 12 kostek domina</span></span></li>
     <li><span class="num">08</span><span><span class="game" style="color:var(--c8)">Dvojice</span><span class="sub">Logická mřížka 8×8 se dvěma značkami</span></span></li>
   </ol>
+  <p><a href="jak-hrat.html">Pravidla a tipy ke všem osmi hrám</a></p>
 
   <h2>Proč Luštilka</h2>
   <ul class="facts">
     <li><b>Zdarma a bez reklam</b>Žádné vyskakovací okno, žádné předplatné.</li>
     <li><b>Bez účtu</b>Nic nevyplňuješ, série a statistiky zůstávají v telefonu.</li>
     <li><b>Funguje offline</b>Hádanky jsou přímo v aplikaci, signál nepotřebuješ.</li>
-    <li><b>Opravdu česky</b>Zadání i slova píší rodilí mluvčí, ne překladač.</li>
+    <li><b>Od začátku česky</b>Česká slova, české reálie a křížovka podle švédské tradice.</li>
   </ul>
 
   <h2>Sdílej výsledek, ne řešení</h2>
@@ -94,9 +135,70 @@
   <div class="share" aria-label="Ukázka sdíleného výsledku">Luštilka 21. 12. 2026
 ✅✅✅✅✅➖✅✅  7/8  🔥 5</div>
 
+  <h2>Časté otázky</h2>
+  <details><summary>Kolik Luštilka stojí?</summary><p>Nic. Je zdarma, nemá reklamy ani nákupy v aplikaci.</p></details>
+  <details><summary>Musím se registrovat?</summary><p>Ne. Účet neexistuje a série i statistiky se ukládají jen v tvém telefonu.</p></details>
+  <details><summary>Kdy vycházejí nové hádanky?</summary><p>Každý den o půlnoci. Všech osm her dostane nové zadání a zmeškané dny si dohraješ v archivu.</p></details>
+  <details><summary>Funguje bez internetu?</summary><p>Ano. Hádanky jsou přímo v aplikaci, takže si zahraješ i v metru nebo v letadle.</p></details>
+  <details><summary>Píše se v křížovce s háčky a čárkami?</summary><p>Nemusíš je psát. Á, Ě i Š platí stejně jako A, E a S. CH jsou dvě písmena ve dvou políčkách.</p></details>
+  <details><summary>Jsou hry i v těžší verzi?</summary><p>Ano. Slovo dne, Čísla, Počty, Kostky a Dvojice mají každý den i vlastní těžké zadání.</p></details>
+  <details><summary>Kdy bude Luštilka ke stažení?</summary><p>Datum zatím neznáme. Až bude v App Storu a na Google Play, objeví se odkazy tady nahoře.</p></details>
+
   <footer>
     <p><a href="privacy.html">Zásady ochrany osobních údajů</a></p>
   </footer>
 </main>
+<script>
+// A sample Souvislosti board, written for this page: it is not one of the app's daily boards.
+const GROUPS = [
+  { name: "Ovoce", color: "#f9df6d", words: ["JABLKO", "ŠVESTKA", "TŘEŠEŇ", "MERUŇKA"] },
+  { name: "Části boty", color: "#a0c35a", words: ["PODRÁŽKA", "JAZYK", "TKANIČKA", "PODPATEK"] },
+  { name: "Box", color: "#b0c4ef", words: ["RUKAVICE", "RING", "GONG", "HRUŠKA"] },
+  { name: "Mateřský, mateřská, mateřské", color: "#ba81c5", words: ["ŠKOLA", "KAŠIČKA", "ZNAMÉNKO", "DOVOLENÁ"] },
+];
+const board = document.getElementById("board"), send = document.getElementById("send"), say = document.getElementById("say");
+let left = GROUPS.flatMap((g) => g.words), picked = [], solved = [], misses = 0;
+const mix = () => { for (let i = left.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [left[i], left[j]] = [left[j], left[i]]; } };
+function draw() {
+  board.replaceChildren(
+    ...solved.map((g) => {
+      const el = document.createElement("div"), name = document.createElement("b");
+      el.className = "group"; el.style.background = g.color; name.textContent = g.name;
+      el.append(name, g.words.join(" · "));
+      return el;
+    }),
+    ...left.map((w) => {
+      const el = document.createElement("button");
+      el.type = "button"; el.textContent = w; el.setAttribute("aria-pressed", picked.includes(w));
+      el.onclick = () => {
+        if (picked.includes(w)) picked = picked.filter((x) => x !== w);
+        else if (picked.length < 4) picked.push(w);
+        // no redraw here: it would throw keyboard focus back to the top of the page
+        el.setAttribute("aria-pressed", picked.includes(w));
+        send.disabled = picked.length !== 4;
+      };
+      return el;
+    }),
+  );
+  send.disabled = picked.length !== 4;
+}
+send.onclick = () => {
+  const hits = GROUPS.map((g) => g.words.filter((w) => picked.includes(w)).length), best = Math.max(...hits);
+  if (best < 4) {
+    misses++;
+    say.textContent = best === 3 ? "Skoro! Jedno slovo patří jinam." : "Tohle k sobě nepatří. Zkus to znovu.";
+    return;
+  }
+  solved.push(GROUPS[hits.indexOf(4)]);
+  left = left.filter((w) => !picked.includes(w));
+  picked = [];
+  say.textContent = left.length ? "Správně!" : misses ? `Hotovo! Počet chyb: ${misses}. V aplikaci čeká každý den nová.` : "Hotovo, a bez chyby! V aplikaci čeká každý den nová.";
+  if (!left.length) send.hidden = document.getElementById("mix").hidden = true;
+  draw();
+};
+document.getElementById("mix").onclick = () => { mix(); draw(); };
+document.getElementById("actions").hidden = false;
+mix(); draw();
+</script>
 </body>
 </html>
