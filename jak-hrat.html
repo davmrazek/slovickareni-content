@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jak hrát: pravidla a tipy ke křížovce, sudoku, Souvislostem a dalším | Luštilka</title>
+<meta name="description" content="Pravidla a tipy k osmi denním hádankám v Luštilce: křížovka, MegaKřížovka, Slovo dne, mini sudoku 6×6, Souvislosti, Počty, Kostky a Dvojice.">
+<meta property="og:title" content="Jak hrát Luštilku: pravidla a tipy">
+<meta property="og:description" content="Krátká pravidla a jeden tip ke každé z osmi her.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lustilka.cz/jak-hrat.html">
+<meta property="og:image" content="https://lustilka.cz/og.png">
+<meta property="og:locale" content="cs_CZ">
+<link rel="canonical" href="https://lustilka.cz/jak-hrat.html">
+<meta name="theme-color" content="#f7f2e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fraunces"; font-weight: 700; src: url(fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Archivo Narrow"; font-weight: 700; src: url(fonts/ArchivoNarrow_700Bold.ttf) format("truetype"); font-display: swap; }
+  :root { --bg: #f7f2e6; --surface: #fffcf5; --ink: #191813; --muted: #5f594e; --faint: #756e62; --rule: #e1d8c4; --green: #0b7353;
+    --c1: #1f5bab; --c2: #0e7058; --c3: #447a1f; --c4: #a3550a; --c5: #7a3fae; --c6: #0a6f80; --c7: #c03a2c; --c8: #3e58b0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15140f; --surface: #1d1c16; --ink: #f1ece0; --muted: #b5ad9c; --faint: #8b8372; --rule: #33302a; --green: #3fc49a;
+      --c1: #6aa8f0; --c2: #4fcaa5; --c3: #9fd25f; --c4: #f0a948; --c5: #c08ef0; --c6: #4cc6d8; --c7: #f2806f; --c8: #8fa8f0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  .eyebrow, .label { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .78rem; color: var(--muted); }
+  .masthead { display: flex; align-items: center; gap: .8rem; margin: .3rem 0 .6rem; }
+  .logo { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; width: 40px; height: 40px; flex: none; }
+  .logo i { background: var(--ink); border-radius: 3px; }
+  .logo i:nth-child(2) { background: var(--green); }
+  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 900; font-size: clamp(2.3rem, 8vw, 3.3rem); letter-spacing: -.03em; line-height: 1.05; margin: 0; }
+  .rule { height: 3px; background: var(--ink); margin: .8rem 0 1.4rem; }
+  .lede { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.2rem; }
+  .stores { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.4rem 0 .4rem; }
+  .store { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.2rem; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: .85rem; }
+  .store.soon { border-style: dashed; color: var(--muted); border-color: var(--faint); }
+  .note { color: var(--faint); font-size: .9rem; margin: 0; }
+  h2 { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--ink); padding-top: .6rem; margin: 2.6rem 0 .4rem; }
+  ol.games { list-style: none; padding: 0; margin: 0; }
+  ol.games li { display: grid; grid-template-columns: 2.2rem 1fr; align-items: baseline; padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  .num { font-family: "Archivo Narrow", sans-serif; font-weight: 700; color: var(--faint); font-size: .9rem; }
+  .game { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.3rem; }
+  .sub { color: var(--muted); font-size: .95rem; display: block; }
+  ul.facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0 1.5rem; }
+  ul.facts li { padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  ul.facts b { font-family: "Fraunces", Georgia, serif; font-weight: 700; display: block; font-size: 1.08rem; }
+  .share { background: var(--surface); border: 1px solid var(--rule); padding: 1rem 1.1rem; font-family: ui-monospace, Menlo, monospace; font-size: .95rem; white-space: pre-line; margin: .6rem 0 0; }
+  .try { background: var(--surface); border: 1px solid var(--rule); padding: 1.1rem; margin: .6rem 0 0; }
+  .try p { margin: 0 0 .8rem; }
+  .board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .board button { min-width: 0; min-height: 56px; padding: 0 2px; border: 1px solid var(--rule); border-radius: 6px; background: var(--bg); color: var(--ink); font: 700 clamp(.62rem, 2.9vw, .95rem) "Archivo Narrow", sans-serif; cursor: pointer; }
+  .board button[aria-pressed="true"] { background: #5a594e; color: #fff; }
+  .group { grid-column: 1 / -1; border-radius: 6px; padding: .6rem; text-align: center; color: #1f2230; font: 700 .9rem/1.4 "Archivo Narrow", sans-serif; }
+  .group b { display: block; font-size: 1.02rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: .9rem; }
+  .actions button { min-height: 44px; padding: 0 1.1rem; border: 1px solid var(--ink); background: none; color: var(--ink); font: 700 .85rem "Archivo Narrow", sans-serif; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+  .actions button.main { background: var(--ink); color: var(--bg); }
+  .actions button:disabled { opacity: .4; cursor: default; }
+  #say { color: var(--muted); font-size: .95rem; min-height: 1.5em; }
+  :focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+  details { border-bottom: 1px solid var(--rule); padding: .8rem 0; }
+  summary { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.08rem; cursor: pointer; }
+  details p { margin: .5rem 0 0; }
+  main a { color: var(--green); }
+  main a.store { color: var(--ink); }
+  footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
+  footer a { color: var(--muted); }
+  h3 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.5rem; margin: 0 0 .2rem; }
+  section { padding: 1.3rem 0; border-bottom: 1px solid var(--rule); }
+  section p, section ul { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow"><a href="./">Luštilka</a></div>
+  <h1>Jak hrát</h1>
+  <div class="rule"></div>
+  <p class="lede">Krátká pravidla a jeden tip ke každé z osmi her.</p>
+
+  <section id="krizovka">
+    <h3 style="color:var(--c1)">Křížovka</h3>
+    <p>Mini křížovka 5×5 podle tradice švédské křížovky.</p>
+    <ul><li>Vyber políčko a piš. Dalším ťuknutím změníš směr na vodorovný nebo svislý.</li><li>Háčky a čárky psát nemusíš, Á platí stejně jako A.</li><li>CH jsou dvě písmena ve dvou políčkách.</li></ul>
+    <p><b>Tip:</b> Začni nejkratšími hesly. Každé písmeno, které sedí, ti pomůže s heslem v druhém směru.</p>
+  </section>
+  <section id="megakrizovka">
+    <h3 style="color:var(--c2)">MegaKřížovka</h3>
+    <p>Velká křížovka 9×12 na delší chvíli.</p>
+    <ul><li>Pravidla jsou stejná jako u malé křížovky, legendy jsou kratší a těžší.</li><li>Hesla mohou být i dvoupísmenná: zkratky, jména a místa.</li></ul>
+    <p><b>Tip:</b> Projdi nejdřív všechny legendy a vyplň jen to, co víš jistě. Mřížka se pak otevře sama.</p>
+  </section>
+  <section id="slovo-dne">
+    <h3 style="color:var(--c3)">Slovo dne</h3>
+    <p>Uhodni české slovo o pěti písmenech na šest pokusů.</p>
+    <ul><li>Zelené písmeno sedí na svém místě.</li><li>Žluté písmeno ve slově je, ale jinde. Šedé v něm není.</li><li>Píše se bez háčků a čárek.</li></ul>
+    <p><b>Tip:</b> První slovo vyber tak, aby mělo pět různých písmen a aspoň dvě samohlásky.</p>
+  </section>
+  <section id="cisla">
+    <h3 style="color:var(--c4)">Čísla</h3>
+    <p>Mini sudoku 6×6.</p>
+    <ul><li>Doplň čísla 1 až 6 tak, aby byla v každém řádku, sloupci i bloku 2×3 právě jednou.</li><li>Předvyplněná čísla se nemění.</li></ul>
+    <p><b>Tip:</b> Hledej řádek, sloupec nebo blok, kde chybí nejméně čísel. Tam bývá první jistota.</p>
+  </section>
+  <section id="souvislosti">
+    <h3 style="color:var(--c5)">Souvislosti</h3>
+    <p>Šestnáct slov, čtyři skryté skupiny po čtyřech.</p>
+    <ul><li>Vyber čtyři slova, která k sobě patří, a odešli je.</li><li>Čtvrtá chyba hru ukončí.</li><li>Žlutá skupina je nejlehčí, fialová nejtěžší.</li></ul>
+    <p><b>Tip:</b> Když ti do skupiny pasuje pět slov, neposílej ji hned. Jedno z nich je chyták a patří jinam.</p>
+  </section>
+  <section id="pocty">
+    <h3 style="color:var(--c6)">Počty</h3>
+    <p>Slož cílové číslo ze šesti čísel.</p>
+    <ul><li>Spojuj vždy dvě čísla sčítáním, odčítáním, násobením nebo dělením.</li><li>Výsledek nahradí obě čísla a můžeš s ním počítat dál.</li><li>Mezivýsledky musí být celá kladná čísla. Všechna čísla použít nemusíš.</li></ul>
+    <p><b>Tip:</b> Najdi násobek, který je cíli nejblíž, a zbytek dorovnej malými čísly.</p>
+  </section>
+  <section id="kostky">
+    <h3 style="color:var(--c7)">Kostky</h3>
+    <p>Rozlož dvanáct kostek domina na desku.</p>
+    <ul><li>Každá vyznačená oblast má pravidlo: číslo je součet, = znamená stejné hodnoty a ≠ různé.</li><li>Kostku přetáhni, nebo na ni ťukni a pak ťukni na dvě sousední políčka.</li></ul>
+    <p><b>Tip:</b> Začni oblastmi s velmi malým nebo velmi velkým součtem. Mají nejméně možností.</p>
+  </section>
+  <section id="dvojice">
+    <h3 style="color:var(--c8)">Dvojice</h3>
+    <p>Logická mřížka 8×8 se dvěma značkami. Podobné hry najdeš pod názvy binairo nebo takuzu.</p>
+    <ul><li>Nikdy nesmí být tři stejné značky vedle sebe ani pod sebou.</li><li>V každém řádku a sloupci jsou čtyři ● a čtyři ○.</li><li>Žádné dva řádky ani dva sloupce nejsou stejné.</li></ul>
+    <p><b>Tip:</b> Hledej dvě stejné značky vedle sebe. Na obou koncích musí být ta druhá.</p>
+  </section>
+
+  <footer>
+    <p><a href="./#zkus">Zkusit ukázkovou hádanku</a> · <a href="privacy.html">Zásady ochrany osobních údajů</a></p>
+  </footer>
+</main>
+</body>
+</html>
