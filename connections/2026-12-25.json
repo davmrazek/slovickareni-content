@@ -1,0 +1,42 @@
+{
+  "id": "conn-373",
+  "groups": [
+    {
+      "name": "Pečení perníčků",
+      "words": [
+        "VÁLEČEK",
+        "VYKRAJOVÁTKO",
+        "PLECH",
+        "MÍSA"
+      ]
+    },
+    {
+      "name": "Na stavbě",
+      "words": [
+        "CEMENT",
+        "CIHLA",
+        "MALTA",
+        "MÍCHAČKA"
+      ]
+    },
+    {
+      "name": "Středomořské ostrovy",
+      "words": [
+        "KORSIKA",
+        "SARDINIE",
+        "KRÉTA",
+        "SICÍLIE"
+      ]
+    },
+    {
+      "name": "___ papír",
+      "words": [
+        "BALICÍ",
+        "TOALETNÍ",
+        "NOTOVÝ",
+        "SMIRKOVÝ"
+      ]
+    }
+  ],
+  "date": "2026-12-25"
+}

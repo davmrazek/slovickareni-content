@@ -2,7 +2,7 @@
   "id": "conn-371",
   "groups": [
     {
-      "name": "Horké nápoje v zimě",
+      "name": "Horké nápoje",
       "words": [
         "ČAJ",
         "GROG",
@@ -11,21 +11,21 @@
       ]
     },
     {
-      "name": "Lyžování",
+      "name": "Květiny",
       "words": [
-        "SLALOM",
-        "SJEZD",
-        "BIATLON",
-        "SKIKROS"
+        "RŮŽE",
+        "TULIPÁN",
+        "KOPRETINA",
+        "NARCIS"
       ]
     },
     {
-      "name": "Mořské průlivy",
+      "name": "Evropské státy",
       "words": [
-        "BOSPOR",
-        "GIBRALTAR",
-        "DARDANELY",
-        "SKAGERRAK"
+        "ŠPANĚLSKO",
+        "ŘECKO",
+        "NORSKO",
+        "DÁNSKO"
       ]
     },
     {
