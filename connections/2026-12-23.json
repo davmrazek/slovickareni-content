@@ -2,39 +2,39 @@
   "id": "conn-371",
   "groups": [
     {
-      "name": "Horké nápoje",
+      "name": "Na jízdním kole",
       "words": [
-        "ČAJ",
-        "GROG",
-        "PUNČ",
-        "SVAŘÁK"
+        "ŘETĚZ",
+        "SEDLO",
+        "PEDÁL",
+        "RÁM"
       ]
     },
     {
-      "name": "Květiny",
+      "name": "V motoru",
       "words": [
-        "RŮŽE",
-        "TULIPÁN",
-        "KOPRETINA",
-        "NARCIS"
+        "SVÍČKA",
+        "VÁLEC",
+        "PÍST",
+        "KARBURÁTOR"
       ]
     },
     {
-      "name": "Evropské státy",
+      "name": "Gymnastické cviky",
       "words": [
-        "ŠPANĚLSKO",
-        "ŘECKO",
-        "NORSKO",
-        "DÁNSKO"
+        "HVĚZDA",
+        "KOTOUL",
+        "STOJKA",
+        "MOST"
       ]
     },
     {
-      "name": "Ukrývají nápoj",
+      "name": "Změň písmeno a máš koření",
       "words": [
-        "PUNČOCHA",
-        "RUMUNSKO",
-        "PIVOŇKA",
-        "ORIGINÁL"
+        "KAPR",
+        "KMEN",
+        "TÁTA",
+        "PEPA"
       ]
     }
   ],

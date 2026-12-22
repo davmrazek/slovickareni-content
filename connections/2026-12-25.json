@@ -2,39 +2,39 @@
   "id": "conn-373",
   "groups": [
     {
-      "name": "Pečení perníčků",
+      "name": "Nářadí v tělocvičně",
       "words": [
-        "VÁLEČEK",
-        "VYKRAJOVÁTKO",
-        "PLECH",
-        "MÍSA"
+        "KŮŇ",
+        "KOZA",
+        "KRUHY",
+        "BRADLA"
       ]
     },
     {
-      "name": "Na stavbě",
+      "name": "Znamení zvěrokruhu",
       "words": [
-        "CEMENT",
-        "CIHLA",
-        "MALTA",
-        "MÍCHAČKA"
+        "STŘELEC",
+        "PANNA",
+        "BERAN",
+        "VÁHY"
       ]
     },
     {
-      "name": "Středomořské ostrovy",
+      "name": "Deskové hry",
       "words": [
-        "KORSIKA",
-        "SARDINIE",
-        "KRÉTA",
-        "SICÍLIE"
+        "DÁMA",
+        "MLÝN",
+        "GO",
+        "MONOPOLY"
       ]
     },
     {
-      "name": "___ papír",
+      "name": "Lví ___",
       "words": [
-        "BALICÍ",
-        "TOALETNÍ",
-        "NOTOVÝ",
-        "SMIRKOVÝ"
+        "KRÁL",
+        "PODÍL",
+        "HŘÍVA",
+        "SRDCE"
       ]
     }
   ],
