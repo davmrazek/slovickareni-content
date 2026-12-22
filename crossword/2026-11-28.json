@@ -45,7 +45,7 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Nyní"
+      "clue": "Ne zítra, ne včera"
     },
     {
       "num": 4,
@@ -66,7 +66,7 @@
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Výrok"
+      "clue": "Cizí slova v uvozovkách"
     },
     {
       "num": 8,
@@ -96,7 +96,7 @@
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Ten, kdo sleduje představení"
+      "clue": "Kupuje si popcorn"
     },
     {
       "num": 4,
@@ -110,7 +110,7 @@
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Měnit se z ledu ve vodu"
+      "clue": "Sněhulák začíná ~"
     }
   ]
 }

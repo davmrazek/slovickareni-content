@@ -45,7 +45,7 @@
       "row": 0,
       "col": 2,
       "cells": 3,
-      "clue": "Přivlastňovací zájmeno první osoby"
+      "clue": "Není tvůj ani jeho"
     },
     {
       "num": 4,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 0,
       "cells": 3,
-      "clue": "Velké množství lidí pohromadě"
+      "clue": "Tisíc hlav, a žádná nepřemýšlí"
     }
   ],
   "down": [
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Rozsáhlý horský celek"
+      "clue": "Skříň po babičce"
     },
     {
       "num": 2,
@@ -96,21 +96,21 @@
       "row": 0,
       "col": 4,
       "cells": 4,
-      "clue": "Tázací zájmeno na vlastnost"
+      "clue": "~ otec, takový syn"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Ze spodní strany ven"
+      "clue": "~ postele vykoukla kočka"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Národní strom Čechů"
+      "clue": "Česká je město s jezerem poblíž"
     }
   ]
 }

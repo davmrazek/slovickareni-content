@@ -45,14 +45,14 @@
       "row": 0,
       "col": 2,
       "cells": 3,
-      "clue": "Tázací zájmeno ptající se na osobu"
+      "clue": "~ se směje naposled…"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Neustále"
+      "clue": "„~ ne, a ne!“"
     },
     {
       "num": 6,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 0,
       "cells": 3,
-      "clue": "Sedmé písmeno řecké abecedy"
+      "clue": "Řecké písmeno, které vypadá jako H"
     }
   ],
   "down": [
@@ -89,7 +89,7 @@
       "row": 0,
       "col": 3,
       "cells": 4,
-      "clue": "Kupředu, vpřed; zvolání na zaklepání"
+      "clue": "Zve to, když někdo zaťuká"
     },
     {
       "num": 3,

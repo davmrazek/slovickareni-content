@@ -52,7 +52,7 @@
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Spodek hory"
+      "clue": "Úsek, kde výstup začíná"
     },
     {
       "num": 6,
@@ -66,14 +66,14 @@
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Divadelní hra s vážným dějem"
+      "clue": "Hamlet"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 3,
-      "clue": "Dějství divadelní hry; také úřední listina"
+      "clue": "Malíř na něj potřebuje modelku bez šatů"
     }
   ],
   "down": [
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Dotýkat se rukou"
+      "clue": "„Na exponáty ne~!“"
     },
     {
       "num": 2,
@@ -96,21 +96,21 @@
       "row": 0,
       "col": 4,
       "cells": 4,
-      "clue": "Nastražená výbušnina; výraz tváře"
+      "clue": "Šlápnout na ni znamená konec"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Řemení na koňské hlavě, drží se za ně"
+      "clue": "Jezdec ji drží"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Upravená zeleň ve městě"
+      "clue": "Jurský"
     }
   ]
 }

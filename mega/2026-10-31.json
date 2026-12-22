@@ -248,7 +248,7 @@
       "row": 7,
       "col": 3,
       "cells": 6,
-      "clue": "Obec v okrese Benešov"
+      "clue": "Město pod Blaníkem"
     },
     {
       "num": 26,
@@ -304,7 +304,7 @@
       "row": 11,
       "col": 5,
       "cells": 4,
-      "clue": "Plemeno"
+      "clue": "Vodní rostlina"
     }
   ],
   "down": [
@@ -320,14 +320,14 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Řeka v ČR"
+      "clue": "Řeka Babiččina údolí"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 7,
-      "clue": "Obec v okrese Brno-venkov"
+      "clue": "Nejstarší moravský klášter"
     },
     {
       "num": 4,

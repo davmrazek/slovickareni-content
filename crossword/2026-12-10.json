@@ -45,21 +45,21 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Zdvořilé oslovení muže"
+      "clue": "~ domácí chce nájem"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Neustále"
+      "clue": "~ dokola"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Malovaný obraz svatého"
+      "clue": "Košík na ploše monitoru"
     },
     {
       "num": 7,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Míra světlosti, svit"
+      "clue": "Na mobilu ho v noci stáhnete"
     }
   ],
   "down": [
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Místnost v bytě; také klid"
+      "clue": "S výhledem na moře"
     },
     {
       "num": 2,
@@ -96,21 +96,21 @@
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Usazenina"
+      "clue": "Bahna po povodni"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Stará míra na rozpětí prstů (ani o ~)"
+      "clue": "Stará míra dlaní"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Velké množství lidí pohromadě"
+      "clue": "Na koncertě se v něm ztratíte"
     }
   ]
 }

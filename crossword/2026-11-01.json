@@ -45,7 +45,7 @@
       "row": 0,
       "col": 2,
       "cells": 3,
-      "clue": "Má 365 dní"
+      "clue": "Tolik času má Země na jeden oběh"
     },
     {
       "num": 4,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 0,
       "cells": 3,
-      "clue": "Sálavé horko z ohně"
+      "clue": "Od rozpálené pece"
     }
   ],
   "down": [
@@ -96,7 +96,7 @@
       "row": 0,
       "col": 4,
       "cells": 4,
-      "clue": "Rozvařená hustá strava"
+      "clue": "Hrneček jí zaplavil vesnici"
     },
     {
       "num": 4,

@@ -66,14 +66,14 @@
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Přivádět na svět"
+      "clue": "Strom umí ~ ovoce"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Vydávat zvuk"
+      "clue": "Zvon musí ~"
     }
   ],
   "down": [
@@ -82,21 +82,21 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Reprezentační pokoj; provozovna"
+      "clue": "Kadeřnický"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Období mladého věku"
+      "clue": "Pomíjivé, a pak se na něj celý život vzpomíná"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Ovládat vůz; vést podnik"
+      "clue": "Po víně nesmíte"
     },
     {
       "num": 4,
@@ -110,7 +110,7 @@
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Malé opevněné sídlo zemana"
+      "clue": "Menší hrad zemana"
     }
   ]
 }

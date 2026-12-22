@@ -45,7 +45,7 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Zdvořilé oslovení muže"
+      "clue": "~ a jeho pes"
     },
     {
       "num": 4,
@@ -66,14 +66,14 @@
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Porucha zdraví"
+      "clue": "Neschopenka se píše kvůli ní"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Velká dřevěná nádoba na zelí"
+      "clue": "Obrovská dřevěná nádoba na kvašení"
     }
   ],
   "down": [
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Řemen do kalhot"
+      "clue": "Drží džíny"
     },
     {
       "num": 2,
@@ -96,21 +96,21 @@
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Společenství lidí se společným jazykem a dějinami"
+      "clue": "~ sobě"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Štvanice na zvěř"
+      "clue": "Čtverečních sto na sto metrů"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Nevkusné líbivé umění"
+      "clue": "Západ slunce s jelenem"
     }
   ]
 }

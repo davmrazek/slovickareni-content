@@ -45,7 +45,7 @@
       "row": 0,
       "col": 0,
       "cells": 3,
-      "clue": "Pohybovat se pěšky"
+      "clue": "~ pěšky"
     },
     {
       "num": 4,
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Spojka přirovnání (bílý ~ sníh)"
+      "clue": "~ dvě kapky vody"
     },
     {
       "num": 2,
@@ -103,14 +103,14 @@
       "row": 1,
       "col": 3,
       "cells": 4,
-      "clue": "Nápoj z chmele a sladu"
+      "clue": "„Dělá pěkná těla“"
     },
     {
       "num": 6,
       "row": 1,
       "col": 4,
       "cells": 4,
-      "clue": "Vrstva buněk stejné funkce"
+      "clue": "Biolog ji má pod mikroskopem"
     }
   ]
 }

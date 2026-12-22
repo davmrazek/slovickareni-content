@@ -66,7 +66,7 @@
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Vléct"
+      "clue": "~ řepu"
     },
     {
       "num": 9,
@@ -89,7 +89,7 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Lomit"
+      "clue": "~ rekordy"
     },
     {
       "num": 3,
@@ -110,7 +110,7 @@
       "row": 1,
       "col": 4,
       "cells": 4,
-      "clue": "Menší vojenská jednotka"
+      "clue": "Oliver Stone o ní natočil film z Vietnamu"
     }
   ]
 }

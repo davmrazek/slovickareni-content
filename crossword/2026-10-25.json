@@ -45,7 +45,7 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Knižně: už"
+      "clue": "Básník to řekne místo „už“"
     },
     {
       "num": 4,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Měnit se z ledu ve vodu"
+      "clue": "Sněhulák začíná ~"
     }
   ],
   "down": [
@@ -89,28 +89,28 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Náboženský obraz; nebo symbol na displeji"
+      "clue": "Marilyn byla filmová"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Pustit se do práce"
+      "clue": "~ od nuly"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Pronásledování zvěře"
+      "clue": "Zábava krále s kušemi a psy"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Knižně hrdina"
+      "clue": "Hrdina ze starých pověstí"
     }
   ]
 }

@@ -45,7 +45,7 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Tisíc kilogramů"
+      "clue": "Kolik váží malé auto"
     },
     {
       "num": 5,
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 0,
       "cells": 3,
-      "clue": "Právě v tuto chvíli"
+      "clue": "Nyní"
     },
     {
       "num": 2,
@@ -103,14 +103,14 @@
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Buď teď, ~ nikdy"
+      "clue": "Teď, ~ nikdy"
     },
     {
       "num": 7,
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Knižně: co má zůstat skryto"
+      "clue": "~ srdce, básnicky"
     }
   ]
 }

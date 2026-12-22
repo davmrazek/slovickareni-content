@@ -45,14 +45,14 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Spojka ve srovnání (větší ~ ty)"
+      "clue": "Dřív, ~ se naděješ"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Opakovaně se pohybovat vzduchem"
+      "clue": "Peter Pan to umí i bez letadla"
     },
     {
       "num": 6,
@@ -66,14 +66,14 @@
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Vyvýšenina v krajině"
+      "clue": "Cyklista ho nejdřív proklíná, pak miluje"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Knižně: co má zůstat skryto"
+      "clue": "Čím se nikdo nesmí chlubit nahlas, knižně"
     }
   ],
   "down": [
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Spojka příčiny: protože, vždyť"
+      "clue": "Protože v obleku"
     },
     {
       "num": 2,
@@ -103,14 +103,14 @@
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Jeden doušek nápoje"
+      "clue": "Doušek"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Podnos na roznášení"
+      "clue": "Skleničky na něm cinkají"
     }
   ]
 }

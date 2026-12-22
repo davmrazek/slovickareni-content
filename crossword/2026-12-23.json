@@ -52,7 +52,7 @@
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Skoro, bezmála"
+      "clue": "Skoro"
     },
     {
       "num": 6,
@@ -82,14 +82,14 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Směs cementu, písku a vody"
+      "clue": "Základ paneláku"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Malířství, hudba, sochařství — jedním slovem"
+      "clue": "Galerie ho vystavuje"
     },
     {
       "num": 3,
@@ -103,14 +103,14 @@
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Mastná složka potravy"
+      "clue": "Sádlo i olej"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Nářadí na kopání záhonu, šlape se na něj"
+      "clue": "Záhon s ním na jaře ožije"
     }
   ]
 }

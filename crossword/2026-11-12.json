@@ -45,7 +45,7 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Deset desítek"
+      "clue": "Procent je celek"
     },
     {
       "num": 4,
@@ -66,7 +66,7 @@
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Mít znalost o věci"
+      "clue": "Chtít ~ všechno"
     },
     {
       "num": 8,
@@ -96,21 +96,21 @@
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Jistěže, samozřejmě"
+      "clue": "~, že ano!"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Pronásledování zvěře"
+      "clue": "Na bobříka odvahy"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Část divadelní hry mezi přestávkami"
+      "clue": "Po třetím padá opona"
     }
   ]
 }

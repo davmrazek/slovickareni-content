@@ -45,7 +45,7 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Deska, u níž obsluhuje prodavač"
+      "clue": "Barman stojí za ním"
     },
     {
       "num": 5,
@@ -59,7 +59,7 @@
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Krájet"
+      "clue": "~ pilou"
     },
     {
       "num": 8,
@@ -103,7 +103,7 @@
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Huba"
+      "clue": "Lví, do níž krotitel strčí hlavu"
     },
     {
       "num": 7,

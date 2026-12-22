@@ -52,14 +52,14 @@
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Malířství, hudba, sochařství — jedním slovem"
+      "clue": "Sedmé je film"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Tumor"
+      "clue": "Zákeřný nemusí být"
     },
     {
       "num": 7,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 0,
       "cells": 3,
-      "clue": "Rybářská síť na tyči"
+      "clue": "Rybář jím vytáhne kapra na břeh"
     }
   ],
   "down": [
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Stařec"
+      "clue": "Tahal řepu"
     },
     {
       "num": 2,
@@ -96,7 +96,7 @@
       "row": 0,
       "col": 4,
       "cells": 4,
-      "clue": "Rozsah, stupeň něčeho"
+      "clue": "Zlatá střední"
     },
     {
       "num": 4,
@@ -110,7 +110,7 @@
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Zmenšený obraz krajiny"
+      "clue": "Pokladu má křížek"
     }
   ]
 }

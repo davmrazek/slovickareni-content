@@ -52,7 +52,7 @@
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Souhlas dvou stran; mluvnický jev"
+      "clue": "Podmětu s přísudkem"
     },
     {
       "num": 6,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 0,
       "cells": 3,
-      "clue": "Nevkusné líbivé umění"
+      "clue": "Trpaslík na zahradě"
     }
   ],
   "down": [
@@ -110,7 +110,7 @@
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Nahý, bez porostu"
+      "clue": "Jako koleno"
     }
   ]
 }

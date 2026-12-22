@@ -45,21 +45,21 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Zastav!"
+      "clue": "Osmiúhelníková značka"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Vyškolený pracovník"
+      "clue": "Reprezentační, ze kterého trenér vybírá"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Podlaží domu"
+      "clue": "Lepí se na něj oplatka"
     },
     {
       "num": 7,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Krátká praxe v cizí firmě"
+      "clue": "Student ji má v létě ve firmě"
     }
   ],
   "down": [
@@ -89,28 +89,28 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Důvěrné oslovení otce"
+      "clue": "Důvěrně táta, trochu na venkově"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Obraz ve zrcadle; také skok do výšky"
+      "clue": "Narcis se do něj zamiloval"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Předložka vyjadřující účel"
+      "clue": "Jeden ~ všechny"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Část hrudníku; v množném čísle plavecký styl"
+      "clue": "Kuřecí do rizota"
     }
   ]
 }

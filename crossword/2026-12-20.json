@@ -45,14 +45,14 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Smysl sídlící na jazyku"
+      "clue": "S jídlem roste"
     },
     {
       "num": 5,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Kolik kusů čeho je"
+      "clue": "Kolik"
     },
     {
       "num": 7,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 1,
       "cells": 4,
-      "clue": "Velký stát ovládaný císařem"
+      "clue": "Osmanská zanikla po první světové válce"
     }
   ],
   "down": [
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Násilím tlačit dovnitř"
+      "clue": "~ věci do přeplněného kufru"
     },
     {
       "num": 2,
@@ -103,7 +103,7 @@
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Hra s raketou přes síť"
+      "clue": "Stolní se hraje pálkou"
     },
     {
       "num": 6,

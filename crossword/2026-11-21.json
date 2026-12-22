@@ -45,7 +45,7 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Vyjadřuje naději"
+      "clue": "~ to vyjde"
     },
     {
       "num": 5,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 1,
       "cells": 4,
-      "clue": "Spojka přirovnání (bílý ~ sníh)"
+      "clue": "Slovo každého přirovnání"
     }
   ],
   "down": [
@@ -89,7 +89,7 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Co se pije"
+      "clue": "Kofola"
     },
     {
       "num": 3,

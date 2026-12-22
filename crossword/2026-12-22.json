@@ -66,14 +66,14 @@
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Svrchní oděv do deště"
+      "clue": "Batmanův vlaje za ním"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Nabitá částice v roztoku"
+      "clue": "Sportovní nápoj doplní nejeden"
     }
   ],
   "down": [
@@ -103,7 +103,7 @@
       "row": 0,
       "col": 4,
       "cells": 4,
-      "clue": "Pohybovat se po čtyřech vzhůru"
+      "clue": "~ někomu na nervy"
     },
     {
       "num": 5,

@@ -45,7 +45,7 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Projevovat veselí"
+      "clue": "~ se od ucha k uchu"
     },
     {
       "num": 5,
@@ -82,14 +82,14 @@
       "row": 0,
       "col": 0,
       "cells": 3,
-      "clue": "Číslo se dvěma nulami"
+      "clue": "Děda se jich chce dožít"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Podzemní dráha velkoměsta"
+      "clue": "Áčko, béčko, céčko"
     },
     {
       "num": 3,
@@ -103,14 +103,14 @@
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "S malou rezervou"
+      "clue": "~ prohrát o jediný bod"
     },
     {
       "num": 7,
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Usazenina, bahno na dně"
+      "clue": "Sraženina z čističky"
     }
   ]
 }

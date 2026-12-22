@@ -66,7 +66,7 @@
       "row": 3,
       "col": 1,
       "cells": 4,
-      "clue": "Trubice pro krev"
+      "clue": "Žíla nebo tepna"
     },
     {
       "num": 9,
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 0,
       "cells": 3,
-      "clue": "Tečka; nebo jednotka skóre"
+      "clue": "Fotbalista ho má za remízu"
     },
     {
       "num": 2,
@@ -110,7 +110,7 @@
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Podnos na roznášení"
+      "clue": "Číšník ho nosí na jedné ruce"
     }
   ]
 }

@@ -45,14 +45,14 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Vrcholek obilného stébla plný zrní"
+      "clue": "Ječmen, žito, pšenice, plný zrní"
     },
     {
       "num": 5,
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Těžká střelná zbraň"
+      "clue": "Aurora z něj vystřelila na začátku revoluce"
     },
     {
       "num": 6,
@@ -89,7 +89,7 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "V tomto roce"
+      "clue": "Na silvestra řeknete naposledy"
     },
     {
       "num": 3,
@@ -110,7 +110,7 @@
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Velký barevný papoušek"
+      "clue": "Pestrý papoušek z Amazonie"
     }
   ]
 }

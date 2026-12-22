@@ -45,7 +45,7 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Číslo bez hodnoty"
+      "clue": "Kolik bodů má poražený kanár"
     },
     {
       "num": 5,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Tmavé místo za překážkou ve světle"
+      "clue": "Peter Pan svůj ztratil"
     }
   ],
   "down": [
@@ -82,7 +82,7 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Přimět proti vůli"
+      "clue": "~ dítě jíst špenát"
     },
     {
       "num": 2,
@@ -103,14 +103,14 @@
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Spojka, po které přijde námitka"
+      "clue": "Pivo z anglické hospody"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Krátká textová zpráva"
+      "clue": "„Kde jsi?“ v mobilu"
     }
   ]
 }

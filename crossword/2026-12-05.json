@@ -45,21 +45,21 @@
       "row": 0,
       "col": 2,
       "cells": 3,
-      "clue": "~ jinému jámu kopá, sám do ní padá"
+      "clue": "~ to byl? ptá se detektiv"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Škvíra"
+      "clue": "Mezi dlaždicemi"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "A potom, a nato"
+      "clue": "„A pak“, knižně"
     },
     {
       "num": 7,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 0,
       "cells": 3,
-      "clue": "Poskytnout, věnovat"
+      "clue": "~ košem"
     }
   ],
   "down": [
@@ -82,14 +82,14 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Porážet stromy"
+      "clue": "Dělat ze stromu pařez"
     },
     {
       "num": 2,
       "row": 0,
       "col": 3,
       "cells": 4,
-      "clue": "Vnitřek zubu"
+      "clue": "Uvnitř kosti i zubu"
     },
     {
       "num": 3,
@@ -103,7 +103,7 @@
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Vyjadřuje naději"
+      "clue": "„~ příště,“ utěšuje se poražený"
     },
     {
       "num": 5,

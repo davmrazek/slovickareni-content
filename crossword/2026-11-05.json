@@ -45,7 +45,7 @@
       "row": 0,
       "col": 2,
       "cells": 3,
-      "clue": "Přivlastňovací zájmeno první osoby"
+      "clue": "„~ dům, ~ hrad“"
     },
     {
       "num": 4,
@@ -66,7 +66,7 @@
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Blíže neurčená osoba"
+      "clue": "„Je tu ~?“"
     },
     {
       "num": 8,
@@ -96,7 +96,7 @@
       "row": 0,
       "col": 4,
       "cells": 4,
-      "clue": "Spojka přirovnání (bílý ~ sníh)"
+      "clue": "Chytrý ~ rádio"
     },
     {
       "num": 4,
@@ -110,7 +110,7 @@
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Obilnina pro koně i do ranní kaše"
+      "clue": "Základ granoly"
     }
   ]
 }

@@ -52,21 +52,21 @@
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Napsaná slova"
+      "clue": "Slova písničky, která po refrénu zapomenete"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Heslo či citát v čele textu"
+      "clue": "„Veni, vidi, vici“"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Lehká mlha nad krajinou; také puchýřek na rtu"
+      "clue": "Nad ránem leží na řece"
     },
     {
       "num": 8,
@@ -103,14 +103,14 @@
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Deset desítek; také bankovka s Karlem IV."
+      "clue": "~ let samoty"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Zhoubná nakažlivá nemoc"
+      "clue": "Černá smrt"
     }
   ]
 }

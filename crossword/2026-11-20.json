@@ -52,7 +52,7 @@
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Na újmu (na ~ kvality)"
+      "clue": "Na ~ kvality"
     },
     {
       "num": 6,
@@ -73,7 +73,7 @@
       "row": 4,
       "col": 1,
       "cells": 4,
-      "clue": "Žlab na dešťovou vodu; z deště se chodí pod něj"
+      "clue": "Z deště pod něj"
     }
   ],
   "down": [
@@ -103,14 +103,14 @@
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Například; nebo je nutné"
+      "clue": "~ to vyjde"
     },
     {
       "num": 7,
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Vazká nástraha na mouchy; sednout někomu na ~"
+      "clue": "Mucha na něj sedne naposledy"
     }
   ]
 }
