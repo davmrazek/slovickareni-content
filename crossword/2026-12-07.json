@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
       "S",
-      "P",
+      "M",
+      "A",
+      "T",
+      "#"
+    ],
+    [
+      "T",
+      "E",
+      "L",
+      "E",
+      "#"
+    ],
+    [
       "O",
-      "J"
+      "T",
+      "I",
+      "S",
+      "K"
     ],
     [
       "#",
-      "K",
-      "O",
-      "P",
-      "I"
-    ],
-    [
-      "D",
-      "O",
-      "J",
-      "E",
-      "T"
-    ],
-    [
-      "U",
-      "D",
-      "E",
       "R",
-      "#"
+      "A",
+      "N",
+      "A"
     ],
     [
-      "M",
-      "A",
-      "M",
-      "A",
-      "#"
+      "#",
+      "O",
+      "S",
+      "E",
+      "L"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Místo, kde se dvě části stýkají; také autobus, který právě ujel"
+      "clue": "Projevovat veselí"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Dlouhá bodná zbraň jezdce"
+      "clue": "Kouká na nová vrata"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Dorazit na místo vozem"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Prudká rána; také ~ hodin o půlnoci"
+      "clue": "Prozradí zloděje bez rukavic"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Důvěrně matka"
+      "clue": "Kolenní zalepí náplast"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Shrekův ukecaný přítel"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Způsobená ztráta; také mladoboleslavská značka"
+      "col": 0,
+      "cells": 3,
+      "clue": "Číslo se dvěma nulami"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Obecná představa označená slovem"
+      "clue": "Podzemní dráha velkoměsta"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Zpívané jevištní dílo"
+      "clue": "Jinak řečeno"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Pohybovat se pěšky"
+      "col": 3,
+      "cells": 5,
+      "clue": "S malou rezervou"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Stavba k bydlení; nebo obchodní ~"
+      "clue": "Usazenina, bahno na dně"
     }
   ]
 }

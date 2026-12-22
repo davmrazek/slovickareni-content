@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "B",
-      "I",
-      "D",
-      "A",
-      "#"
-    ],
-    [
-      "U",
-      "K",
-      "O",
-      "N",
-      "#"
-    ],
-    [
-      "D",
-      "O",
-      "J",
-      "E",
-      "T"
-    ],
-    [
       "#",
-      "N",
-      "E",
-      "B",
-      "O"
-    ],
-    [
       "#",
-      "A",
-      "M",
+      "R",
       "O",
       "K"
+    ],
+    [
+      "K",
+      "R",
+      "E",
+      "T",
+      "A"
+    ],
+    [
+      "N",
+      "A",
+      "V",
+      "E",
+      "S"
+    ],
+    [
+      "E",
+      "D",
+      "I",
+      "C",
+      "E"
+    ],
+    [
+      "Z",
+      "A",
+      "R",
+      "#",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 4,
-      "clue": "Nouze a chudoba"
+      "col": 2,
+      "cells": 3,
+      "clue": "Má 365 dní"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 4,
-      "clue": "Jednotlivá provedená činnost"
+      "cells": 5,
+      "clue": "Ostrov Minotaura"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Dorazit na místo vozem"
+      "clue": "Rybníček, kaplička, lípa a kolem chalupy"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Knižní řada"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Spojka vylučovací"
-    },
-    {
-      "num": 9,
       "row": 4,
-      "col": 1,
-      "cells": 4,
-      "clue": "Stav nepříčetného běsnění"
+      "col": 0,
+      "cells": 3,
+      "clue": "Sálavé horko z ohně"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Rozkaz slovesa existence; nebo spojka výběru"
+      "col": 2,
+      "cells": 5,
+      "clue": "Myslivcovo království"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Náboženský obraz; nebo symbol na displeji"
+      "col": 3,
+      "cells": 4,
+      "clue": "Vlasti byl Karel IV."
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Vjem, který v nás něco zanechá"
+      "col": 4,
+      "cells": 4,
+      "clue": "Rozvařená hustá strava"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Vylučovací spojka (buď – ~)"
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Duchovní v kostele"
     },
     {
-      "num": 7,
-      "row": 2,
-      "col": 4,
-      "cells": 3,
-      "clue": "Plynutí vody; nebo proud elektřiny"
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Bezpečnostní zasedá v OSN"
     }
   ]
 }

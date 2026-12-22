@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "K",
-      "N",
-      "E",
-      "Z",
-      "#"
-    ],
-    [
-      "D",
-      "A",
+      "#",
+      "#",
       "M",
-      "A",
-      "#"
+      "U",
+      "J"
     ],
     [
-      "E",
       "R",
       "O",
-      "Z",
-      "E"
-    ],
-    [
-      "#",
       "U",
-      "C",
-      "I",
-      "T"
+      "R",
+      "A"
     ],
     [
-      "#",
-      "C",
+      "A",
+      "V",
+      "S",
+      "A",
+      "K"
+    ],
+    [
+      "N",
       "E",
-      "T",
-      "A"
+      "K",
+      "D",
+      "O"
+    ],
+    [
+      "O",
+      "S",
+      "A",
+      "#",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 4,
-      "clue": "Duchovní v kostele"
+      "col": 2,
+      "cells": 3,
+      "clue": "Přivlastňovací zájmeno první osoby"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 4,
-      "clue": "Urozená žena; také desková hra"
+      "cells": 5,
+      "clue": "Trubka"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Rozrušování půdy vodou a větrem"
+      "clue": "Ale, jen v lepším obleku"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Blíže neurčená osoba"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Předávat znalosti"
-    },
-    {
-      "num": 9,
       "row": 4,
-      "col": 1,
-      "cells": 4,
-      "clue": "Menší vojenská jednotka"
+      "col": 0,
+      "cells": 3,
+      "clue": "Přímka souměrnosti; pomyslná čára otáčení"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Tázací příslovce místa"
+      "col": 2,
+      "cells": 5,
+      "clue": "V rybářské krabičce i na pušce"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Objetí rozevřených paží"
+      "col": 3,
+      "cells": 4,
+      "clue": "Čekání s pořadovým číslem"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Cit, silné hnutí mysli"
+      "col": 4,
+      "cells": 4,
+      "clue": "Spojka přirovnání (bílý ~ sníh)"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Prožít na vlastní kůži"
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Moudřejší večera"
     },
     {
-      "num": 7,
-      "row": 2,
-      "col": 4,
-      "cells": 3,
-      "clue": "Sedmé písmeno řecké abecedy"
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Obilnina pro koně i do ranní kaše"
     }
   ]
 }

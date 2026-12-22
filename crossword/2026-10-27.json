@@ -4,39 +4,39 @@
   "size": 5,
   "grid": [
     [
-      "P",
+      "K",
+      "L",
       "U",
-      "S",
-      "T",
+      "K",
       "#"
     ],
     [
-      "U",
-      "N",
-      "O",
-      "R",
-      "#"
-    ],
-    [
+      "V",
+      "A",
       "L",
       "E",
-      "K",
-      "A",
-      "R"
+      "C"
     ],
     [
-      "#",
-      "S",
+      "E",
+      "M",
       "O",
-      "V",
-      "A"
+      "C",
+      "E"
+    ],
+    [
+      "T",
+      "A",
+      "H",
+      "A",
+      "T"
     ],
     [
       "#",
       "T",
-      "L",
       "A",
-      "K"
+      "T",
+      "A"
     ]
   ],
   "across": [
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Doba odříkání před Velikonocemi"
+      "clue": "Rošťák s prakem v kapse"
     },
     {
       "num": 5,
       "row": 1,
       "col": 0,
-      "cells": 4,
-      "clue": "Nejkratší měsíc"
+      "cells": 5,
+      "clue": "Cylindr"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Ten, kdo léčí pacienty"
+      "clue": "Čemu kamenná tvář nic neprozradí"
     },
     {
       "num": 8,
       "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Noční pták s velkýma očima"
+      "col": 0,
+      "cells": 5,
+      "clue": "Vléct"
     },
     {
       "num": 9,
       "row": 4,
       "col": 1,
       "cells": 4,
-      "clue": "Síla na jednotku plochy"
+      "clue": "Tahá sáňky do kopce"
     }
   ],
   "down": [
@@ -81,36 +81,36 @@
       "num": 1,
       "row": 0,
       "col": 0,
-      "cells": 3,
-      "clue": "Polovina (~ litru)"
+      "cells": 4,
+      "clue": "Trhá se s „má mě rád, nemá mě rád“"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Zvednout břemeno; odvléct člověka"
+      "clue": "Lomit"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Dravý pták; nebo česká tělovýchovná organizace"
+      "clue": "Domácí, kterou snědl pes"
     },
     {
       "num": 4,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Zelený porost louky"
+      "clue": "Mlít pantem"
     },
     {
-      "num": 7,
-      "row": 2,
+      "num": 6,
+      "row": 1,
       "col": 4,
-      "cells": 3,
-      "clue": "Sladkovodní korýš; znamení zvěrokruhu"
+      "cells": 4,
+      "clue": "Menší vojenská jednotka"
     }
   ]
 }

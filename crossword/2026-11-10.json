@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
       "M",
-      "U",
-      "J",
+      "A",
+      "S",
+      "A",
       "#"
     ],
     [
-      "V",
-      "O",
+      "U",
+      "R",
+      "A",
+      "N",
+      "#"
+    ],
+    [
+      "J",
+      "E",
+      "Z",
+      "E",
+      "K"
+    ],
+    [
+      "#",
       "N",
       "E",
-      "T"
-    ],
-    [
-      "O",
       "B",
-      "A",
-      "V",
-      "A"
-    ],
-    [
-      "Z",
-      "I",
-      "V",
-      "I",
-      "T"
+      "E"
     ],
     [
       "#",
-      "L",
       "A",
       "T",
-      "#"
+      "O",
+      "L"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 3,
-      "clue": "Přivlastňovací zájmeno první osoby"
+      "col": 0,
+      "cells": 4,
+      "clue": "Velké množství lidí či hmoty"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
       "col": 0,
-      "cells": 5,
-      "clue": "Šířit příjemný pach"
+      "cells": 4,
+      "clue": "Planeta mezi Saturnem a Neptunem"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Strach"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 5,
-      "clue": "Zajišťovat obživu"
+      "clue": "Podzimní host zahrady, který se umí sbalit do klubíčka"
     },
     {
       "num": 8,
+      "row": 3,
+      "col": 1,
+      "cells": 4,
+      "clue": "Obloha nad hlavou"
+    },
+    {
+      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 3,
-      "clue": "Tenká dřevěná lišta v plotě; nebo káravě vyčítat"
+      "cells": 4,
+      "clue": "Ostrov s lagunou"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Telefon, který nosíme v kapse"
+      "col": 0,
+      "cells": 3,
+      "clue": "Přivlastňovací zájmeno první osoby"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Ospalost po práci"
+      "clue": "Kolbiště římských gladiátorů"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Ukazovat se navenek (~ se)"
+      "clue": "Vysazovat"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Povoz tažený koňmi"
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Vylučovací spojka (buď – ~)"
     },
     {
-      "num": 5,
-      "row": 1,
+      "num": 7,
+      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Rozpouštět se, o sněhu"
+      "clue": "Zahnutý zub kance nebo slona"
     }
   ]
 }

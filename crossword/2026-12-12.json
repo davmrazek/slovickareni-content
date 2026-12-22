@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "K",
+      "P",
       "R",
+      "O",
+      "C",
+      "#"
+    ],
+    [
+      "R",
+      "A",
+      "K",
       "E",
       "V"
     ],
     [
+      "U",
+      "D",
+      "O",
+      "L",
+      "I"
+    ],
+    [
+      "T",
+      "A",
+      "L",
+      "I",
+      "R"
+    ],
+    [
       "#",
       "R",
       "O",
-      "L",
-      "E"
-    ],
-    [
-      "R",
-      "I",
-      "D",
-      "I",
-      "C"
-    ],
-    [
-      "O",
-      "Z",
-      "I",
       "T",
-      "#"
-    ],
-    [
-      "V",
-      "E",
-      "T",
-      "A",
-      "#"
+      "A"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Rudá tekutina v cévách"
+      "clue": "Tázací příslovce příčiny"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Postava, kterou herec ztvárňuje"
-    },
-    {
-      "num": 6,
-      "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Ten, kdo sedí za volantem"
+      "clue": "Drákulova postel"
     },
     {
       "num": 7,
-      "row": 3,
+      "row": 2,
       "col": 0,
-      "cells": 4,
-      "clue": "Znovu se probrat k životu"
+      "cells": 5,
+      "clue": "Krajina mezi horami"
     },
     {
       "num": 8,
-      "row": 4,
+      "row": 3,
       "col": 0,
+      "cells": 5,
+      "clue": "Kulaté nádobí na jídlo"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
       "cells": 4,
-      "clue": "Celek zakončený tečkou"
+      "clue": "Desátníci a jejich kapitán"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Vážné zhoršení poměrů"
+      "col": 0,
+      "cells": 4,
+      "clue": "Rybářská hůl; tenká větev"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Přivádět na svět"
+      "clue": "Palindrom u silnice"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Nejlepší vrstva ve svém oboru"
+      "clue": "~ Hradce, zpívá se v lidové"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Předmět"
+      "col": 3,
+      "cells": 5,
+      "clue": "Postavit se problému"
     },
     {
       "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 3,
-      "clue": "Knižně: hrob"
+      "row": 1,
+      "col": 4,
+      "cells": 4,
+      "clue": "Přesvědčení bez důkazu"
     }
   ]
 }

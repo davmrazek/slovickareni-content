@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
+      "P",
+      "R",
       "S",
-      "T",
-      "A",
       "T"
     ],
     [
-      "#",
-      "M",
-      "I",
+      "P",
       "R",
-      "A"
-    ],
-    [
-      "S",
       "A",
       "C",
-      "E",
-      "K"
+      "E"
     ],
     [
+      "L",
+      "I",
       "M",
-      "L",
-      "H",
-      "A",
-      "#"
+      "E",
+      "C"
     ],
     [
-      "S",
-      "T",
-      "Y",
-      "L",
+      "U",
+      "M",
+      "E",
+      "N",
+      "I"
+    ],
+    [
+      "K",
+      "A",
+      "C",
+      "A",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Země s vládou a hranicemi; nebo se odehrát"
+      "clue": "Mávne se jím, když jde o nic"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Rozsah, stupeň něčeho"
+      "col": 0,
+      "cells": 5,
+      "clue": "Činnost za odměnu"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Pytlík"
+      "clue": "Bílý mají úředníci"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Oblak u země"
+      "cells": 5,
+      "clue": "Malířství, hudba, sochařství — jedním slovem"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Osobitý způsob provedení"
+      "clue": "Točí se, když ji bičujete"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Sklovitý povlak na plechovém hrnci"
+      "clue": "Fajn i televizní stanice"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Vydávající málo zvuku"
+      "clue": "Vymezení rozsahu; v jakém ~i se to odehrává"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Ohraničený soubor budov"
+      "clue": "Žárlivá se odehrává i mimo divadlo"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
-      "cells": 3,
-      "clue": "Tímto způsobem"
+      "cells": 4,
+      "clue": "Plynout jako voda"
     },
     {
-      "num": 6,
-      "row": 2,
+      "num": 5,
+      "row": 1,
       "col": 0,
-      "cells": 3,
-      "clue": "Krátká textová zpráva"
+      "cells": 4,
+      "clue": "Větší vojenský útvar"
     }
   ]
 }

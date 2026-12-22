@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "D",
-      "E",
-      "N",
+      "K",
+      "L",
+      "A",
+      "S",
       "#"
     ],
     [
-      "S",
-      "A",
-      "M",
-      "A",
-      "N"
+      "D",
+      "E",
+      "L",
+      "O",
+      "#"
     ],
     [
-      "U",
+      "E",
+      "T",
+      "I",
+      "K",
+      "A"
+    ],
+    [
+      "#",
+      "O",
+      "B",
+      "O",
+      "R"
+    ],
+    [
+      "#",
       "S",
       "I",
       "L",
-      "I"
-    ],
-    [
-      "D",
-      "E",
-      "S",
-      "E",
-      "T"
-    ],
-    [
-      "#",
-      "N",
-      "E",
-      "Z",
-      "#"
+      "A"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 3,
-      "clue": "Doba mezi dvěma nocemi, 24 hodin"
+      "col": 0,
+      "cells": 4,
+      "clue": "Vrcholek obilného stébla plný zrní"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
       "col": 0,
-      "cells": 5,
-      "clue": "Kmenový kouzelník"
+      "cells": 4,
+      "clue": "Těžká střelná zbraň"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Námaha"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 5,
-      "clue": "Počet prstů na rukou"
+      "clue": "Nauka o dobru a zlu"
     },
     {
       "num": 8,
+      "row": 3,
+      "col": 1,
+      "cells": 4,
+      "clue": "Volí se na přihlášce na vysokou"
+    },
+    {
+      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 3,
-      "clue": "Spojka ve srovnání (větší ~ ty)"
+      "cells": 4,
+      "clue": "Newton ji počítal, Herkules ji měl"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Růžová tkáň, ze které rostou zuby"
+      "col": 0,
+      "cells": 3,
+      "clue": "~ nic není, ani smrt nebere"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
+      "clue": "V tomto roce"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Objevený předmět; lékařský závěr"
+      "clue": "„Byl jsem u tety“"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Dřevěná nádoba na pivo"
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Dravec"
     },
     {
-      "num": 5,
-      "row": 1,
+      "num": 7,
+      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Šije se jí"
+      "clue": "Velký barevný papoušek"
     }
   ]
 }

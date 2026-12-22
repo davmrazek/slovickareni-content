@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "H",
-      "N",
-      "U",
-      "J"
-    ],
-    [
-      "#",
-      "M",
-      "A",
-      "S",
-      "A"
-    ],
-    [
-      "V",
+      "P",
+      "R",
       "O",
-      "Z",
-      "I",
-      "K"
+      "#",
+      "#"
     ],
     [
-      "A",
       "T",
       "O",
-      "L",
-      "#"
+      "P",
+      "O",
+      "L"
     ],
     [
-      "Z",
       "A",
-      "R",
+      "L",
       "I",
-      "#"
+      "B",
+      "I"
+    ],
+    [
+      "K",
+      "E",
+      "C",
+      "U",
+      "P"
+    ],
+    [
+      "#",
+      "#",
+      "E",
+      "V",
+      "A"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 4,
-      "clue": "Chlévská mrva rozhazovaná na pole"
+      "col": 0,
+      "cells": 3,
+      "clue": "Hlas ~ při hlasování"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Velké množství lidí či hmoty"
-    },
-    {
-      "num": 6,
-      "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Malý vůz na tlačení"
+      "clue": "Štíhlý strom vysazovaný do alejí"
     },
     {
       "num": 7,
-      "row": 3,
+      "row": 2,
       "col": 0,
-      "cells": 4,
-      "clue": "Korálový ostrov ve tvaru prstence"
+      "cells": 5,
+      "clue": "Potřebuje ho podezřelý"
     },
     {
       "num": 8,
-      "row": 4,
+      "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Devátý měsíc roku"
+      "cells": 5,
+      "clue": "Rajčatová omáčka na hranolky"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 2,
+      "cells": 3,
+      "clue": "Kousla do jablka jako první"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Látka, z níž se skládají tělesa"
+      "col": 0,
+      "cells": 4,
+      "clue": "Ohnivák"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Osobní stanovisko"
+      "col": 1,
+      "cells": 4,
+      "clue": "Herecká i toaletního papíru"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Snaha"
+      "clue": "Napodobuje kdekoho, ráda se houpe na liáně"
     },
     {
-      "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Huňatý dobytek z Himálaje"
+      "num": 5,
+      "row": 1,
+      "col": 3,
+      "cells": 4,
+      "clue": "Zouvá se v předsíni"
     },
     {
       "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 3,
-      "clue": "Pruh pojiva držící kosti u sebe; před výkonem se přeje zlomit"
+      "row": 1,
+      "col": 4,
+      "cells": 4,
+      "clue": "Národní strom Čechů"
     }
   ]
 }

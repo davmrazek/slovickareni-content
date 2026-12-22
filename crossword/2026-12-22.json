@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "P",
-      "R",
-      "I",
       "#",
-      "#"
+      "S",
+      "T",
+      "U",
+      "L"
     ],
     [
-      "R",
+      "K",
+      "A",
+      "U",
+      "C",
+      "E"
+    ],
+    [
       "O",
       "D",
-      "#",
-      "#"
-    ],
-    [
-      "S",
-      "V",
-      "E",
-      "T",
-      "R"
-    ],
-    [
-      "#",
-      "#",
+      "K",
       "A",
-      "R",
-      "A"
+      "Z"
     ],
     [
-      "#",
-      "#",
+      "P",
       "L",
+      "A",
+      "S",
+      "T"
+    ],
+    [
       "I",
-      "D"
+      "O",
+      "N",
+      "T",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Předložka blízkosti (~ cestě)"
-    },
-    {
-      "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Příbuzní"
+      "col": 1,
+      "cells": 4,
+      "clue": "Večer se u něj sejde celá rodina"
     },
     {
       "num": 5,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Vyplatí obviněného z vazby"
+    },
+    {
+      "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Pletený oděv na zimu"
+      "clue": "Poukaz na zdroj; dědictví"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Svrchní oděv do deště"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 2,
-      "cells": 3,
-      "clue": "Hlučný opeřenec z amazonských pralesů"
-    },
-    {
-      "num": 9,
       "row": 4,
-      "col": 2,
-      "cells": 3,
-      "clue": "Obyvatelstvo země"
+      "col": 0,
+      "cells": 4,
+      "clue": "Nabitá částice v roztoku"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Část hrudníku; v množném čísle plavecký styl"
+      "col": 1,
+      "cells": 5,
+      "clue": "Pod kůží i na chleba se škvarky"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
-      "cells": 3,
-      "clue": "Hrob"
+      "col": 2,
+      "cells": 5,
+      "clue": "Pták s obřím barevným zobákem"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Vzor dokonalosti, kterého nelze dosáhnout"
-    },
-    {
-      "num": 6,
-      "row": 2,
       "col": 3,
-      "cells": 3,
-      "clue": "Číslo po dvojce"
+      "cells": 5,
+      "clue": "Podle Coubertina důležitější než vítězství"
     },
     {
-      "num": 7,
-      "row": 2,
+      "num": 4,
+      "row": 0,
       "col": 4,
-      "cells": 3,
-      "clue": "Vyznamenání"
+      "cells": 4,
+      "clue": "Pohybovat se po čtyřech vzhůru"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Don Quijote s ním útočil na mlýny"
     }
   ]
 }

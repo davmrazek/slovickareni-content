@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
+      "#",
+      "M",
+      "U",
       "Z",
+      "#"
+    ],
+    [
+      "P",
       "A",
       "D",
       "A",
-      "#"
+      "T"
     ],
     [
-      "U",
-      "K",
       "O",
-      "R",
-      "#"
-    ],
-    [
+      "S",
+      "O",
       "B",
-      "O",
+      "A"
+    ],
+    [
+      "P",
+      "A",
       "L",
-      "E",
+      "I",
       "T"
     ],
     [
       "#",
-      "R",
-      "A",
-      "N",
-      "A"
-    ],
-    [
-      "#",
-      "D",
-      "R",
-      "A",
-      "K"
+      "Z",
+      "I",
+      "T",
+      "#"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 4,
-      "clue": "Zadní strana trupu"
+      "col": 1,
+      "cells": 3,
+      "clue": "Žena ho má po svatbě"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 4,
-      "clue": "Na újmu (na ~ kvality)"
+      "cells": 5,
+      "clue": "Klesat volným pádem"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Působit bolest"
+      "clue": "Výtah jich uveze šest"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Působit žárem; destilovat"
     },
     {
       "num": 8,
-      "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Poranění; také úder"
-    },
-    {
-      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 4,
-      "clue": "Bájný okřídlený plaz; také hračka na provázku"
+      "cells": 3,
+      "clue": "Nechat ~ a ~"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 0,
-      "cells": 3,
-      "clue": "Nástroj ke kousání v ústech"
+      "col": 1,
+      "cells": 5,
+      "clue": "Úleva pro ztuhlá záda"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Souzvuk více tónů"
+      "clue": "Babiččino je u České Skalice"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 2,
+      "col": 3,
       "cells": 5,
-      "clue": "Americká měna"
+      "clue": "Připravit o život"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Kruhové jeviště pro zápasy a představení"
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Hudba z rádiových hitparád"
     },
     {
-      "num": 7,
-      "row": 2,
+      "num": 5,
+      "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Tímhle způsobem, právě ~"
+      "clue": "Rozpouštět se, o sněhu"
     }
   ]
 }

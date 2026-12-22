@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
       "D",
-      "U",
-      "M",
-      "#"
-    ],
-    [
-      "M",
       "O",
-      "Z",
-      "E",
-      "K"
-    ],
-    [
-      "O",
-      "P",
-      "E",
       "R",
-      "A"
-    ],
-    [
-      "L",
-      "I",
-      "M",
-      "I",
-      "T"
-    ],
-    [
-      "#",
-      "S",
-      "I",
       "T",
       "#"
+    ],
+    [
+      "U",
+      "K",
+      "O",
+      "R",
+      "#"
+    ],
+    [
+      "M",
+      "O",
+      "D",
+      "E",
+      "L"
+    ],
+    [
+      "#",
+      "L",
+      "A",
+      "B",
+      "E"
+    ],
+    [
+      "#",
+      "O",
+      "K",
+      "A",
+      "P"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 3,
-      "clue": "Stavba k bydlení; nebo obchodní ~"
+      "col": 0,
+      "cells": 4,
+      "clue": "Slavnostní pečivo se svíčkami"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
       "col": 0,
-      "cells": 5,
-      "clue": "Orgán myšlení"
+      "cells": 4,
+      "clue": "Na újmu (na ~ kvality)"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Divadlo, kde se zpívá"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 5,
-      "clue": "Nejzazší mez"
+      "clue": "Letadlo z překližky i muž z přehlídky"
     },
     {
       "num": 8,
+      "row": 3,
+      "col": 1,
+      "cells": 4,
+      "clue": "Pramení v Krkonoších, končí v Hamburku"
+    },
+    {
+      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 3,
-      "clue": "Pletivo z nití; nebo internet"
+      "cells": 4,
+      "clue": "Žlab na dešťovou vodu; z deště se chodí pod něj"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Psaní v obálce"
+      "col": 0,
+      "cells": 3,
+      "clue": "Budova s okny a střechou"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Teritorium"
+      "clue": "~ Hradce, zpívá se v lidové"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Zjišťovat rozměr"
+      "clue": "Smetana pro Litomyšl"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Škůdce ve skříni"
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Například; nebo je nutné"
     },
     {
-      "num": 5,
-      "row": 1,
+      "num": 7,
+      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Kdo vykonává popravu"
+      "clue": "Vazká nástraha na mouchy; sednout někomu na ~"
     }
   ]
 }

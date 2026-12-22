@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
+      "#",
       "M",
       "U",
-      "J",
-      "#"
+      "J"
     ],
     [
-      "S",
-      "A",
-      "M",
-      "E",
-      "C"
-    ],
-    [
-      "U",
+      "Z",
       "L",
-      "E",
-      "V",
+      "A",
+      "Z",
       "A"
     ],
     [
       "P",
       "I",
-      "L",
-      "I",
-      "R"
+      "S",
+      "E",
+      "K"
     ],
     [
+      "O",
+      "P",
+      "I",
+      "L",
+      "Y"
+    ],
+    [
+      "D",
+      "A",
+      "V",
       "#",
-      "R",
-      "Y",
-      "T",
       "#"
     ]
   ],
@@ -43,7 +43,7 @@
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 3,
       "clue": "Přivlastňovací zájmeno první osoby"
     },
@@ -52,65 +52,65 @@
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Zvíře mužského pohlaví"
+      "clue": "Štítná v krku"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Pocit po odeznění tíhy"
+      "clue": "Drobná zrnka na pláži"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Mohutná svislá podpěra mostu"
+      "clue": "Namazaný, posilněný alkoholem"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
+      "col": 0,
       "cells": 3,
-      "clue": "Zarývat se do země jako krtek"
+      "clue": "Velké množství lidí pohromadě"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Kdo maluje obrazy nebo stěny"
+      "clue": "Rozsáhlý horský celek"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Vyrobený člověkem"
+      "col": 3,
+      "cells": 4,
+      "clue": "Zavázaný provaz"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Ukazovat se navenek (~ se)"
+      "col": 4,
+      "cells": 4,
+      "clue": "Tázací zájmeno na vlastnost"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 3,
-      "clue": "Mrchožravý dravec"
+      "cells": 4,
+      "clue": "Ze spodní strany ven"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 4,
-      "cells": 3,
-      "clue": "Ruský panovník, třeba Petr Veliký"
+      "col": 1,
+      "cells": 4,
+      "clue": "Národní strom Čechů"
     }
   ]
 }

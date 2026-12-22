@@ -4,39 +4,39 @@
   "size": 5,
   "grid": [
     [
-      "T",
-      "U",
-      "N",
+      "S",
       "A",
+      "M",
+      "#",
       "#"
     ],
     [
-      "E",
-      "L",
+      "K",
+      "R",
       "A",
-      "N",
-      "#"
-    ],
-    [
-      "D",
-      "E",
-      "V",
-      "E",
+      "S",
       "T"
     ],
     [
-      "#",
-      "V",
-      "R",
-      "B",
+      "L",
+      "E",
+      "K",
+      "A",
+      "R"
+    ],
+    [
+      "O",
+      "S",
+      "A",
+      "D",
       "A"
     ],
     [
       "#",
+      "#",
+      "T",
       "A",
-      "H",
-      "O",
-      "J"
+      "M"
     ]
   ],
   "across": [
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 0,
-      "cells": 4,
-      "clue": "Tisíc kilogramů"
+      "cells": 3,
+      "clue": "Doma v prvním dílu vánočního filmu"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 4,
-      "clue": "Nadšení a vervu"
+      "cells": 5,
+      "clue": "Loupit"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Číslo před desítkou"
+      "clue": "Galén z Bílé nemoci"
     },
     {
       "num": 8,
       "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Strom u vody, z jeho proutí se plete košík"
+      "col": 0,
+      "cells": 5,
+      "clue": "Chatová kolonie"
     },
     {
       "num": 9,
       "row": 4,
-      "col": 1,
-      "cells": 4,
-      "clue": "Neformální pozdrav"
+      "col": 2,
+      "cells": 3,
+      "clue": "Ne zde"
     }
   ],
   "down": [
@@ -81,36 +81,36 @@
       "num": 1,
       "row": 0,
       "col": 0,
-      "cells": 3,
-      "clue": "V tomto okamžiku"
+      "cells": 4,
+      "clue": "Pyšní se jím Nový Bor"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
-      "cells": 5,
-      "clue": "Když bolest povolí"
+      "cells": 4,
+      "clue": "Řecký bůh války"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Předložený nápad k projednání"
+      "clue": "Dřít, až se z čela kouří"
     },
     {
-      "num": 4,
-      "row": 0,
+      "num": 5,
+      "row": 1,
       "col": 3,
-      "cells": 5,
-      "clue": "Buď teď, ~ nikdy"
+      "cells": 4,
+      "clue": "Šroubováků nebo hrnců pohromadě"
     },
     {
-      "num": 7,
-      "row": 2,
+      "num": 6,
+      "row": 1,
       "col": 4,
-      "cells": 3,
-      "clue": "Knižně: co má zůstat skryto"
+      "cells": 4,
+      "clue": "Vodorovný nosný kus dřeva ve stropu"
     }
   ]
 }

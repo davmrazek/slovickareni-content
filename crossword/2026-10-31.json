@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "S",
-      "T",
-      "U",
-      "D"
-    ],
-    [
-      "#",
-      "P",
-      "U",
-      "S",
-      "A"
-    ],
-    [
-      "C",
-      "I",
-      "N",
-      "I",
-      "T"
-    ],
-    [
+      "R",
       "O",
-      "S",
-      "E",
-      "L",
+      "K",
       "#"
     ],
     [
-      "Z",
+      "T",
+      "O",
+      "P",
+      "O",
+      "L"
+    ],
+    [
+      "U",
+      "M",
       "E",
       "L",
-      "I",
+      "Y"
+    ],
+    [
+      "N",
+      "A",
+      "R",
+      "O",
+      "K"
+    ],
+    [
+      "#",
+      "N",
+      "A",
+      "S",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Pocit trapnosti a červenání"
+      "cells": 3,
+      "clue": "Doba oběhu Země kolem Slunce"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Polibek; hovorově ústa"
+      "col": 0,
+      "cells": 5,
+      "clue": "Štíhlý strom vysazovaný do alejí"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Konat, jednat"
+      "clue": "Takový je sníh z děla i inteligence z počítače"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Dlouhouchý příbuzný koně"
+      "cells": 5,
+      "clue": "Oprávněný požadavek"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Košťálová zelenina do sudu"
+      "col": 1,
+      "cells": 3,
+      "clue": "Přivlastňovací zájmeno (~ dům)"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Pravděpodobněji"
+      "clue": "Vojna a mír"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Průchod ražený skrz kopec"
+      "clue": "Prodaná nevěsta i Carmen"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vynaložená námaha"
+      "clue": "Obr"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Poskytnout, věnovat"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Vztažné zájmeno: řekl to nahlas, ~ nikdo nečekal"
+      "clue": "Hluboké tiché místo v řece"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Vodivá pletiva pod kůrou stromů (2. pád mn. č.)"
     }
   ]
 }

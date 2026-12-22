@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "#",
       "T",
+      "V",
+      "R",
+      "Z",
+      "#"
+    ],
+    [
+      "U",
+      "D",
       "E",
-      "N"
+      "L",
+      "#"
+    ],
+    [
+      "K",
+      "O",
+      "M",
+      "A",
+      "R"
     ],
     [
       "#",
-      "#",
-      "A",
-      "R",
+      "V",
+      "E",
+      "T",
       "A"
     ],
     [
-      "S",
-      "K",
-      "L",
+      "#",
       "A",
-      "D"
-    ],
-    [
-      "T",
-      "R",
-      "I",
-      "#",
-      "#"
-    ],
-    [
-      "O",
-      "B",
-      "R",
-      "#",
-      "#"
+      "N",
+      "Y",
+      "Z"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 2,
-      "cells": 3,
-      "clue": "Ukazovací zájmeno rodu mužského (~ dům)"
-    },
-    {
-      "num": 4,
-      "row": 1,
-      "col": 2,
-      "cells": 3,
-      "clue": "Velký barevný papoušek"
+      "col": 0,
+      "cells": 4,
+      "clue": "Malé opevněné sídlo zemana"
     },
     {
       "num": 5,
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Osud, který někomu připadl"
+    },
+    {
+      "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Hala, kde se ukládá zboží"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 3,
-      "clue": "Počet mušketýrů"
+      "clue": "V létě bzučí u ucha a chce krev"
     },
     {
       "num": 8,
+      "row": 3,
+      "col": 1,
+      "cells": 4,
+      "clue": "Celek zakončený tečkou"
+    },
+    {
+      "num": 9,
       "row": 4,
-      "col": 0,
-      "cells": 3,
-      "clue": "Pohádkový velikán"
+      "col": 1,
+      "cells": 4,
+      "clue": "Koření do vánočky, voní po lékořici"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Kulaté nádobí na jídlo"
+      "col": 0,
+      "cells": 3,
+      "clue": "Mastná složka potravy"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 3,
-      "cells": 3,
-      "clue": "Věk, doba"
+      "col": 1,
+      "cells": 5,
+      "clue": "Černá je pavouk"
     },
     {
       "num": 3,
       "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Drží kalhoty"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Důl, déšť i hřeb programu"
+    },
+    {
+      "num": 7,
+      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Předložka vyšší polohy"
-    },
-    {
-      "num": 5,
-      "row": 2,
-      "col": 0,
-      "cells": 3,
-      "clue": "Deset desítek; také bankovka s Karlem IV."
-    },
-    {
-      "num": 6,
-      "row": 2,
-      "col": 1,
-      "cells": 3,
-      "clue": "Otevřené ohniště v obývacím pokoji"
+      "clue": "Svérázná povaha kraje nebo stavby"
     }
   ]
 }

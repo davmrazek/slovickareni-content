@@ -5,35 +5,35 @@
   "grid": [
     [
       "#",
-      "V",
-      "K",
-      "U",
-      "S"
+      "S",
+      "M",
+      "A",
+      "T"
     ],
     [
       "#",
-      "Z",
-      "O",
-      "N",
+      "P",
+      "A",
+      "R",
       "A"
     ],
     [
-      "S",
+      "Z",
       "A",
-      "L",
-      "A",
+      "J",
+      "E",
       "M"
     ],
     [
-      "U",
-      "D",
       "I",
-      "V",
+      "R",
+      "A",
+      "N",
       "#"
     ],
     [
-      "M",
-      "U",
+      "P",
+      "A",
       "K",
       "A",
       "#"
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Cit pro krásné"
+      "clue": "Projevovat veselí"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Vymezené pásmo"
+      "clue": "Pohání staré lokomotivy"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Uzenina nakrájená na kolečka"
+      "clue": "Chuť se něčemu věnovat"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Podivení nad nečekaným"
+      "clue": "Persie"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Dlouhé a těžké utrpení"
+      "clue": "Jednoduchý stroj na zvedání břemen"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Na zadní straně, opak vpředu"
+      "clue": "Štěrbina"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Tázací zájmeno na množství"
+      "clue": "Bliká na lodě"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vyčerpání po námaze"
+      "clue": "Kolbiště gladiátorů"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Zcela bez doprovodu"
+      "clue": "Sem a ~"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Nežádoucí zvuk v pozadí; také ~ lesa"
+      "clue": "Zdrhovadlo na bundě"
     }
   ]
 }

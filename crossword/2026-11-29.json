@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
+      "#",
       "D",
       "U",
-      "M",
-      "#"
+      "M"
     ],
     [
-      "K",
+      "U",
+      "M",
+      "E",
+      "N",
+      "I"
+    ],
+    [
+      "N",
+      "A",
+      "D",
       "O",
-      "L",
-      "E",
-      "J"
+      "R"
     ],
     [
+      "O",
+      "P",
       "E",
-      "M",
-      "I",
+      "R",
+      "A"
+    ],
+    [
       "S",
-      "E"
-    ],
-    [
-      "L",
-      "E",
-      "C",
-      "I",
-      "T"
-    ],
-    [
-      "#",
+      "A",
       "K",
-      "E",
-      "C",
+      "#",
       "#"
     ]
   ],
@@ -43,74 +43,74 @@
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 3,
-      "clue": "Budova s okny a střechou"
+      "clue": "Bydlí se v něm"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Ubytovna studentů; vede po ní vlak"
+      "clue": "Malířství, hudba, sochařství — jedním slovem"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Výfukové plyny z hlediska ekologa"
+      "clue": "Tumor"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Odstraňovat nemoc"
+      "clue": "Carmen nebo Rusalka"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
+      "col": 0,
       "cells": 3,
-      "clue": "Nesmysl, žvást"
+      "clue": "Rybářská síť na tyči"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Malé stavení"
+      "clue": "Stařec"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Cesta mezi domy; slepá nikam nevede"
+      "col": 3,
+      "cells": 4,
+      "clue": "Jednou za čtyři roky si přidá"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Dvanáctina roku; také družice Země"
+      "col": 4,
+      "cells": 4,
+      "clue": "Rozsah, stupeň něčeho"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 3,
-      "clue": "Zahnutý zub kance nebo slona"
+      "cells": 4,
+      "clue": "Lindberghův, nebo letadla"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 4,
-      "cells": 3,
-      "clue": "Cestovat vlakem nebo autem"
+      "col": 1,
+      "cells": 4,
+      "clue": "Zmenšený obraz krajiny"
     }
   ]
 }

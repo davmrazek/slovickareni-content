@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "H",
-      "R",
-      "O",
-      "B"
-    ],
-    [
-      "#",
-      "R",
-      "I",
-      "S",
-      "E"
-    ],
-    [
-      "O",
-      "D",
-      "K",
-      "A",
-      "Z"
-    ],
-    [
-      "K",
-      "L",
-      "A",
-      "D",
-      "#"
-    ],
-    [
-      "R",
       "O",
       "T",
-      "A",
+      "O",
+      "K",
       "#"
+    ],
+    [
+      "N",
+      "E",
+      "B",
+      "O",
+      "#"
+    ],
+    [
+      "I",
+      "S",
+      "L",
+      "A",
+      "M"
+    ],
+    [
+      "#",
+      "T",
+      "E",
+      "L",
+      "O"
+    ],
+    [
+      "#",
+      "O",
+      "K",
+      "A",
+      "P"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Místo posledního odpočinku"
+      "clue": "Následek vymknutého kotníku"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Velký stát ovládaný císařem"
+      "clue": "Spojka vylučovací"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Poukaz na zdroj; dědictví"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Dobrá stránka věci, opak záporu"
+      "clue": "Víra muslimů"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Vojenská jednotka"
+      "clue": "Zdravý duch chce zdravé"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Žlab na dešťovou vodu; z deště se chodí pod něj"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Krční průchod; úzké místo"
+      "col": 0,
+      "cells": 3,
+      "clue": "Osobní zájmeno pro více osob rodu mužského"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Sdělovat slovy"
+      "clue": "Válí se na vále"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Malé sídlo, obvykle rekreační"
+      "clue": "Ženich v něm čeká u oltáře"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Předložka nedostatku; také keř s bílými květy"
+      "col": 3,
+      "cells": 5,
+      "clue": "Spí dvacet hodin denně na eukalyptu"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Žlutohnědý přírodní pigment"
+      "clue": "Náčiní na mytí podlahy"
     }
   ]
 }

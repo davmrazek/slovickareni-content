@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "M",
       "U",
       "J",
-      "#"
-    ],
-    [
-      "K",
-      "O",
       "M",
-      "I",
-      "N"
-    ],
-    [
-      "U",
-      "C",
-      "E",
-      "N",
-      "I"
-    ],
-    [
-      "S",
-      "A",
-      "L",
-      "A",
-      "T"
+      "A"
     ],
     [
       "#",
-      "L",
-      "Y",
-      "K",
+      "T",
+      "M",
+      "E",
+      "L"
+    ],
+    [
+      "D",
+      "V",
+      "E",
+      "R",
+      "E"
+    ],
+    [
+      "P",
+      "A",
+      "N",
+      "I",
+      "#"
+    ],
+    [
+      "H",
+      "R",
+      "O",
+      "T",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Přivlastňovací zájmeno první osoby"
+      "cells": 4,
+      "clue": "Utrpěná škoda"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Odvádí kouř nad střechu"
+      "col": 1,
+      "cells": 4,
+      "clue": "Zadělá škvíru"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Osvojování znalostí"
+      "clue": "Klepe se na ně před vstupem"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 5,
-      "clue": "Mísa nakrájené zeleniny"
+      "cells": 4,
+      "clue": "~ Müllerová přinesla Švejkovi zprávu"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
-      "cells": 3,
-      "clue": "Vodivá pletiva pod kůrou stromů (2. pád mn. č.)"
+      "col": 0,
+      "cells": 4,
+      "clue": "Špičatý konec"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Bažina, mokřad"
+      "clue": "Vytvořený tvar či celek"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Vyrobený, ne přírodní"
+      "clue": "Jak se kdo nazývá"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Jiným způsobem, odlišně"
+      "clue": "Dvakrát ~, jednou řezat"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Díl, část"
-    },
-    {
-      "num": 5,
-      "row": 1,
+      "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Tenké vlákno na šití; také ~ příběhu"
+      "clue": "Odporovací spojka; také svrchně kvašené anglické pivo"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Daň na účtence, zkráceně"
     }
   ]
 }

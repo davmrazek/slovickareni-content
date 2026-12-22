@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
+      "K",
+      "U",
+      "S",
       "#",
-      "P",
+      "#"
+    ],
+    [
+      "O",
+      "K",
+      "O",
+      "L",
+      "O"
+    ],
+    [
       "L",
       "O",
+      "K",
+      "E",
       "T"
     ],
     [
-      "#",
-      "R",
-      "E",
-      "P",
-      "A"
-    ],
-    [
-      "P",
-      "A",
-      "T",
-      "E",
-      "K"
-    ],
-    [
-      "U",
+      "O",
+      "L",
+      "O",
       "V",
-      "E",
-      "R",
-      "#"
+      "O"
     ],
     [
-      "K",
+      "#",
+      "#",
+      "L",
       "Y",
-      "T",
-      "A",
-      "#"
+      "K"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 4,
-      "clue": "Ohrazení pozemku"
+      "col": 0,
+      "cells": 3,
+      "clue": "Slevový prodej: druhý ~ zdarma"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Kořenová zelenina, ze které se vaří cukr"
-    },
-    {
-      "num": 6,
-      "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Poslední pracovní den"
+      "clue": "~ Hradce, zpívá se v lidové"
     },
     {
       "num": 7,
-      "row": 3,
+      "row": 2,
       "col": 0,
-      "cells": 4,
-      "clue": "Půjčka od banky"
+      "cells": 5,
+      "clue": "Tamní hrad hlídá Ohři"
     },
     {
       "num": 8,
-      "row": 4,
+      "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Vepřové stehno na řízky i do udírny"
+      "cells": 5,
+      "clue": "Těžký kov, z něhož se na Vánoce lije"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 2,
+      "cells": 3,
+      "clue": "Vodivá pletiva pod kůrou stromů (2. pád mn. č.)"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Nefalšovaný; opak levého"
+      "col": 0,
+      "cells": 4,
+      "clue": "Páté u vozu je zbytečné"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Pohybovat se vzduchem"
+      "col": 1,
+      "cells": 4,
+      "clue": "Zadaná práce, třeba domácí"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Zpívané jevištní dílo"
+      "clue": "Cvičí na sletu, loví na nebi"
     },
     {
-      "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Tímto způsobem"
+      "num": 5,
+      "row": 1,
+      "col": 3,
+      "cells": 4,
+      "clue": "Opak pravého"
     },
     {
       "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 3,
-      "clue": "Kotouček v ledním hokeji"
+      "row": 1,
+      "col": 4,
+      "cells": 4,
+      "clue": "Zmírní ho led"
     }
   ]
 }

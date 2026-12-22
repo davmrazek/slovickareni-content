@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "E",
-      "S",
-      "E",
-      "J"
-    ],
-    [
-      "#",
       "T",
       "E",
-      "L",
-      "E"
+      "D",
+      "#"
     ],
     [
-      "R",
+      "N",
       "A",
-      "D",
+      "L",
       "I",
       "T"
     ],
     [
       "O",
-      "P",
-      "E",
-      "T",
-      "#"
+      "L",
+      "I",
+      "V",
+      "A"
     ],
     [
-      "D",
-      "A",
+      "C",
+      "I",
       "T",
       "A",
+      "T"
+    ],
+    [
+      "#",
+      "R",
+      "A",
+      "K",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Volná úvaha na papíře"
+      "cells": 3,
+      "clue": "Nyní"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Mládě krávy"
+      "col": 0,
+      "cells": 5,
+      "clue": "Obsloužit žíznivé hosty"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Dávat doporučení"
+      "clue": "Lisuje se z ní olej"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Znovu, podruhé"
+      "cells": 5,
+      "clue": "Výrok"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Uložené údaje"
+      "col": 1,
+      "cells": 3,
+      "clue": "Sladkovodní korýš; znamení zvěrokruhu"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Období, fáze"
+      "clue": "Hluboký nebo mělký"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Spočívat na židli"
+      "clue": "Smetánka"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Výkvět společnosti"
+      "clue": "Ten, kdo sleduje představení"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Pohybovat se dopravním prostředkem"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Příbuzenská linie; také mluvnická kategorie"
+      "clue": "Šeherezáda jich vyprávěla tisíc a jednu"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Měnit se z ledu ve vodu"
     }
   ]
 }

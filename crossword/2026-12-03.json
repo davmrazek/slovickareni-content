@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "D",
-      "U",
-      "M",
-      "#"
-    ],
-    [
-      "T",
-      "A",
-      "L",
-      "I",
-      "R"
-    ],
-    [
-      "E",
-      "R",
+      "S",
+      "P",
       "O",
-      "Z",
-      "E"
-    ],
-    [
-      "N",
-      "E",
-      "H",
-      "E",
       "T"
     ],
     [
       "#",
       "K",
       "A",
-      "T",
+      "S",
+      "E"
+    ],
+    [
+      "D",
+      "O",
+      "P",
+      "A",
+      "D"
+    ],
+    [
+      "P",
+      "R",
+      "I",
+      "D",
+      "#"
+    ],
+    [
+      "H",
+      "O",
+      "R",
+      "A",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Bydlí se v něm"
+      "cells": 4,
+      "clue": "Reklama"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Hluboký nebo mělký"
+      "col": 1,
+      "cells": 4,
+      "clue": "Rozvařená hustá strava"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Odnos půdy deštěm"
+      "clue": "Náraz na zem; také důsledek"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 5,
-      "clue": "Rohovitý útvar na konci prstu"
+      "cells": 4,
+      "clue": "Přední část lodi"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
-      "cells": 3,
-      "clue": "Popravčí"
+      "col": 0,
+      "cells": 4,
+      "clue": "Přijde k Mohamedovi, když nejde on k ní"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Věc pod stromečkem"
+      "clue": "O chlup"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Domácí ~"
+      "clue": "Materiál na psaní"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Ztrácet se z dohledu"
+      "clue": "Malá vesnice"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Zájmeno: ~ a ta"
-    },
-    {
-      "num": 5,
-      "row": 1,
+      "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Okraj úst, kouše se do něj při rozpacích"
+      "clue": "V tomto okamžiku"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Daň schovaná v ceně rohlíku"
     }
   ]
 }

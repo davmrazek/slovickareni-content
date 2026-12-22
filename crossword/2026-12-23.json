@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "S",
-      "R",
+      "B",
       "U",
-      "B"
-    ],
-    [
-      "#",
       "H",
-      "A",
-      "N",
-      "A"
-    ],
-    [
-      "D",
-      "O",
-      "D",
-      "A",
-      "T"
-    ],
-    [
-      "U",
-      "D",
-      "I",
-      "V",
       "#"
     ],
     [
-      "P",
-      "A",
       "T",
-      "A",
+      "E",
+      "M",
+      "E",
+      "R"
+    ],
+    [
+      "U",
+      "T",
+      "E",
+      "R",
+      "Y"
+    ],
+    [
+      "K",
+      "O",
+      "N",
+      "E",
+      "C"
+    ],
+    [
+      "#",
+      "N",
+      "I",
+      "C",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Stavení z vodorovně kladených kmenů"
+      "cells": 3,
+      "clue": "Zeus, Odin či Perun"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Knižně potupa, hanba"
+      "col": 0,
+      "cells": 5,
+      "clue": "Skoro, bezmála"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Doplnit; doručit zboží"
+      "clue": "Už není pondělí, ale víkend je daleko"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Podivení nad nečekaným"
+      "cells": 5,
+      "clue": "Dobrý, všechno dobré"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Zadní část chodidla"
+      "col": 1,
+      "cells": 3,
+      "clue": "Mnoho povyku pro ~"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Souhlas dvou stran; mluvnický jev"
+      "clue": "Směs cementu, písku a vody"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Dávat doporučení"
+      "clue": "Malířství, hudba, sochařství — jedním slovem"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vyčerpání po námaze"
+      "clue": "Werich či Menzel"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Obávat se"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Zvuk těžkého kroku"
+      "clue": "Mastná složka potravy"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Nářadí na kopání záhonu, šlape se na něj"
     }
   ]
 }

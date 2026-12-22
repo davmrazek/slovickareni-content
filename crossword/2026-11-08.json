@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "S",
-      "B",
+      "V",
+      "Z",
       "O",
       "R"
     ],
     [
       "#",
-      "K",
-      "A",
       "S",
+      "I",
+      "L",
       "A"
     ],
     [
       "P",
+      "U",
+      "V",
       "O",
-      "R",
-      "A",
       "D"
     ],
     [
       "U",
-      "R",
-      "A",
       "D",
+      "I",
+      "V",
       "#"
     ],
     [
-      "K",
+      "L",
+      "E",
+      "T",
       "O",
-      "Z",
-      "A",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Skupina společně zpívajících"
+      "clue": "Předloha k napodobení"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Pokladna"
+      "clue": "Newton ji počítal, Herkules ji měl"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Neustále"
+      "clue": "Odkud kdo pochází"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Instituce vyřizující razítka"
+      "clue": "Vytřeštěné oči nad kouzelníkem"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Domácí zvíře s rohy a bradkou"
+      "clue": "Rozmarné od Vančury"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Téměř"
+      "clue": "~ dobře, doma nejlépe"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Rozhodující zápas o postup"
+      "clue": "Zajišťovat obživu"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Chatová kolonie"
+      "clue": "Kov se značkou Pb"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Vyznamenání za zásluhy; nebo mnišské společenství"
+      "clue": "Vyznamenání, třeba Bílého lva"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Kotouček v ledním hokeji"
+      "clue": "Tolik království dostane Honza"
     }
   ]
 }

@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "P",
+      "L",
       "O",
-      "D",
+      "Z",
+      "E",
       "#"
     ],
     [
-      "R",
-      "A",
-      "K",
-      "E",
-      "V"
-    ],
-    [
-      "O",
-      "S",
       "O",
       "B",
-      "A"
-    ],
-    [
-      "K",
       "A",
       "L",
-      "U",
-      "Z"
+      "#"
+    ],
+    [
+      "D",
+      "I",
+      "V",
+      "I",
+      "T"
     ],
     [
       "#",
-      "Z",
-      "I",
+      "L",
+      "E",
       "T",
-      "#"
+      "O"
+    ],
+    [
+      "#",
+      "I",
+      "R",
+      "A",
+      "N"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 3,
-      "clue": "Opak nad"
+      "col": 0,
+      "cells": 4,
+      "clue": "Knižně postel; také divadelní box"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
       "col": 0,
-      "cells": 5,
-      "clue": "Truhla, do níž se ukládá zesnulý"
+      "cells": 4,
+      "clue": "Nesuďte podle něj knihu"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Člověk"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 5,
-      "clue": "Louže vody po dešti"
+      "clue": "Být překvapen (~ se)"
     },
     {
       "num": 8,
+      "row": 3,
+      "col": 1,
+      "cells": 4,
+      "clue": "Rozmarné od Vančury"
+    },
+    {
+      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 3,
-      "clue": "Být naživu"
+      "cells": 4,
+      "clue": "Persie"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Krytý průchod mezi ulicemi; také úsek textu"
+      "col": 0,
+      "cells": 3,
+      "clue": "Titanic"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Sousedství"
+      "clue": "Zrní na poli"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "První veřejné vystoupení umělce"
+      "clue": "Konec projevu; vyvozený soud"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Má 365 dní"
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Výkvět společnosti"
     },
     {
-      "num": 5,
-      "row": 1,
+      "num": 7,
+      "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Pruh pojiva držící kosti u sebe; před výkonem se přeje zlomit"
+      "clue": "Zvuk ladičky"
     }
   ]
 }

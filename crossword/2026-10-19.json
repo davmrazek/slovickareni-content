@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "P",
-      "A",
-      "S",
-      "T"
-    ],
-    [
       "#",
-      "R",
-      "U",
-      "K",
-      "A"
-    ],
-    [
-      "P",
-      "O",
-      "T",
-      "O",
+      "S",
+      "A",
       "M"
     ],
     [
+      "U",
+      "P",
       "A",
       "T",
+      "I"
+    ],
+    [
+      "Z",
+      "A",
+      "H",
       "O",
-      "L",
-      "#"
+      "N"
     ],
     [
       "D",
-      "I",
       "R",
       "A",
+      "M",
+      "A"
+    ],
+    [
+      "A",
+      "K",
+      "T",
+      "#",
       "#"
     ]
   ],
@@ -43,74 +43,74 @@
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 4,
-      "clue": "Nastražené zařízení na zvíře"
+      "col": 2,
+      "cells": 3,
+      "clue": "Doma v prvním dílu vánočního filmu"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Horní končetina s pěti prsty"
+      "col": 0,
+      "cells": 5,
+      "clue": "Spodek hory"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Následně, později"
+      "clue": "Rostou na něm jahody"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Korálový ostrov ve tvaru prstence"
+      "cells": 5,
+      "clue": "Divadelní hra s vážným dějem"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
-      "cells": 4,
-      "clue": "Otvor v látce"
+      "cells": 3,
+      "clue": "Dějství divadelní hry; také úřední listina"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Předložka odporu"
+      "clue": "Dotýkat se rukou"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Ten, kdo dílo vytvořil"
+      "col": 3,
+      "cells": 4,
+      "clue": "Jádro a elektrony kolem"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Budova, kde se učí; podle staré komedie základ života"
+      "col": 4,
+      "cells": 4,
+      "clue": "Nastražená výbušnina; výraz tváře"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Na onom místě, opak sem"
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Řemení na koňské hlavě, drží se za ně"
     },
     {
-      "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 3,
-      "clue": "Volný ~ z výšky; čeština jich má sedm"
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Upravená zeleň ve městě"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "O",
-      "K",
-      "O",
-      "#"
-    ],
-    [
-      "O",
-      "S",
-      "O",
-      "B",
-      "A"
-    ],
-    [
-      "U",
-      "T",
-      "V",
-      "A",
-      "R"
-    ],
-    [
-      "T",
-      "R",
-      "A",
-      "V",
-      "A"
-    ],
-    [
       "#",
-      "E",
-      "R",
+      "K",
+      "D",
+      "O"
+    ],
+    [
+      "S",
+      "P",
       "A",
+      "R",
+      "A"
+    ],
+    [
+      "N",
+      "A",
+      "C",
+      "E",
+      "Z"
+    ],
+    [
+      "A",
+      "R",
+      "E",
+      "N",
+      "A"
+    ],
+    [
+      "D",
+      "A",
+      "T",
+      "#",
       "#"
     ]
   ],
@@ -43,74 +43,74 @@
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 3,
-      "clue": "Zrakový orgán; také poutko na provaze"
+      "clue": "~ jinému jámu kopá, sám do ní padá"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Jednotlivý člověk"
+      "clue": "Škvíra"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Vytvořený tvar či celek"
+      "clue": "A potom, a nato"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Zelený porost louky"
+      "clue": "Hala pro hokej i koncerty"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
+      "col": 0,
       "cells": 3,
-      "clue": "Dlouhé dějinné období"
+      "clue": "Poskytnout, věnovat"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Prudce a rázně"
+      "clue": "Porážet stromy"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Řemeslník, který kuje železo"
+      "col": 3,
+      "cells": 4,
+      "clue": "Vnitřek zubu"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Starost"
+      "col": 4,
+      "cells": 4,
+      "clue": "Zelený ostrov v poušti"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 3,
-      "clue": "Míč mimo hřiště (anglicky)"
+      "cells": 4,
+      "clue": "Vyjadřuje naději"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 4,
-      "cells": 3,
-      "clue": "Papoušek s dlouhým ocasem z Jižní Ameriky"
+      "col": 1,
+      "cells": 4,
+      "clue": "Pohání staré lokomotivy"
     }
   ]
 }

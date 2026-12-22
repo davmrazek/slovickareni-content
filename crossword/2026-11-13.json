@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "K",
-      "R",
-      "E",
-      "V"
-    ],
-    [
-      "#",
-      "R",
-      "O",
-      "L",
-      "E"
-    ],
-    [
-      "R",
-      "I",
-      "D",
-      "I",
-      "C"
-    ],
-    [
-      "U",
-      "Z",
-      "I",
-      "T",
-      "#"
-    ],
-    [
+      "S",
       "M",
-      "E",
+      "R",
+      "T"
+    ],
+    [
       "T",
       "A",
+      "L",
+      "I",
+      "R"
+    ],
+    [
+      "V",
+      "L",
+      "A",
+      "D",
+      "A"
+    ],
+    [
+      "R",
+      "O",
+      "D",
+      "I",
+      "T"
+    ],
+    [
+      "Z",
+      "N",
+      "I",
+      "T",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Rudá tekutina v cévách"
+      "clue": "Kmotřička z pohádky"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Postava, kterou herec ztvárňuje"
+      "col": 0,
+      "cells": 5,
+      "clue": "Nádobí, ze kterého se jí"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Ten, kdo sedí za volantem"
+      "clue": "Schází se ve Strakově akademii"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Upotřebit; také si vychutnat"
+      "cells": 5,
+      "clue": "Přivádět na svět"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Cíl, ke kterému směřujeme"
+      "clue": "Vydávat zvuk"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Vážné zhoršení poměrů"
+      "clue": "Reprezentační pokoj; provozovna"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Přivádět na svět"
+      "clue": "Období mladého věku"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Smetánka"
+      "clue": "Ovládat vůz; vést podnik"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
-      "cells": 3,
-      "clue": "Předmět; nebo záležitost"
+      "cells": 4,
+      "clue": "Vede od nádraží k nádraží"
     },
     {
-      "num": 6,
-      "row": 2,
+      "num": 5,
+      "row": 1,
       "col": 0,
-      "cells": 3,
-      "clue": "Destilát z cukrové třtiny"
+      "cells": 4,
+      "clue": "Malé opevněné sídlo zemana"
     }
   ]
 }

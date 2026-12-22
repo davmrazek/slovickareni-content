@@ -4,36 +4,36 @@
   "size": 5,
   "grid": [
     [
+      "P",
+      "U",
+      "L",
+      "T",
+      "#"
+    ],
+    [
+      "A",
+      "Z",
+      "Y",
+      "L",
+      "#"
+    ],
+    [
+      "R",
+      "E",
       "Z",
       "A",
-      "D",
-      "A",
-      "#"
-    ],
-    [
-      "U",
-      "K",
-      "O",
-      "R",
-      "#"
-    ],
-    [
-      "B",
-      "O",
-      "L",
-      "E",
       "T"
     ],
     [
       "#",
-      "R",
+      "M",
       "A",
-      "N",
-      "O"
+      "M",
+      "A"
     ],
     [
       "#",
-      "D",
+      "I",
       "R",
       "A",
       "K"
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Zadní strana trupu"
+      "clue": "Deska, u níž obsluhuje prodavač"
     },
     {
       "num": 5,
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Na újmu (na ~ kvality)"
+      "clue": "Najde ho pes i uprchlík"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Působit bolest"
+      "clue": "Krájet"
     },
     {
       "num": 8,
       "row": 3,
       "col": 1,
       "cells": 4,
-      "clue": "Začátek dne"
+      "clue": "„~ mia!“ volá Ital"
     },
     {
       "num": 9,
       "row": 4,
       "col": 1,
       "cells": 4,
-      "clue": "Bájný okřídlený plaz; také hračka na provázku"
+      "clue": "Mezopotámie dnes"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 0,
       "cells": 3,
-      "clue": "Nástroj ke kousání v ústech"
+      "clue": "Boty se bez něj neprodávají"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Tóny zahrané naráz"
+      "clue": "Mapa ho zabarví podle státu"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Americká měna"
+      "clue": "Jezdí na vleku nahoru"
     },
     {
       "num": 4,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Hala pro hokej i koncerty"
+      "clue": "Huba"
     },
     {
       "num": 7,
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Plynutí vody; nebo proud elektřiny"
+      "clue": "No ~ co?"
     }
   ]
 }

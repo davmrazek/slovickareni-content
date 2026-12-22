@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "V",
+      "H",
       "O",
-      "D",
+      "S",
+      "T",
+      "#"
+    ],
+    [
+      "O",
+      "B",
+      "L",
+      "E",
+      "K"
+    ],
+    [
+      "C",
+      "L",
+      "O",
+      "N",
       "A"
     ],
     [
-      "#",
-      "C",
-      "L",
-      "E",
-      "N"
-    ],
-    [
-      "L",
-      "E",
-      "T",
-      "N",
-      "I"
-    ],
-    [
-      "E",
-      "L",
+      "H",
       "A",
-      "N",
-      "#"
-    ],
-    [
-      "Z",
-      "A",
-      "R",
+      "V",
       "I",
-      "#"
+      "R"
+    ],
+    [
+      "#",
+      "K",
+      "O",
+      "S",
+      "A"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Sloučenina vodíku a kyslíku"
+      "clue": "Návštěva u nás doma"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Ten, kdo patří do spolku"
-    },
-    {
-      "num": 6,
-      "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Patřící do nejteplejšího období"
+      "clue": "Sako a kalhoty ke svatbě"
     },
     {
       "num": 7,
-      "row": 3,
+      "row": 2,
       "col": 0,
-      "cells": 4,
-      "clue": "Chuť do práce"
+      "cells": 5,
+      "clue": "Fotograf ji nastavuje s časem"
     },
     {
       "num": 8,
-      "row": 4,
+      "row": 3,
       "col": 0,
+      "cells": 5,
+      "clue": "Fárá pod zem"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
       "cells": 4,
-      "clue": "Devátý měsíc roku"
+      "clue": "Nástroj sekáče; hovorově pořádná zima"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Hmyz, který dělá med"
+      "col": 0,
+      "cells": 4,
+      "clue": "Mladý chlapec"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Stůl v čele kostela"
+      "clue": "Ovečka na modré obloze"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Vztahující se k jednomu dni"
+      "clue": "Základní jednotka řeči"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Zesílený zápor: ~ nápad"
+      "col": 3,
+      "cells": 5,
+      "clue": "Hra s raketou přes síť"
     },
     {
       "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 3,
-      "clue": "Vědomá nepravda"
+      "row": 1,
+      "col": 4,
+      "cells": 4,
+      "clue": "Vozík na dvou kolech"
     }
   ]
 }

@@ -4,39 +4,39 @@
   "size": 5,
   "grid": [
     [
-      "Z",
-      "A",
-      "D",
-      "A",
-      "#"
-    ],
-    [
       "U",
       "K",
       "O",
-      "R",
+      "L",
       "#"
     ],
     [
+      "H",
+      "A",
+      "S",
+      "I",
+      "C"
+    ],
+    [
+      "O",
       "B",
       "O",
-      "L",
-      "E",
-      "T"
+      "C",
+      "I"
+    ],
+    [
+      "R",
+      "A",
+      "B",
+      "I",
+      "N"
     ],
     [
       "#",
-      "R",
+      "T",
       "A",
-      "N",
+      "T",
       "A"
-    ],
-    [
-      "#",
-      "D",
-      "R",
-      "A",
-      "T"
     ]
   ],
   "across": [
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Zadní strana trupu"
+      "clue": "Zadává ho učitelka na doma"
     },
     {
       "num": 5,
       "row": 1,
       "col": 0,
-      "cells": 4,
-      "clue": "Na újmu (na ~ kvality)"
+      "cells": 5,
+      "clue": "Ten, kdo krotí požár"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Působit bolest"
+      "clue": "Zvedá se u skeptiků"
     },
     {
       "num": 8,
       "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Poranění; také úder"
+      "col": 0,
+      "cells": 5,
+      "clue": "Židovský duchovní"
     },
     {
       "num": 9,
       "row": 4,
       "col": 1,
       "cells": 4,
-      "clue": "Tenký kovový provazec"
+      "clue": "Tahá sáňky do kopce"
     }
   ],
   "down": [
@@ -81,36 +81,36 @@
       "num": 1,
       "row": 0,
       "col": 0,
-      "cells": 3,
-      "clue": "Nástroj ke kousání v ústech"
+      "cells": 4,
+      "clue": "Slizký had, který hadem není"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Souzvuk na kytaře"
+      "clue": "Svrchní zimní oděv; také kapela z Teplic"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Americká měna"
+      "clue": "Člověk"
     },
     {
       "num": 4,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Kruhové jeviště pro zápasy a představení"
+      "clue": "Barvit obličej; podrobně vyprávět"
     },
     {
-      "num": 7,
-      "row": 2,
+      "num": 6,
+      "row": 1,
       "col": 4,
-      "cells": 3,
-      "clue": "Na jaře začne sníh ~"
+      "cells": 4,
+      "clue": "Říše středu"
     }
   ]
 }

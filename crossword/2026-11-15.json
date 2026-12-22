@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "R",
-      "O",
-      "K",
+      "N",
+      "A",
+      "D",
       "#"
     ],
     [
       "K",
-      "A",
-      "B",
-      "A",
-      "T"
-    ],
-    [
-      "E",
-      "M",
-      "I",
-      "S",
-      "E"
-    ],
-    [
-      "Z",
-      "E",
+      "O",
       "L",
       "E",
-      "N"
+      "M"
+    ],
+    [
+      "U",
+      "S",
+      "I",
+      "L",
+      "I"
+    ],
+    [
+      "S",
+      "I",
+      "B",
+      "I",
+      "R"
     ],
     [
       "#",
       "C",
       "I",
-      "L",
+      "T",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Období dvanácti měsíců; nový vítá ohňostroj"
+      "clue": "Předložka vyšší polohy"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Svrchní zimní oděv; také kapela z Teplic"
+      "clue": "Dokola; přibližně"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Vydání nových bankovek"
+      "clue": "Bez něj se koláče nepečou"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Barva trávy"
+      "clue": "Ruská tajga"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Místo, kam směřuje cesta; meta"
+      "clue": "Emoce; nebo schopnost vnímat"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Vymezení rozsahu; v jakém ~i se to odehrává"
+      "clue": "Šerpa"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Pšenice, žito a podobné plodiny"
+      "clue": "„Byl jsem u tety“"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Štěkavý průvodce nachlazení"
+      "clue": "Krájet dort na osm kusů"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Vyjadřuje přání: ~ by to byla pravda"
+      "clue": "Díl, část"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Ukazovací zájmeno rodu mužského (~ dům)"
+      "clue": "Stav bez války"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "O",
-      "C",
-      "A",
-      "S"
-    ],
-    [
       "#",
       "P",
-      "E",
       "R",
-      "I"
-    ],
-    [
-      "L",
-      "O",
-      "K",
-      "E",
-      "T"
+      "O"
     ],
     [
       "U",
-      "R",
-      "A",
       "N",
-      "#"
+      "A",
+      "V",
+      "A"
     ],
     [
-      "P",
+      "D",
+      "U",
+      "R",
       "A",
+      "Z"
+    ],
+    [
+      "E",
+      "L",
+      "I",
       "T",
+      "A"
+    ],
+    [
+      "R",
       "A",
+      "Z",
+      "#",
       "#"
     ]
   ],
@@ -43,74 +43,74 @@
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 4,
-      "clue": "Zadní přívěsek zvířete"
+      "col": 2,
+      "cells": 3,
+      "clue": "Dárek ~ tebe"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Pokryv ptačího těla"
+      "col": 0,
+      "cells": 5,
+      "clue": "Spraví ji kafe, ale lépe spánek"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Kloub uprostřed paže"
+      "clue": "Kladený význam"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Radioaktivní kov z Jáchymova; také planeta"
+      "cells": 5,
+      "clue": "Výkvět společnosti"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
-      "cells": 4,
-      "clue": "Zadní část chodidla"
+      "cells": 3,
+      "clue": "Svérázná povaha kraje nebo stavby"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Ten, o koho se lze opřít"
+      "clue": "Má Eiffelovku a Louvre"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Trpělivě vyhlížet"
+      "col": 3,
+      "cells": 4,
+      "clue": "~ si vlasy zoufalstvím"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Kolbiště římských gladiátorů"
+      "col": 4,
+      "cells": 4,
+      "clue": "Palmy a voda uprostřed ničeho"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Pletivo z nití; nebo internet"
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Prudká rána; také ~ hodin o půlnoci"
     },
     {
-      "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 3,
-      "clue": "Ukořistěná věc"
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Číslo bez hodnoty"
     }
   ]
 }

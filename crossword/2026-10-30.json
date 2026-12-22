@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "U",
-      "V",
+      "S",
+      "L",
       "O",
-      "D"
+      "J"
     ],
     [
       "#",
-      "L",
-      "I",
       "P",
-      "A"
+      "E",
+      "S",
+      "I"
     ],
     [
-      "R",
+      "D",
+      "O",
+      "T",
+      "A",
+      "Z"
+    ],
+    [
+      "P",
+      "L",
       "O",
       "D",
-      "I",
-      "T"
-    ],
-    [
-      "U",
-      "H",
-      "E",
-      "L",
       "#"
     ],
     [
+      "H",
+      "U",
       "S",
       "A",
-      "T",
-      "Y",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Začátek knihy či proslovu"
+      "clue": "Vrstva uhlí"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Národní strom Čechů"
+      "clue": "Jdoucí po svých"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Přivádět na svět"
+      "clue": "Položená otázka"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Rozevření dvou přímek"
+      "clue": "Co uzraje na stromě"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Dámský oděv jednodílný"
+      "clue": "Domácí pták na svatého Martina"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Zadání k řešení; nebo role"
+      "clue": "Jako dva na jedné lodi"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Vnímat očima"
+      "clue": "V tomto roce"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Pod vlivem alkoholu"
+      "clue": "Pár chat u řeky a táborák uprostřed"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "~ si oběd, ~ si pauzu"
+      "clue": "Knižně: už"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Obyvatel největší země světa"
+      "clue": "Daň schovaná v ceně rohlíku"
     }
   ]
 }

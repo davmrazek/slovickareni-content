@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "P",
-      "A",
-      "S",
-      "T"
+      "#",
+      "D",
+      "U",
+      "M"
     ],
     [
-      "#",
-      "R",
-      "U",
+      "S",
       "K",
+      "O",
+      "D",
       "A"
     ],
     [
       "P",
       "O",
-      "T",
-      "O",
-      "M"
+      "P",
+      "E",
+      "L"
     ],
     [
-      "A",
-      "T",
       "O",
-      "L",
-      "#"
-    ],
-    [
-      "S",
+      "P",
       "I",
-      "R",
-      "A",
+      "L",
+      "Y"
+    ],
+    [
+      "T",
+      "I",
+      "S",
+      "#",
       "#"
     ]
   ],
@@ -43,74 +43,74 @@
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 4,
-      "clue": "Nastražené zařízení na zvíře"
+      "col": 2,
+      "cells": 3,
+      "clue": "Děti ho kreslí jedním tahem"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Horní končetina s pěti prsty"
+      "col": 0,
+      "cells": 5,
+      "clue": "Způsobená ztráta; také mladoboleslavská značka"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Následně, později"
+      "clue": "Šedý zbytek po ohni"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Kruhový korálový ostrov"
+      "cells": 5,
+      "clue": "Nedojde rovně po čáře"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
-      "cells": 4,
-      "clue": "Žlutý prvek zapáchající po zápalkách"
+      "cells": 3,
+      "clue": "Jehličnatý strom s červenými plody"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Předložka odporu"
+      "clue": "Psaní v obálce"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Jeho jméno stojí na obálce"
+      "col": 3,
+      "cells": 4,
+      "clue": "Osud, který někomu připadl"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "~ hrou (Komenský)"
+      "col": 4,
+      "cells": 4,
+      "clue": "~ princ"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Na onom místě, opak sem"
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Reklamní klip"
     },
     {
-      "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 3,
-      "clue": "Řemen kolem beder; také doklad na cesty"
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Don Quijote s ním útočil na mlýny"
     }
   ]
 }

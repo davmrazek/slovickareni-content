@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "M",
+      "N",
       "U",
-      "J",
+      "L",
+      "A"
+    ],
+    [
+      "#",
+      "U",
+      "C",
+      "E",
+      "L"
+    ],
+    [
+      "S",
+      "T",
+      "E",
+      "N",
+      "E"
+    ],
+    [
+      "M",
+      "I",
+      "N",
+      "I",
       "#"
     ],
     [
       "S",
-      "A",
       "T",
-      "E",
-      "K"
-    ],
-    [
-      "U",
-      "L",
-      "E",
-      "V",
-      "A"
-    ],
-    [
-      "M",
       "I",
-      "R",
-      "I",
-      "T"
-    ],
-    [
-      "#",
-      "R",
-      "Y",
-      "T",
+      "N",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Přivlastňovací zájmeno první osoby"
+      "cells": 4,
+      "clue": "Číslo bez hodnoty"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Čtvercový kus látky na hlavu"
+      "col": 1,
+      "cells": 4,
+      "clue": "Podle rčení světí prostředky"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Výdech po stresu"
+      "clue": "Psí mládě"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 5,
-      "clue": "Zaměřovat na cíl"
+      "cells": 4,
+      "clue": "Velmi krátká sukně"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
-      "cells": 3,
-      "clue": "Hloubit v zemi"
+      "col": 0,
+      "cells": 4,
+      "clue": "Tmavé místo za překážkou ve světle"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Kdo maluje obrazy nebo stěny"
+      "clue": "Přimět proti vůli"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Druhý den týdne"
+      "clue": "Noc před zkouškou nad skripty"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Ukazovat se navenek (~ se)"
+      "clue": "Vůdce bolševiků"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Nežádoucí zvuk v pozadí; také ~ lesa"
-    },
-    {
-      "num": 5,
-      "row": 1,
+      "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Vykonavatel trestu smrti"
+      "clue": "Spojka, po které přijde námitka"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Krátká textová zpráva"
     }
   ]
 }

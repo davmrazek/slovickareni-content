@@ -5,38 +5,38 @@
   "grid": [
     [
       "T",
-      "R",
       "U",
-      "P",
-      "#"
-    ],
-    [
-      "R",
-      "A",
-      "D",
-      "A",
-      "#"
-    ],
-    [
-      "I",
-      "K",
-      "O",
       "N",
-      "A"
+      "A",
+      "#"
     ],
     [
-      "#",
       "E",
       "L",
       "A",
-      "N"
+      "N",
+      "#"
+    ],
+    [
+      "D",
+      "E",
+      "V",
+      "E",
+      "T"
     ],
     [
       "#",
       "V",
-      "I",
-      "K",
-      "O"
+      "R",
+      "B",
+      "A"
+    ],
+    [
+      "#",
+      "A",
+      "H",
+      "O",
+      "J"
     ]
   ],
   "across": [
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Tělo bez hlavy a končetin; část letadla"
+      "clue": "Tisíc kilogramů"
     },
     {
       "num": 5,
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Sled věcí za sebou; nebo doporučení"
+      "clue": "Slovenská kapela Joža Ráže"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Obrázek aplikace na telefonu"
+      "clue": "Tolik životů má kočka podle Angličanů"
     },
     {
       "num": 8,
       "row": 3,
       "col": 1,
       "cells": 4,
-      "clue": "Nadšený rozmach do práce"
+      "clue": "Naslouchala tajemství o královi s oslíma ušima"
     },
     {
       "num": 9,
       "row": 4,
       "col": 1,
       "cells": 4,
-      "clue": "Uzávěr hrnce"
+      "clue": "Pozdrav vodáků"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 0,
       "cells": 3,
-      "clue": "Počet nohou stativu"
+      "clue": "Právě v tuto chvíli"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Truhla, do níž se ukládá zesnulý"
+      "clue": "Přijde, když zubař řekne „hotovo“"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Krajina mezi horami"
+      "clue": "Zákon, než ho schválí"
     },
     {
       "num": 4,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Malá sklenka tvrdého alkoholu; nebo figurka"
+      "clue": "Buď teď, ~ nikdy"
     },
     {
       "num": 7,
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Kladná odpověď; u oltáře to nejdůležitější slovo"
+      "clue": "Knižně: co má zůstat skryto"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "P",
-      "A",
-      "S",
-      "T"
-    ],
-    [
-      "#",
-      "R",
-      "U",
-      "K",
-      "A"
-    ],
-    [
-      "P",
-      "O",
       "T",
-      "O",
-      "M"
-    ],
-    [
-      "A",
-      "T",
-      "O",
-      "L",
+      "E",
+      "D",
       "#"
     ],
     [
-      "V",
-      "I",
-      "R",
+      "D",
       "A",
+      "T",
+      "U",
+      "M"
+    ],
+    [
+      "O",
+      "B",
+      "A",
+      "V",
+      "A"
+    ],
+    [
+      "N",
+      "A",
+      "P",
+      "O",
+      "J"
+    ],
+    [
+      "#",
+      "K",
+      "A",
+      "D",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Nastražené zařízení na zvíře"
+      "cells": 3,
+      "clue": "V tomto okamžiku"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Horní končetina s pěti prsty"
+      "col": 0,
+      "cells": 5,
+      "clue": "Den v kalendáři"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Následně, později"
+      "clue": "Co vám vrtá hlavou před zkouškou"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Ostrov s lagunou"
+      "cells": 5,
+      "clue": "Co se pije"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Přesvědčení bez důkazu"
+      "col": 1,
+      "cells": 3,
+      "clue": "Velká dřevěná nádoba na zelí"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Předložka odporu"
+      "clue": "Do dýmky i do šňupačky"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Kdo napsal knihu"
+      "clue": "Tour de France jich má jednadvacet"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Gymnázium nebo základka"
+      "clue": "Příčina jednání"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Ne zde"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Pták s okatým vějířem"
+      "clue": "Španělský šlechtický titul"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Pátý měsíc v roce; lásky čas"
     }
   ]
 }

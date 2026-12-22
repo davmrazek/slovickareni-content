@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "H",
-      "R",
-      "O",
-      "B"
+      "P",
+      "U",
+      "L",
+      "#"
     ],
     [
-      "#",
-      "R",
+      "Z",
       "A",
-      "S",
-      "A"
+      "V",
+      "E",
+      "S"
     ],
     [
+      "U",
       "P",
       "A",
-      "D",
+      "T",
+      "I"
+    ],
+    [
+      "B",
+      "E",
+      "H",
       "A",
       "T"
     ],
     [
-      "O",
-      "B",
-      "E",
-      "D",
-      "#"
-    ],
-    [
-      "R",
-      "E",
-      "K",
+      "#",
+      "Z",
       "A",
+      "K",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Místo posledního odpočinku"
+      "cells": 3,
+      "clue": "Polovina"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Vodní rostlina; také chloupek u oka"
+      "col": 0,
+      "cells": 5,
+      "clue": "Látka přes okno"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Klesat volným pádem"
+      "clue": "Podhůří"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Jídlo v poledne"
+      "cells": 5,
+      "clue": "Opakovaně se rychle pohybovat po nohou"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Velký vodní tok"
+      "col": 1,
+      "cells": 3,
+      "clue": "Nosí aktovku a v ní poznámku"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Šlechtický titul, vyšší než baron"
+      "clue": "Pozná se podle bílého dýmu"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Jedna vodorovná řada písmen"
+      "clue": "Promýšlení věci; slohový útvar"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Malá vesnice"
+      "clue": "Lidl jím láká na slevy"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Pociťovat strach (~ se)"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Zelenina podobná cibuli, do polévky"
+      "clue": "Nástroj ke kousání v ústech"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Pavoučí i rybářská"
     }
   ]
 }

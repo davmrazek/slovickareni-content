@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "P",
-      "A",
-      "K",
+      "N",
+      "E",
+      "Z",
       "#"
     ],
     [
-      "K",
-      "A",
-      "N",
-      "A",
-      "L"
-    ],
-    [
-      "U",
-      "M",
+      "L",
       "E",
-      "N",
-      "I"
-    ],
-    [
-      "N",
-      "E",
-      "B",
-      "O",
+      "T",
+      "A",
       "T"
+    ],
+    [
+      "O",
+      "B",
+      "A",
+      "V",
+      "A"
+    ],
+    [
+      "K",
+      "O",
+      "P",
+      "E",
+      "C"
     ],
     [
       "#",
       "T",
-      "O",
-      "N",
+      "A",
+      "J",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Potom, následně"
+      "clue": "Spojka ve srovnání (větší ~ ty)"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Umělé vodní koryto; nebo stoka"
+      "clue": "Opakovaně se pohybovat vzduchem"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Malířství, hudba, sochařství — jedním slovem"
+      "clue": "Strach"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Spojka příčiny: protože, vždyť"
+      "clue": "Vyvýšenina v krajině"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Zvuk určité výšky"
+      "clue": "Knižně: co má zůstat skryto"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Schopnost vybavit si minulé; nebo RAM v počítači"
+      "clue": "Spojka příčiny: protože, vždyť"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Spojka volby mezi dvěma možnostmi"
+      "clue": "Úsek cyklistického závodu"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Dělo z dob plachetnic"
+      "clue": "Zavátá silnice jich je plná"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Domácí kopytník tažný a jezdecký"
+      "clue": "Jeden doušek nápoje"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Nalévat"
+      "clue": "Podnos na roznášení"
     }
   ]
 }

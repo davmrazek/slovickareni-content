@@ -4,39 +4,39 @@
   "size": 5,
   "grid": [
     [
-      "P",
-      "R",
-      "E",
-      "D",
-      "#"
-    ],
-    [
-      "R",
-      "O",
+      "J",
+      "I",
       "T",
-      "A",
+      "#",
       "#"
     ],
     [
-      "O",
-      "B",
       "A",
+      "D",
+      "E",
+      "P",
+      "T"
+    ],
+    [
+      "K",
+      "O",
+      "S",
+      "I",
+      "K"
+    ],
+    [
+      "O",
+      "L",
+      "I",
       "V",
       "A"
     ],
     [
       "#",
-      "O",
-      "P",
-      "A",
-      "R"
-    ],
-    [
       "#",
       "T",
-      "A",
-      "T",
-      "A"
+      "O",
+      "N"
     ]
   ],
   "across": [
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 0,
-      "cells": 4,
-      "clue": "Opak slova za"
+      "cells": 3,
+      "clue": "Pohybovat se pěšky"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 4,
-      "clue": "Vojenská jednotka"
+      "cells": 5,
+      "clue": "Uchazeč o místo"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Strach z budoucího"
+      "clue": "Nakupuje se do něj i v e-shopu"
     },
     {
       "num": 8,
       "row": 3,
-      "col": 1,
-      "cells": 4,
-      "clue": "Lehká mlha nad krajinou; také puchýřek na rtu"
+      "col": 0,
+      "cells": 5,
+      "clue": "Plod do řeckého salátu"
     },
     {
       "num": 9,
       "row": 4,
-      "col": 1,
-      "cells": 4,
-      "clue": "Důvěrně otec"
+      "col": 2,
+      "cells": 3,
+      "clue": "Komorní A je jeden z nich"
     }
   ],
   "down": [
@@ -81,36 +81,36 @@
       "num": 1,
       "row": 0,
       "col": 0,
-      "cells": 3,
-      "clue": "Předložka vyjadřující účel"
+      "cells": 4,
+      "clue": "Spojka přirovnání (bílý ~ sníh)"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
-      "cells": 5,
-      "clue": "Stroj konající práci za člověka; české slovo, které dobylo svět"
+      "cells": 4,
+      "clue": "Plakát nad postelí teenagera"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Úsek cesty nebo vývoje, fáze"
+      "clue": "~ se na Vánoce"
     },
     {
-      "num": 4,
-      "row": 0,
+      "num": 5,
+      "row": 1,
       "col": 3,
-      "cells": 5,
-      "clue": "Poskytovat, věnovat"
+      "cells": 4,
+      "clue": "Nápoj z chmele a sladu"
     },
     {
-      "num": 7,
-      "row": 2,
+      "num": 6,
+      "row": 1,
       "col": 4,
-      "cells": 3,
-      "clue": "Velký barevný papoušek"
+      "cells": 4,
+      "clue": "Vrstva buněk stejné funkce"
     }
   ]
 }

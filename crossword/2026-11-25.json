@@ -5,36 +5,36 @@
   "grid": [
     [
       "#",
-      "J",
-      "E",
-      "N",
+      "T",
+      "A",
+      "K",
       "#"
     ],
     [
-      "S",
-      "A",
-      "M",
-      "A",
-      "N"
+      "P",
+      "E",
+      "R",
+      "L",
+      "A"
     ],
     [
-      "O",
-      "K",
-      "O",
-      "L",
-      "I"
+      "S",
+      "T",
+      "E",
+      "A",
+      "K"
     ],
     [
       "T",
-      "O",
-      "C",
-      "I",
+      "R",
+      "A",
+      "S",
       "T"
     ],
     [
       "#",
-      "Z",
-      "E",
+      "A",
+      "L",
       "T",
       "#"
     ]
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Platidlo v Tokiu"
+      "clue": "Tímhle způsobem, právě ~"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Léčitel kmene, který bubnuje a upadá do transu"
+      "clue": "Poklad ukrytý v ústřici"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Prostředí kolem nějakého místa"
+      "clue": "Medium či well done"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Otáčet dokola; natáčet film"
+      "clue": "Chvět se zimou či strachem"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Pro tchána i tchyni manžel jejich dcery"
+      "clue": "Hluboký ženský hlas"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Knižně: a rovněž, a též"
+      "clue": "Drobná akvarijní rybka"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Radost, smutek nebo vztek"
+      "clue": "Výstaviště nebo lyžařské středisko"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Naplnit sklenici až po okraj"
+      "clue": "Pokládat na místo"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Krátká reportáž ve zprávách"
+      "clue": "Ticho, prosím!"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Tenké vlákno"
+      "clue": "Obraz nahého těla"
     }
   ]
 }

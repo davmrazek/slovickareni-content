@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
       "P",
-      "L",
       "O",
+      "R",
+      "T",
+      "#"
+    ],
+    [
+      "O",
+      "B",
+      "A",
+      "L",
+      "#"
+    ],
+    [
+      "D",
+      "O",
+      "D",
+      "A",
       "T"
     ],
     [
       "#",
-      "R",
-      "E",
-      "P",
+      "J",
+      "A",
+      "M",
       "A"
     ],
     [
-      "P",
-      "A",
-      "T",
-      "E",
-      "K"
-    ],
-    [
-      "U",
-      "V",
-      "E",
+      "#",
+      "I",
       "R",
-      "#"
-    ],
-    [
-      "B",
-      "O",
-      "T",
       "A",
-      "#"
+      "K"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Ohrazení pozemku"
+      "clue": "Přístav; konektor v počítači"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Kořenová zelenina, ze které se vaří cukr"
+      "clue": "Nesuďte podle něj knihu"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Poslední pracovní den"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Hypotéka"
+      "clue": "Doplnit; doručit zboží"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Obuv na nohu"
+      "clue": "Kdo jinému kopá, sám do ní padá"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Země mezi Eufratem a Tigridem"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Soubor zákonů; nárok"
+      "col": 0,
+      "cells": 3,
+      "clue": "Předložka označující nižší polohu"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Pohybovat se vzduchem"
+      "clue": "Pivo, nebo víno? ~!"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Carmen nebo Rusalka"
+      "clue": "Blýskne na toho, kdo jede moc rychle"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "No ~ co?"
+      "col": 3,
+      "cells": 5,
+      "clue": "Chřtán zvířete"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Anglická hospoda"
+      "clue": "„No ~ dobře“, svolil nakonec"
     }
   ]
 }

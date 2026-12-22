@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "M",
-      "U",
-      "Z",
+      "P",
+      "A",
+      "N",
       "#"
     ],
     [
-      "P",
-      "O",
-      "Z",
+      "F",
+      "A",
+      "R",
       "A",
       "R"
     ],
     [
-      "U",
-      "T",
       "E",
       "R",
-      "Y"
+      "O",
+      "Z",
+      "E"
     ],
     [
-      "L",
-      "I",
+      "N",
+      "E",
       "M",
-      "I",
-      "T"
+      "O",
+      "C"
     ],
     [
       "#",
-      "V",
-      "I",
-      "T",
+      "Z",
+      "A",
+      "R",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Dospělý člověk, kterému se říká pán"
+      "clue": "Zdvořilé oslovení muže"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Nekontrolovaný oheň"
+      "clue": "Káže v neděli"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Druhý den týdne"
+      "clue": "Rozrušování půdy vodou a větrem"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Nejzazší mez"
+      "clue": "Porucha zdraví"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Splétat věnec z kvítí"
+      "clue": "Sálavé horko z ohně"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Pohnutka; opakující se prvek"
+      "clue": "Sedátko v lese"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Vymezená část země, teritorium"
+      "clue": "Čerstvě namletá káva ho má"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vydávat jasné světlo"
+      "clue": "Osobní stanovisko"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Polovina"
+      "clue": "Přístroj na sušení vlasů"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Zarývat se do země jako krtek"
+      "clue": "Mateřská i těla"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "M",
-      "I",
-      "T",
-      "#"
-    ],
-    [
-      "S",
-      "O",
+      "#",
       "K",
-      "O",
-      "L"
+      "D",
+      "O"
     ],
     [
-      "U",
-      "D",
+      "P",
       "O",
+      "R",
+      "A",
+      "D"
+    ],
+    [
+      "O",
+      "B",
+      "I",
       "L",
       "I"
     ],
     [
-      "M",
+      "L",
       "E",
-      "N",
-      "I",
-      "T"
+      "D",
+      "E",
+      "N"
     ],
     [
-      "#",
-      "L",
+      "E",
+      "T",
       "A",
-      "K",
+      "#",
       "#"
     ]
   ],
@@ -43,74 +43,74 @@
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 3,
-      "clue": "Vlastnit; nebo ~ se k světu"
+      "clue": "Tázací zájmeno ptající se na osobu"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Dravec"
+      "clue": "Neustále"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Níže položené místo mezi kopci"
+      "clue": "Zlatý lán před žněmi"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Přetvářet do jiné podoby; také ~ peníze v bance"
+      "clue": "Měsíc předsevzetí"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
+      "col": 0,
       "cells": 3,
-      "clue": "Nátěr na nehty nebo na dřevo"
+      "clue": "Sedmé písmeno řecké abecedy"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 2,
       "cells": 5,
-      "clue": "Zmenšená napodobenina; nebo osoba předvádějící oděvy"
+      "clue": "Skřípe po tabuli"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
-      "cells": 5,
-      "clue": "Malovaný obraz svatého"
+      "col": 3,
+      "cells": 4,
+      "clue": "Kupředu, vpřed; zvolání na zaklepání"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
-      "cells": 5,
-      "clue": "Takové množství (~ práce)"
+      "col": 4,
+      "cells": 4,
+      "clue": "Nejvyšší severský bůh"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
-      "cells": 3,
-      "clue": "Nežádoucí zvuk v pozadí; také ~ lesa"
+      "cells": 4,
+      "clue": "Šachovnice jich má šedesát čtyři"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 4,
-      "cells": 3,
-      "clue": "Nalévat; nebo ~ jako z konve"
+      "col": 1,
+      "cells": 4,
+      "clue": "Šachista ji nabízí, detektiv ji ohledává"
     }
   ]
 }

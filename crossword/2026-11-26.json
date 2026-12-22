@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "D",
-      "O",
-      "B",
-      "A"
-    ],
-    [
-      "#",
-      "C",
-      "L",
+      "V",
       "U",
-      "N"
+      "N",
+      "E",
+      "#"
     ],
     [
-      "L",
+      "U",
+      "C",
       "E",
       "T",
-      "N",
-      "I"
-    ],
-    [
-      "U",
-      "R",
-      "A",
-      "D",
       "#"
     ],
     [
+      "Z",
+      "A",
       "P",
+      "I",
+      "S"
+    ],
+    [
+      "#",
+      "S",
       "A",
-      "R",
+      "K",
+      "O"
+    ],
+    [
+      "#",
+      "T",
+      "L",
       "A",
-      "#"
+      "K"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Časový úsek dějin"
+      "clue": "Příjemný pach"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Malé plavidlo s vesly"
+      "clue": "Číšníku, ~!"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Patřící do nejteplejšího období"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Instituce vyřizující razítka"
+      "clue": "Písemný záznam schůze"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Vodní plyn nad hrncem"
+      "clue": "Vrchní díl obleku"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Měří ho sestřička i barometr"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Ženský potomek"
+      "col": 0,
+      "cells": 3,
+      "clue": "Vozidlo, zejména osobní automobil"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Stůl v čele kostela"
+      "clue": "Podle Coubertina důležitější než vítězství"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Vrchní oděv do chladu"
+      "clue": "Asijský stát"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Ne, a dokonce ne: ~ slovo!"
+      "col": 3,
+      "cells": 5,
+      "clue": "Lékařská hlídá svědomí"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Ukořistěná věc"
+      "clue": "Soupeř, protivník"
     }
   ]
 }

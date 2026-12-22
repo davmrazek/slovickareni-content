@@ -6,36 +6,36 @@
     [
       "#",
       "P",
-      "O",
-      "D",
+      "A",
+      "N",
       "#"
     ],
     [
-      "K",
+      "H",
+      "A",
+      "S",
+      "A",
+      "K"
+    ],
+    [
       "O",
-      "P",
+      "S",
+      "T",
+      "R",
+      "Y"
+    ],
+    [
+      "N",
       "E",
+      "M",
+      "O",
       "C"
     ],
     [
-      "O",
-      "K",
-      "O",
-      "L",
-      "O"
-    ],
-    [
-      "D",
-      "U",
-      "R",
-      "A",
-      "Z"
-    ],
-    [
       "#",
-      "S",
+      "K",
       "A",
-      "T",
+      "D",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Předložka označující nižší polohu"
+      "clue": "Zdvořilé oslovení muže"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Vyvýšenina v krajině"
+      "clue": "Nářadí instalatéra"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Kolem dokola"
+      "clue": "Takový je meč i chilli"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Kladený význam"
+      "clue": "Porucha zdraví"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Knižně oděv, roucho"
+      "clue": "Velká dřevěná nádoba na zelí"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Zkouška, experiment"
+      "clue": "Řemen do kalhot"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Pilíř"
+      "clue": "Důvod nosit inhalátor"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vykonávat činnost"
+      "clue": "Společenství lidí se společným jazykem a dějinami"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "PIN ke kartě"
+      "clue": "Štvanice na zvěř"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Vztažné zájmeno"
+      "clue": "Nevkusné líbivé umění"
     }
   ]
 }

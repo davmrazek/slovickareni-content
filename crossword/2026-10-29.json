@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "V",
+      "S",
       "T",
-      "I",
+      "O",
       "P"
     ],
     [
       "#",
-      "L",
-      "E",
-      "D",
-      "A"
-    ],
-    [
-      "B",
+      "K",
       "A",
-      "S",
-      "E",
-      "N"
+      "D",
+      "R"
     ],
     [
-      "U",
-      "S",
+      "P",
+      "A",
       "T",
+      "R",
+      "O"
+    ],
+    [
+      "R",
+      "U",
+      "K",
       "A",
       "#"
     ],
     [
       "S",
       "T",
-      "O",
-      "L",
+      "A",
+      "Z",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 4,
-      "clue": "Krátký příběh k zasmání"
+      "clue": "Zastav!"
     },
     {
       "num": 5,
       "row": 1,
       "col": 1,
       "cells": 4,
-      "clue": "Nanejvýš, jedině"
+      "clue": "Vyškolený pracovník"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Dílo ve verších"
+      "clue": "Podlaží domu"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 4,
-      "clue": "Otvor s rty a zuby"
+      "clue": "Jedna myje druhou"
     },
     {
       "num": 8,
       "row": 4,
       "col": 0,
       "cells": 4,
-      "clue": "Nábytek k jídlu"
+      "clue": "Krátká praxe v cizí firmě"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Rodná země"
+      "clue": "Každý den udělá dobrý skutek"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Směs mouky a vody před pečením"
+      "clue": "Důvěrné oslovení otce"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Vzor dokonalosti, kterého nelze dosáhnout"
+      "clue": "Obraz ve zrcadle; také skok do výšky"
     },
     {
       "num": 4,
       "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Zdvořilé oslovení muže"
+      "clue": "Předložka vyjadřující účel"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 3,
-      "clue": "Hovorově autobus"
+      "clue": "Část hrudníku; v množném čísle plavecký styl"
     }
   ]
 }

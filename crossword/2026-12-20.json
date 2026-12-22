@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
+      "C",
+      "H",
+      "U",
       "T",
-      "E",
-      "D",
       "#"
     ],
     [
       "P",
-      "A",
-      "T",
+      "O",
+      "C",
       "E",
-      "R"
+      "T"
     ],
     [
-      "O",
-      "B",
       "A",
-      "V",
+      "R",
+      "E",
+      "N",
       "A"
     ],
     [
-      "P",
-      "A",
-      "P",
-      "E",
-      "Z"
+      "T",
+      "O",
+      "N",
+      "I",
+      "K"
     ],
     [
       "#",
-      "K",
-      "A",
-      "T",
-      "#"
+      "R",
+      "I",
+      "S",
+      "E"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 3,
-      "clue": "Nyní"
+      "col": 0,
+      "cells": 4,
+      "clue": "Smysl sídlící na jazyku"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Kostěný sloup zad"
-    },
-    {
-      "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 5,
-      "clue": "Strach z budoucího"
+      "clue": "Kolik kusů čeho je"
     },
     {
       "num": 7,
-      "row": 3,
+      "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Hlava katolické církve"
+      "clue": "Kolbiště gladiátorů"
     },
     {
       "num": 8,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Gin ho má rád"
+    },
+    {
+      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 3,
-      "clue": "Kdo vykonává popravu"
+      "cells": 4,
+      "clue": "Velký stát ovládaný císařem"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Rostlina, ze které se vyrábějí cigarety"
+      "col": 0,
+      "cells": 4,
+      "clue": "Násilím tlačit dovnitř"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Úsek cesty nebo vývoje, fáze"
+      "clue": "Film, u kterého se díváte skrz prsty"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Číslo před desítkou"
+      "clue": "Noc před zkouškou nad skripty"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Hudba z rádiových hitparád"
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Hra s raketou přes síť"
     },
     {
-      "num": 5,
+      "num": 6,
       "row": 1,
       "col": 4,
-      "cells": 3,
-      "clue": "Svérázná povaha kraje nebo stavby"
+      "cells": 4,
+      "clue": "~ dobrá, řekl nad horší variantou"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "M",
-      "I",
       "T",
+      "A",
+      "M",
       "#"
     ],
     [
-      "S",
-      "O",
       "K",
       "O",
-      "L"
+      "U",
+      "L",
+      "E"
     ],
     [
-      "U",
-      "D",
       "O",
       "L",
-      "I"
+      "T",
+      "A",
+      "R"
     ],
     [
-      "T",
-      "E",
-      "N",
+      "D",
       "I",
-      "S"
+      "O",
+      "D",
+      "A"
     ],
     [
       "#",
-      "L",
-      "A",
       "K",
+      "R",
+      "Y",
       "#"
     ]
   ],
@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Vlastnit"
+      "clue": "~ a zpátky"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Tělocvičná jednota"
+      "clue": "Dokonale kulaté těleso"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Teče jím řeka"
+      "clue": "Říkají si u něj ano"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Hra s raketou přes síť"
+      "clue": "Součástka propouštějící proud jedním směrem"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Nátěr na nehty nebo na dřevo"
+      "clue": "Plují po řece, když taje"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Zmenšená napodobenina; nebo osoba předvádějící oděvy"
+      "clue": "~ let, a pořád spolu!"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Náboženský obraz; nebo symbol na displeji"
+      "clue": "Jeho jméno je na obálce knihy"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Takové množství (~ práce)"
+      "clue": "Nízkého věku"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Rozpadlé zdivo, trosky"
+      "clue": "Šifra; posloupnost znaků k odemčení"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Stroj, který tlakem drtí nebo tvaruje"
+      "clue": "Dějinné období, epocha"
     }
   ]
 }

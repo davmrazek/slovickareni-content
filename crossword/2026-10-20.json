@@ -6,36 +6,36 @@
     [
       "#",
       "V",
-      "O",
-      "D",
-      "A"
+      "E",
+      "C",
+      "#"
     ],
     [
-      "#",
       "C",
+      "E",
       "L",
       "E",
-      "N"
+      "K"
+    ],
+    [
+      "E",
+      "T",
+      "I",
+      "K",
+      "A"
     ],
     [
       "L",
       "E",
       "T",
-      "N",
-      "I"
+      "A",
+      "T"
     ],
     [
-      "E",
-      "L",
+      "#",
+      "V",
       "A",
-      "N",
-      "#"
-    ],
-    [
-      "Z",
-      "A",
-      "R",
-      "E",
+      "T",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Sloučenina vodíku a kyslíku"
+      "cells": 3,
+      "clue": "Bez majitele končí ve ztrátách a nálezech"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Ten, kdo patří do spolku"
+      "col": 0,
+      "cells": 5,
+      "clue": "Víc než součet svých částí"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Patřící do nejteplejšího období"
+      "clue": "Nauka o dobru a zlu"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Nadšený rozmach do práce"
+      "cells": 5,
+      "clue": "Opakovaně se pohybovat vzduchem"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Světelný jas na obzoru"
+      "col": 1,
+      "cells": 3,
+      "clue": "Foukat, o větru"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Hmyz, který dělá med"
+      "clue": "Uříznout si ji pod sebou není chytré"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Stůl v čele kostela"
+      "clue": "Smetánka"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Každý den"
+      "clue": "Trpělivě vyhlížet"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Zesilující zápor (~ ryba, ~ rak)"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Vědomá nepravda"
+      "clue": "Mnišských i vězeňských místností (2. pád mn. č.)"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Mydlář s mečem na Staroměstském náměstí"
     }
   ]
 }

@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "N",
+      "R",
       "O",
       "C",
-      "#"
-    ],
-    [
-      "K",
-      "A",
-      "B",
-      "E",
-      "L"
-    ],
-    [
-      "O",
-      "P",
-      "I",
-      "L",
-      "Y"
-    ],
-    [
-      "S",
-      "A",
-      "L",
-      "E",
       "K"
     ],
     [
       "#",
-      "D",
+      "O",
+      "B",
+      "E",
+      "D"
+    ],
+    [
+      "T",
+      "U",
+      "R",
+      "N",
+      "E"
+    ],
+    [
       "I",
-      "K",
+      "R",
+      "A",
+      "N",
+      "#"
+    ],
+    [
+      "S",
+      "A",
+      "T",
+      "Y",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Svatojánská ~"
+      "cells": 4,
+      "clue": "Elektrické kytary a dlouhé vlasy"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Silný izolovaný vodič"
+      "col": 1,
+      "cells": 4,
+      "clue": "Polévka a hlavní jídlo"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Namazaný, posilněný alkoholem"
+      "clue": "Kapela, autobus a každý večer jiné město"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 5,
-      "clue": "Nádobka na čaj s ouškem"
+      "cells": 4,
+      "clue": "Stát ajatolláhů"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
-      "cells": 3,
-      "clue": "Projev vděčnosti, poděkování"
+      "col": 0,
+      "cells": 4,
+      "clue": "Popelka je měla z oříšku"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Nová myšlenka; rozsvítí se nad hlavou"
+      "clue": "Potrubí"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Zrní na poli"
+      "clue": "Náhlá změna směru; tržba za období"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Souhrn všech částí"
+      "clue": "Mající velkou hodnotu"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Černý pták se žlutým zobákem"
-    },
-    {
-      "num": 5,
-      "row": 1,
+      "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Vodivá pletiva pod kůrou stromů (2. pád mn. č.)"
+      "clue": "~ je vůle, tam je cesta"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Jehličnatý strom s červenými plody"
     }
   ]
 }

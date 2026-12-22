@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "D",
-      "E",
-      "N",
-      "#"
+      "O",
+      "C",
+      "A",
+      "S"
     ],
     [
-      "B",
-      "A",
+      "#",
+      "D",
+      "I",
       "R",
-      "A",
-      "Z"
+      "A"
     ],
     [
       "O",
       "V",
-      "O",
-      "C",
-      "E"
+      "S",
+      "E",
+      "M"
     ],
     [
       "B",
+      "O",
+      "T",
       "A",
-      "Z",
-      "E",
-      "N"
+      "#"
     ],
     [
-      "#",
-      "T",
-      "E",
+      "A",
       "Z",
+      "Y",
+      "L",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 3,
-      "clue": "Opak noci"
+      "cells": 4,
+      "clue": "Vrtí se radostí"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
-      "col": 0,
-      "cells": 5,
-      "clue": "Dodatečné utkání o udržení v lize"
+      "col": 1,
+      "cells": 4,
+      "clue": "Otvor v látce"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Sladké plody stromů"
+      "clue": "Jistěže, samozřejmě"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 5,
-      "clue": "Nádrž na plavání"
+      "cells": 4,
+      "clue": "Baťův výrobek"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 1,
-      "cells": 3,
-      "clue": "Rovněž, také"
+      "col": 0,
+      "cells": 4,
+      "clue": "Najde ho pes i uprchlík"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Poskytovat, věnovat"
+      "clue": "Transport"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Pomalé ničení břehů a skal"
+      "clue": "Beze špíny"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "A potom, a nato"
+      "clue": "Výstaviště nebo lyžařské středisko"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Luštěnina; také závodní sáně řítící se ledovým korytem"
-    },
-    {
-      "num": 5,
-      "row": 1,
+      "row": 0,
       "col": 4,
       "cells": 3,
-      "clue": "Buddhistický směr meditace"
+      "clue": "Doma v prvním dílu vánočního filmu"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Jeden i druhý"
     }
   ]
 }

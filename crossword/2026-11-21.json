@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "C",
-      "O",
-      "Z",
+      "S",
+      "N",
+      "A",
+      "D",
       "#"
     ],
     [
-      "L",
-      "I",
-      "S",
-      "I",
-      "T"
+      "K",
+      "A",
+      "R",
+      "E",
+      "L"
     ],
     [
       "O",
-      "S",
-      "T",
-      "R",
-      "E"
+      "P",
+      "O",
+      "N",
+      "A"
     ],
     [
-      "G",
-      "A",
-      "R",
-      "A",
-      "Z"
+      "K",
+      "O",
+      "M",
+      "I",
+      "N"
     ],
     [
       "#",
-      "R",
-      "Y",
-      "T",
-      "#"
+      "J",
+      "A",
+      "K",
+      "O"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 3,
-      "clue": "A to, ~ je škoda"
+      "col": 0,
+      "cells": 4,
+      "clue": "Vyjadřuje naději"
     },
     {
-      "num": 4,
+      "num": 5,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Být odlišný"
-    },
-    {
-      "num": 6,
-      "row": 2,
-      "col": 0,
-      "cells": 5,
-      "clue": "Prudce a rázně"
+      "clue": "Čtvrtý založil univerzitu"
     },
     {
       "num": 7,
-      "row": 3,
+      "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Přístřešek pro auto"
+      "clue": "Padá po posledním dějství"
     },
     {
       "num": 8,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Santa jím leze dolů"
+    },
+    {
+      "num": 9,
       "row": 4,
       "col": 1,
-      "cells": 3,
-      "clue": "Kopat jako krtek"
+      "cells": 4,
+      "clue": "Spojka přirovnání (bílý ~ sníh)"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Panovník říše"
+      "col": 0,
+      "cells": 4,
+      "clue": "Do dálky i padákem"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "Dobře řezající; také pálivý"
+      "clue": "Co se pije"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Upřeně a udiveně hledět"
+      "clue": "Vůně"
     },
     {
       "num": 4,
-      "row": 1,
-      "col": 0,
-      "cells": 3,
-      "clue": "Záznam událostí v počítači"
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Noviny; nebo zápisky po dnech"
     },
     {
-      "num": 5,
+      "num": 6,
       "row": 1,
       "col": 4,
-      "cells": 3,
-      "clue": "Knižně: také"
+      "cells": 4,
+      "clue": "Přetahuje se o něj na táboře"
     }
   ]
 }

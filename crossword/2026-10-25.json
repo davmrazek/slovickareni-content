@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "O",
-      "S",
-      "U",
-      "D"
-    ],
-    [
-      "#",
-      "S",
-      "A",
-      "L",
-      "A"
-    ],
-    [
-      "K",
-      "A",
-      "C",
-      "E",
-      "T"
-    ],
-    [
-      "O",
-      "D",
-      "E",
-      "V",
+      "J",
+      "I",
+      "Z",
       "#"
     ],
     [
-      "P",
-      "A",
+      "L",
+      "E",
       "K",
       "A",
+      "R"
+    ],
+    [
+      "O",
+      "V",
+      "O",
+      "C",
+      "E"
+    ],
+    [
+      "V",
+      "I",
+      "N",
+      "I",
+      "K"
+    ],
+    [
+      "#",
+      "T",
+      "A",
+      "T",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Předurčený běh života"
+      "cells": 3,
+      "clue": "Knižně: už"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Dlouhý pruh látky kolem krku"
+      "col": 0,
+      "cells": 5,
+      "clue": "Galén z Bílé nemoci"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Porážet stromy"
+      "clue": "Zakázané chutná nejlíp"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Vše, co se obléká"
+      "cells": 5,
+      "clue": "Pachatel"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Jednoduchý stroj na zvedání břemen"
+      "col": 1,
+      "cells": 3,
+      "clue": "Měnit se z ledu ve vodu"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Malé sídlo, obvykle rekreační"
+      "clue": "Zdát se (~ se)"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Malý papírový nebo igelitový obal"
+      "clue": "Náboženský obraz; nebo symbol na displeji"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Pocit po odeznění tíhy"
+      "clue": "Pustit se do práce"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Podat někomu"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Úder nohou, např. do míče"
+      "clue": "Pronásledování zvěře"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Knižně hrdina"
     }
   ]
 }

@@ -4,113 +4,113 @@
   "size": 5,
   "grid": [
     [
-      "#",
-      "H",
-      "N",
-      "E",
-      "D"
+      "R",
+      "O",
+      "S",
+      "T",
+      "#"
+    ],
+    [
+      "O",
+      "P",
+      "A",
+      "R",
+      "#"
+    ],
+    [
+      "K",
+      "O",
+      "M",
+      "I",
+      "K"
     ],
     [
       "#",
-      "M",
-      "A",
-      "M",
+      "R",
+      "E",
+      "K",
       "A"
     ],
     [
-      "P",
-      "O",
-      "C",
-      "I",
-      "T"
-    ],
-    [
-      "U",
-      "T",
-      "E",
-      "S",
-      "#"
-    ],
-    [
-      "B",
+      "#",
       "A",
-      "Z",
-      "E",
-      "#"
+      "T",
+      "O",
+      "L"
     ]
   ],
   "across": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Bez odkladu"
+      "clue": "Kovová mřížka nad žhavým uhlím"
     },
     {
       "num": 5,
       "row": 1,
-      "col": 1,
+      "col": 0,
       "cells": 4,
-      "clue": "Důvěrně matka"
+      "clue": "Lehká mlha nad krajinou; také puchýřek na rtu"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Vnitřní prožitek"
-    },
-    {
-      "num": 7,
-      "row": 3,
-      "col": 0,
-      "cells": 4,
-      "clue": "Strmá skalní stěna nad mořem"
+      "clue": "Živí se tím, že je k smíchu"
     },
     {
       "num": 8,
-      "row": 4,
-      "col": 0,
+      "row": 3,
+      "col": 1,
       "cells": 4,
-      "clue": "Základna; opak kyseliny"
+      "clue": "Dvakrát do stejné nevstoupíš"
+    },
+    {
+      "num": 9,
+      "row": 4,
+      "col": 1,
+      "cells": 4,
+      "clue": "Prstenec Tichomoří s lagunou uprostřed"
     }
   ],
   "down": [
     {
       "num": 1,
       "row": 0,
-      "col": 1,
-      "cells": 5,
-      "clue": "Látka, z níž se skládají tělesa"
+      "col": 0,
+      "cells": 3,
+      "clue": "Období dvanácti měsíců; nový vítá ohňostroj"
     },
     {
       "num": 2,
       "row": 0,
-      "col": 2,
+      "col": 1,
       "cells": 5,
-      "clue": "A potom, a nato"
+      "clue": "Hůl nebo dobrý kamarád"
     },
     {
       "num": 3,
       "row": 0,
-      "col": 3,
+      "col": 2,
       "cells": 5,
-      "clue": "Vypouštění zplodin; nebo vydání nových akcií"
+      "clue": "Měkká tkanina s hustým vlasem; nebo revoluce z roku 1989"
     },
     {
       "num": 4,
       "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "Poskytnout, věnovat"
+      "col": 3,
+      "cells": 5,
+      "clue": "Bavlněné s potiskem"
     },
     {
-      "num": 6,
+      "num": 7,
       "row": 2,
-      "col": 0,
+      "col": 4,
       "cells": 3,
-      "clue": "Anglická hospoda"
+      "clue": "Usazenina, bahno na dně"
     }
   ]
 }

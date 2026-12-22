@@ -5,37 +5,37 @@
   "grid": [
     [
       "#",
-      "S",
-      "T",
+      "P",
       "A",
-      "J"
-    ],
-    [
-      "#",
-      "M",
-      "I",
-      "R",
-      "A"
-    ],
-    [
-      "S",
-      "A",
-      "C",
-      "E",
-      "K"
-    ],
-    [
-      "M",
-      "L",
-      "H",
-      "A",
+      "N",
       "#"
     ],
     [
-      "S",
-      "T",
+      "P",
       "O",
-      "L",
+      "R",
+      "A",
+      "D"
+    ],
+    [
+      "I",
+      "K",
+      "O",
+      "N",
+      "A"
+    ],
+    [
+      "D",
+      "O",
+      "M",
+      "O",
+      "V"
+    ],
+    [
+      "#",
+      "J",
+      "A",
+      "S",
       "#"
     ]
   ],
@@ -44,36 +44,36 @@
       "num": 1,
       "row": 0,
       "col": 1,
-      "cells": 4,
-      "clue": "Přístřešek pro koně"
+      "cells": 3,
+      "clue": "Zdvořilé oslovení muže"
     },
     {
-      "num": 5,
+      "num": 4,
       "row": 1,
-      "col": 1,
-      "cells": 4,
-      "clue": "Rozsah, stupeň něčeho"
+      "col": 0,
+      "cells": 5,
+      "clue": "Neustále"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Malý papírový nebo igelitový obal"
+      "clue": "Malovaný obraz svatého"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
-      "cells": 4,
-      "clue": "Oblak u země"
+      "cells": 5,
+      "clue": "„Kde ~ můj“"
     },
     {
       "num": 8,
       "row": 4,
-      "col": 0,
-      "cells": 4,
-      "clue": "Nábytek k jídlu"
+      "col": 1,
+      "cells": 3,
+      "clue": "Míra světlosti, svit"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Sklovitý povlak na plechovém hrnci"
+      "clue": "Místnost v bytě; také klid"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Naprostý klid bez zvuku"
+      "clue": "Čerstvě namletá káva ho má"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Ohraničený soubor budov"
+      "clue": "Usazenina"
     },
     {
       "num": 4,
-      "row": 0,
-      "col": 4,
-      "cells": 3,
-      "clue": "~ se máš?"
-    },
-    {
-      "num": 6,
-      "row": 2,
+      "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Textovka"
+      "clue": "Stará míra na rozpětí prstů (ani o ~)"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Velké množství lidí pohromadě"
     }
   ]
 }
