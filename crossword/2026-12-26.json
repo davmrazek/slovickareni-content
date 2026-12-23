@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "#",
+      "P",
+      "A",
+      "N"
+    ],
+    [
+      "U",
+      "B",
+      "O",
+      "H",
+      "Y"
+    ],
+    [
+      "B",
+      "A",
+      "R",
+      "O",
+      "N"
+    ],
+    [
+      "O",
+      "B",
+      "O",
+      "J",
+      "I"
+    ],
+    [
+      "R",
+      "A",
+      "D",
+      "#",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 3,
+      "clue": "Hospodář"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Politováníhodný"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Šlechtic pod hrabětem"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "To i ono"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 0,
+      "cells": 3,
+      "clue": "Mnišské společenství"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Slehnutí"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "cells": 4,
+      "clue": "Námořnický pozdrav"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "cells": 4,
+      "clue": "V přítomné době"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Oděv"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Kynutý moučník"
+    }
+  ]
+}

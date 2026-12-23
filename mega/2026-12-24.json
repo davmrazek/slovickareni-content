@@ -143,7 +143,7 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Místo k opalování"
+      "clue": "Písečný břeh"
     },
     {
       "num": 5,
@@ -157,14 +157,14 @@
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Platidlo"
+      "clue": "Koruna či libra"
     },
     {
       "num": 8,
       "row": 1,
       "col": 5,
       "cells": 4,
-      "clue": "Obrněnec"
+      "clue": "Obrněné vozidlo"
     },
     {
       "num": 10,
@@ -192,14 +192,14 @@
       "row": 3,
       "col": 6,
       "cells": 3,
-      "clue": "Ba"
+      "clue": "Výraz souhlasu"
     },
     {
       "num": 15,
       "row": 4,
       "col": 0,
       "cells": 3,
-      "clue": "Pavel křestním jménem"
+      "clue": "Spisovatel Pavel křestním jménem"
     },
     {
       "num": 16,
@@ -227,7 +227,7 @@
       "row": 6,
       "col": 1,
       "cells": 4,
-      "clue": "Ves"
+      "clue": "Základní územní samosprávný celek"
     },
     {
       "num": 24,
@@ -241,7 +241,7 @@
       "row": 7,
       "col": 2,
       "cells": 3,
-      "clue": "Zbraň Robina Hooda"
+      "clue": "Lovecká zbraň"
     },
     {
       "num": 27,
@@ -255,56 +255,56 @@
       "row": 8,
       "col": 0,
       "cells": 3,
-      "clue": "Dvojka"
+      "clue": "Nejmenší prvočíslo"
     },
     {
       "num": 30,
       "row": 8,
       "col": 4,
       "cells": 5,
-      "clue": "Vrbová, herečka"
+      "clue": "Herečka Vránová křestním jménem"
     },
     {
       "num": 32,
       "row": 9,
       "col": 0,
       "cells": 4,
-      "clue": "Vidění"
+      "clue": "Vidina"
     },
     {
       "num": 34,
       "row": 9,
       "col": 5,
       "cells": 3,
-      "clue": "Epocha"
+      "clue": "Dlouhé dějinné období"
     },
     {
       "num": 35,
       "row": 10,
       "col": 0,
       "cells": 4,
-      "clue": "V tento den"
+      "clue": "Tohoto dne"
     },
     {
       "num": 36,
       "row": 10,
       "col": 5,
       "cells": 4,
-      "clue": "Noční pták"
+      "clue": "Atribut bohyně Athény"
     },
     {
       "num": 38,
       "row": 11,
       "col": 1,
       "cells": 2,
-      "clue": "Muž"
+      "clue": "Osobní zájmeno"
     },
     {
       "num": 39,
       "row": 11,
       "col": 5,
       "cells": 4,
-      "clue": "Panovník"
+      "clue": "Korunovaný panovník"
     }
   ],
   "down": [
@@ -327,14 +327,14 @@
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Ekbergová"
+      "clue": "Herečka Ekbergová křestním jménem"
     },
     {
       "num": 4,
       "row": 0,
       "col": 3,
       "cells": 4,
-      "clue": "Devátý měsíc"
+      "clue": "Měsíc podzimní rovnodennosti"
     },
     {
       "num": 5,
@@ -355,28 +355,28 @@
       "row": 1,
       "col": 5,
       "cells": 2,
-      "clue": "Obrazovka (zkr.)"
+      "clue": "Televize (zkr.)"
     },
     {
       "num": 9,
       "row": 1,
       "col": 8,
       "cells": 3,
-      "clue": "Tázací zájmeno (na osobu)"
+      "clue": "Tázací zájmeno"
     },
     {
       "num": 12,
       "row": 3,
       "col": 0,
       "cells": 3,
-      "clue": "Černá smrt"
+      "clue": "Středověká epidemie"
     },
     {
       "num": 13,
       "row": 3,
       "col": 4,
       "cells": 6,
-      "clue": "Babiččin mazlík"
+      "clue": "Dcera syna"
     },
     {
       "num": 17,
@@ -397,7 +397,7 @@
       "row": 6,
       "col": 2,
       "cells": 6,
-      "clue": "Šašek"
+      "clue": "Pomatenec"
     },
     {
       "num": 23,
@@ -425,14 +425,14 @@
       "row": 8,
       "col": 0,
       "cells": 3,
-      "clue": "Nosič filmu (zkr.)"
+      "clue": "Digitální optický disk (zkr.)"
     },
     {
       "num": 29,
       "row": 8,
       "col": 1,
       "cells": 4,
-      "clue": "Mok z hroznů"
+      "clue": "Nápoj boha Bakcha"
     },
     {
       "num": 31,
