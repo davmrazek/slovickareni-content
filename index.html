@@ -21,11 +21,12 @@
 <meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Luštilka", "url": "https://lustilka.cz/", "inLanguage": "cs"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kolik Luštilka stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Nic. Je zdarma, nemá reklamy ani placené funkce."}}, {"@type": "Question", "name": "Musím se registrovat?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Účet neexistuje a série i statistiky se ukládají jen v tvém zařízení."}}, {"@type": "Question", "name": "Kdy vycházejí nové hádanky?", "acceptedAnswer": {"@type": "Answer", "text": "Každý den o půlnoci. Všech osm her dostane nové zadání a zmeškané dny si dohraješ v archivu."}}, {"@type": "Question", "name": "Musím něco stahovat?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Luštilka běží v prohlížeči na telefonu i na počítači. Stačí otevřít lustilka.cz."}}, {"@type": "Question", "name": "Píše se v křížovce s háčky a čárkami?", "acceptedAnswer": {"@type": "Answer", "text": "Ne, stačí obyčejná písmena: A platí za Á, S za Š. Po vyřešení uvidíš slova i s háčky a čárkami. CH jsou dvě písmena ve dvou políčkách."}}, {"@type": "Question", "name": "Jsou hry i v těžší verzi?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Slovo dne, Čísla, Počty, Kostky a Dvojice mají každý den i vlastní těžké zadání."}}, {"@type": "Question", "name": "Nezmizí mi výsledky?", "acceptedAnswer": {"@type": "Answer", "text": "Jsou uložené jen v tvém prohlížeči. Když ho vymažeš nebo dlouho nehraješ, můžou zmizet. V Nastavení si je zkopíruješ jako kód a přeneseš třeba do jiného telefonu."}}, {"@type": "Question", "name": "Bude i aplikace do telefonu?", "acceptedAnswer": {"@type": "Answer", "text": "Možná později. Luštilka začíná na webu a v mobilním prohlížeči si zahraješ stejně jako na počítači."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Luštilka", "url": "https://lustilka.cz/", "inLanguage": "cs"}, {"@type": "WebApplication", "name": "Luštilka", "url": "https://lustilka.cz/hrat/", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "cs", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CZK"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kolik Luštilka stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Nic. Je zdarma, nemá reklamy ani placené funkce."}}, {"@type": "Question", "name": "Musím se registrovat?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Účet neexistuje a série i statistiky se ukládají jen v tvém zařízení."}}, {"@type": "Question", "name": "Kdy vycházejí nové hádanky?", "acceptedAnswer": {"@type": "Answer", "text": "Každý den o půlnoci. Všech osm her dostane nové zadání a zmeškané dny si dohraješ v archivu."}}, {"@type": "Question", "name": "Musím něco stahovat?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Luštilka běží v prohlížeči na telefonu i na počítači. Stačí otevřít lustilka.cz."}}, {"@type": "Question", "name": "Píše se v křížovce s háčky a čárkami?", "acceptedAnswer": {"@type": "Answer", "text": "Ne, stačí obyčejná písmena: A platí za Á, S za Š. Po vyřešení uvidíš slova i s háčky a čárkami. CH jsou dvě písmena ve dvou políčkách."}}, {"@type": "Question", "name": "Jsou hry i v těžší verzi?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Slovo dne, Čísla, Počty, Kostky a Dvojice mají každý den i vlastní těžké zadání."}}, {"@type": "Question", "name": "Nezmizí mi výsledky?", "acceptedAnswer": {"@type": "Answer", "text": "Jsou uložené jen v tvém prohlížeči. Když ho vymažeš nebo dlouho nehraješ, můžou zmizet. V Nastavení si je zkopíruješ jako kód a přeneseš třeba do jiného telefonu."}}, {"@type": "Question", "name": "Bude i aplikace do telefonu?", "acceptedAnswer": {"@type": "Answer", "text": "Možná později. Luštilka začíná na webu a v mobilním prohlížeči si zahraješ stejně jako na počítači."}}]}]}</script>
+<link rel="preload" href="fonts/Fraunces_900Black.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  @font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
-  @font-face { font-family: "Fraunces"; font-weight: 700; src: url(fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
-  @font-face { font-family: "Archivo Narrow"; font-weight: 700; src: url(fonts/ArchivoNarrow_700Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/Fraunces_900Black.woff2) format("woff2"), url(fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fraunces"; font-weight: 700; src: url(fonts/Fraunces_700Bold.woff2) format("woff2"), url(fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Archivo Narrow"; font-weight: 700; src: url(fonts/ArchivoNarrow_700Bold.woff2) format("woff2"), url(fonts/ArchivoNarrow_700Bold.ttf) format("truetype"); font-display: swap; }
   :root { --bg: #f7f2e6; --surface: #fffcf5; --ink: #191813; --muted: #5f594e; --faint: #756e62; --rule: #e1d8c4; --green: #0b7353;
     --c1: #1f5bab; --c2: #0e7058; --c3: #447a1f; --c4: #a3550a; --c5: #7a3fae; --c6: #0a6f80; --c7: #c03a2c; --c8: #3e58b0; }
   @media (prefers-color-scheme: dark) {
@@ -49,7 +50,13 @@
   .note { color: var(--faint); font-size: .9rem; margin: 0; }
   h2 { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--ink); padding-top: .6rem; margin: 2.6rem 0 .4rem; }
   ol.games { list-style: none; padding: 0; margin: 0; }
-  ol.games li { display: grid; grid-template-columns: 2.2rem 1fr; align-items: baseline; padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  ol.games li { border-bottom: 1px solid var(--rule); }
+  ol.games a { display: grid; grid-template-columns: 2.2rem 1fr auto; align-items: baseline; padding: .8rem 0; color: inherit; text-decoration: none; }
+  ol.games a::after { content: "→"; color: var(--faint); font-family: "Archivo Narrow", sans-serif; padding-left: .8rem; }
+  ol.games a:hover .game { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  ol.games a:hover::after { color: var(--ink); }
+  @media (min-width: 44rem) { ol.games { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; } }
+  .pick { margin: .6rem 0 0; }
   .num { font-family: "Archivo Narrow", sans-serif; font-weight: 700; color: var(--faint); font-size: .9rem; }
   .game { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.3rem; }
   .sub { color: var(--muted); font-size: .95rem; display: block; }
@@ -75,6 +82,7 @@
   details p { margin: .5rem 0 0; }
   main a { color: var(--green); }
   main a.store { color: var(--ink); }
+  .store[hidden] { display: none; }
   .store.play { background: var(--ink); }
   main a.store.play { color: var(--bg); }
   footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
@@ -93,7 +101,7 @@
   <p class="lede">Osm nových českých hádanek každý den o půlnoci. Křížovka, Slovo dne, Souvislosti a dalších pět her na jednom místě. Jedna zabere pár minut u kávy nebo v tramvaji.</p>
 
   <div class="stores" id="stores">
-    <a class="store play" href="hrat/">Hrát zdarma</a>
+    <a class="store play" id="play" href="hrat/">Hrát zdarma</a>
   </div>
   <p class="note">V prohlížeči, na telefonu i na počítači, bez stahování a bez účtu.</p>
 
@@ -105,20 +113,22 @@
       <button class="main" id="send" type="button" disabled>Odeslat</button>
       <button id="mix" type="button">Zamíchat</button>
       <span id="say" role="status"></span>
+      <a class="store play" id="next" href="hrat/connections" hidden>Hrát dnešní Souvislosti</a>
     </div>
     <noscript><p>Ukázka potřebuje zapnutý JavaScript.</p></noscript>
   </div>
 
-  <h2>Osm her na každý den</h2>
+  <h2>Dnešní hry</h2>
+  <p class="pick">Vyber si a začni rovnou hrát.</p>
   <ol class="games">
-    <li><span class="num">01</span><span><span class="game" style="color:var(--c1)">Křížovka</span><span class="sub">Mini 5×5 podle tradice švédské křížovky</span></span></li>
-    <li><span class="num">02</span><span><span class="game" style="color:var(--c2)">MegaKřížovka</span><span class="sub">Velká 9×12, když máš chuť na víc</span></span></li>
-    <li><span class="num">03</span><span><span class="game" style="color:var(--c3)">Slovo dne</span><span class="sub">Uhodni české slovo na šest pokusů</span></span></li>
-    <li><span class="num">04</span><span><span class="game" style="color:var(--c4)">Čísla</span><span class="sub">Mini sudoku 6×6</span></span></li>
-    <li><span class="num">05</span><span><span class="game" style="color:var(--c5)">Souvislosti</span><span class="sub">Najdi čtyři skupiny po čtyřech slovech</span></span></li>
-    <li><span class="num">06</span><span><span class="game" style="color:var(--c6)">Počty</span><span class="sub">Slož cílové číslo</span></span></li>
-    <li><span class="num">07</span><span><span class="game" style="color:var(--c7)">Kostky</span><span class="sub">Rozlož 12 kostek domina</span></span></li>
-    <li><span class="num">08</span><span><span class="game" style="color:var(--c8)">Dvojice</span><span class="sub">Logická mřížka 8×8 se dvěma značkami</span></span></li>
+    <li><a href="hrat/crossword"><span class="num">01</span><span><span class="game" style="color:var(--c1)">Křížovka</span><span class="sub">Mini 5×5 podle tradice švédské křížovky</span></span></a></li>
+    <li><a href="hrat/megakrizovka"><span class="num">02</span><span><span class="game" style="color:var(--c2)">MegaKřížovka</span><span class="sub">Velká 9×12, když máš chuť na víc</span></span></a></li>
+    <li><a href="hrat/wordle"><span class="num">03</span><span><span class="game" style="color:var(--c3)">Slovo dne</span><span class="sub">Uhodni české slovo na šest pokusů</span></span></a></li>
+    <li><a href="hrat/sudoku"><span class="num">04</span><span><span class="game" style="color:var(--c4)">Čísla</span><span class="sub">Mini sudoku 6×6</span></span></a></li>
+    <li><a href="hrat/connections"><span class="num">05</span><span><span class="game" style="color:var(--c5)">Souvislosti</span><span class="sub">Najdi čtyři skupiny po čtyřech slovech</span></span></a></li>
+    <li><a href="hrat/digits"><span class="num">06</span><span><span class="game" style="color:var(--c6)">Počty</span><span class="sub">Slož cílové číslo</span></span></a></li>
+    <li><a href="hrat/pips"><span class="num">07</span><span><span class="game" style="color:var(--c7)">Kostky</span><span class="sub">Rozlož 12 kostek domina</span></span></a></li>
+    <li><a href="hrat/takuzu"><span class="num">08</span><span><span class="game" style="color:var(--c8)">Dvojice</span><span class="sub">Logická mřížka 8×8 se dvěma značkami</span></span></a></li>
   </ol>
   <p><a href="jak-hrat.html">Pravidla a tipy ke všem osmi hrám</a></p>
 
@@ -193,13 +203,24 @@ send.onclick = () => {
   solved.push(GROUPS[hits.indexOf(4)]);
   left = left.filter((w) => !picked.includes(w));
   picked = [];
-  say.textContent = left.length ? "Správně!" : misses ? `Hotovo! Počet chyb: ${misses}. Každý den tu čeká nová.` : "Hotovo, a bez chyby! Každý den tu čeká nová.";
-  if (!left.length) send.hidden = document.getElementById("mix").hidden = true;
+  say.textContent = left.length ? "Správně!" : misses ? `Hotovo! Počet chyb: ${misses}. Každý den čeká nová.` : "Hotovo, a bez chyby! Každý den čeká nová.";
+  if (!left.length) {
+    send.hidden = document.getElementById("mix").hidden = true;
+    document.getElementById("next").hidden = false;
+  }
   draw();
 };
 document.getElementById("mix").onclick = () => { mix(); draw(); };
 document.getElementById("actions").hidden = false;
 mix(); draw();
+
+// someone who has played here before goes on, they don't start
+try { if (localStorage.getItem("app:onboarded")) document.getElementById("play").textContent = "Pokračovat ve hraní"; } catch {}
+
+// the game gets ready while the visitor reads, so the first puzzle opens at once
+if ("serviceWorker" in navigator && !navigator.connection?.saveData) {
+  addEventListener("load", () => setTimeout(() => navigator.serviceWorker.register("/hrat/sw.js").catch(() => {}), 1500));
+}
 </script>
 </body>
 </html>
