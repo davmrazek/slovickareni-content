@@ -1,5 +1,6 @@
 /*
 !/.gitignore
+!/.nojekyll
 !/README.md
 !/privacy.html
 !/CNAME
@@ -12,6 +13,8 @@
 !/sitemap.xml
 !/icon.png
 !/og.png
+!/404.html
+!/hrat/
 !/fonts/
 !/crossword/
 !/mega/

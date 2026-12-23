@@ -1,0 +1,42 @@
+{
+  "id": "conn-374",
+  "groups": [
+    {
+      "name": "V boxu",
+      "words": [
+        "HRUŠKA",
+        "RING",
+        "GONG",
+        "RUKAVICE"
+      ]
+    },
+    {
+      "name": "Staré délkové míry",
+      "words": [
+        "LOKET",
+        "STOPA",
+        "SÁH",
+        "PALEC"
+      ]
+    },
+    {
+      "name": "Nový Zéland",
+      "words": [
+        "KIWI",
+        "HAKA",
+        "HOBIT",
+        "MAOR"
+      ]
+    },
+    {
+      "name": "Peníze hovorově",
+      "words": [
+        "KILO",
+        "LITR",
+        "MELOUN",
+        "KAČKA"
+      ]
+    }
+  ],
+  "date": "2026-12-26"
+}

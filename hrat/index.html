@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<script>
+// 404.html sends a reloaded or shared inner address (/hrat/crossword) here; put it back
+(function () {
+  var to = new URLSearchParams(location.search).get("p");
+  if (to && to.indexOf("/hrat/") === 0 && to.indexOf("//") < 0) history.replaceState(null, "", to + location.hash);
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Luštilka</title>
+<meta name="description" content="Osm nových českých hádanek každý den. Hraj zdarma v prohlížeči, bez stahování a bez účtu.">
+<meta property="og:title" content="Luštilka: denní české hádanky">
+<meta property="og:description" content="Osm nových hádanek každý den. Hraj zdarma v prohlížeči, bez stahování a bez účtu.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lustilka.cz/og.png">
+<meta property="og:locale" content="cs_CZ">
+<link rel="canonical" href="https://lustilka.cz/">
+<meta name="theme-color" content="#f7f2e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Luštilka">
+<link rel="manifest" href="/hrat/manifest.webmanifest">
+<link rel="icon" href="/hrat/icon-192.png">
+<link rel="apple-touch-icon" href="/hrat/icon-180.png">
+<style>
+  html, body { height: 100%; margin: 0; background: #f7f2e6; }
+  /* the screens scroll inside, so the page itself must not bounce or pull to refresh mid-game */
+  body { overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+  /* no zoom on a quick double tap: it is how a fast player types */
+  * { touch-action: manipulation; }
+  input, textarea { -webkit-user-select: text; user-select: text; }
+  /* on a computer: one readable column, header included, instead of a stretched phone */
+  #root { display: flex; height: 100%; max-width: 720px; margin: 0 auto; }
+  #root > * { flex: 1; }
+  #boot { position: fixed; inset: 0; display: grid; place-items: center; align-content: center; gap: 1rem; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #5f594e; text-align: center; }
+  #boot div { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; width: 72px; height: 72px; }
+  #boot i { background: #191813; border-radius: 5px; }
+  #boot i:nth-child(2) { background: #0b7353; }
+  #root:not(:empty) + #boot { display: none; }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #15140f; }
+    #boot { color: #b5ad9c; }
+    #boot i { background: #f1ece0; }
+    #boot i:nth-child(2) { background: #3fc49a; }
+  }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<div id="boot"><div aria-hidden="true"><i></i><i></i><i></i><i></i></div><noscript>Luštilka potřebuje zapnutý JavaScript.</noscript></div>
+<script src="/hrat/_expo/static/js/web/entry-098c994ecadec0e7a9cf6a7016bd4514.js" defer></script>
+<script>
+if ("serviceWorker" in navigator) addEventListener("load", function () { navigator.serviceWorker.register("/hrat/sw.js").catch(function () {}); });
+</script>
+</body>
+</html>

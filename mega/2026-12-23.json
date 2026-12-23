@@ -143,7 +143,7 @@
       "row": 0,
       "col": 2,
       "cells": 3,
-      "clue": "Znovu"
+      "clue": "Opětovně"
     },
     {
       "num": 4,
@@ -171,7 +171,7 @@
       "row": 2,
       "col": 0,
       "cells": 2,
-      "clue": "Oslovení bez vykání"
+      "clue": "Druhá osoba jednotného čísla"
     },
     {
       "num": 11,
@@ -185,7 +185,7 @@
       "row": 3,
       "col": 0,
       "cells": 3,
-      "clue": "Titán"
+      "clue": "Kolos"
     },
     {
       "num": 15,
@@ -199,14 +199,14 @@
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Tenisové „mimo“"
+      "clue": "Zámezí"
     },
     {
       "num": 18,
       "row": 4,
       "col": 5,
       "cells": 4,
-      "clue": "Soused Vietnamu"
+      "clue": "Stát v Indočíně"
     },
     {
       "num": 21,
@@ -241,14 +241,14 @@
       "row": 7,
       "col": 0,
       "cells": 4,
-      "clue": "Pěšák"
+      "clue": "Pohybující se po svých"
     },
     {
       "num": 29,
       "row": 7,
       "col": 5,
       "cells": 3,
-      "clue": "Kujná látka"
+      "clue": "Železo či měď"
     },
     {
       "num": 30,
@@ -262,7 +262,7 @@
       "row": 8,
       "col": 6,
       "cells": 3,
-      "clue": "Internet (přen.)"
+      "clue": "Rybářské náčiní"
     },
     {
       "num": 33,
@@ -283,7 +283,7 @@
       "row": 10,
       "col": 0,
       "cells": 3,
-      "clue": "Mistr svého oboru"
+      "clue": "Nejvyšší karta"
     },
     {
       "num": 39,
@@ -297,14 +297,14 @@
       "row": 11,
       "col": 0,
       "cells": 3,
-      "clue": "Nálev z lístků"
+      "clue": "Nápoj z lístků"
     },
     {
       "num": 42,
       "row": 11,
       "col": 4,
       "cells": 3,
-      "clue": "Mistr Mydlář"
+      "clue": "Vykonavatel hrdelních trestů"
     }
   ],
   "down": [
@@ -313,7 +313,7 @@
       "row": 0,
       "col": 2,
       "cells": 2,
-      "clue": "Předložka (… plotem)"
+      "clue": "Předložka"
     },
     {
       "num": 2,
@@ -341,21 +341,21 @@
       "row": 0,
       "col": 7,
       "cells": 3,
-      "clue": "Jahelka křestním jménem"
+      "clue": "Pogorelić křestním jménem"
     },
     {
       "num": 6,
       "row": 0,
       "col": 8,
       "cells": 3,
-      "clue": "Muž (zdvořile)"
+      "clue": "Zdvořilé oslovení"
     },
     {
       "num": 7,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Počet centů v euru"
+      "clue": "Deset desítek"
     },
     {
       "num": 8,
@@ -390,14 +390,14 @@
       "row": 4,
       "col": 7,
       "cells": 7,
-      "clue": "Pohraniční řeka u Krnova"
+      "clue": "Přítok Opavy"
     },
     {
       "num": 20,
       "row": 4,
       "col": 8,
       "cells": 3,
-      "clue": "Kamenná drť"
+      "clue": "Rozdrcené zdivo"
     },
     {
       "num": 21,
@@ -418,7 +418,7 @@
       "row": 6,
       "col": 6,
       "cells": 3,
-      "clue": "Černý pěvec"
+      "clue": "Proutěná nádoba"
     },
     {
       "num": 28,
@@ -432,14 +432,14 @@
       "row": 8,
       "col": 8,
       "cells": 3,
-      "clue": "Tímto způsobem"
+      "clue": "Tedy"
     },
     {
       "num": 33,
       "row": 9,
       "col": 0,
       "cells": 3,
-      "clue": "Tlachání (hovor.)"
+      "clue": "Nesmysl (hovor.)"
     },
     {
       "num": 34,
@@ -453,14 +453,14 @@
       "row": 9,
       "col": 4,
       "cells": 3,
-      "clue": "Namlouvání tetřevů"
+      "clue": "Námluvy tetřevů"
     },
     {
       "num": 36,
       "row": 9,
       "col": 5,
       "cells": 3,
-      "clue": "Dva zároveň"
+      "clue": "Jeden i druhý"
     },
     {
       "num": 40,

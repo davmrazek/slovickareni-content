@@ -49,6 +49,8 @@
   :focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
   main a { color: var(--green); }
   main a.store { color: var(--ink); }
+  .store.play { background: var(--ink); }
+  main a.store.play { color: var(--bg); }
   footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
   footer a { color: var(--muted); }
 
@@ -58,7 +60,6 @@
   .duel .score { font-family: "Fraunces", Georgia, serif; font-weight: 900; font-size: 3.2rem; line-height: 1.2; color: var(--ink); }
   h1.who { font-size: clamp(1.8rem, 7vw, 2.6rem); line-height: 1.15; margin: 0 0 1rem; overflow-wrap: anywhere; }
   .eyebrow a { color: inherit; text-decoration: none; }
-  a.store.open { background: var(--ink); color: var(--bg); }
 </style>
 </head>
 <body>
@@ -75,14 +76,10 @@
   </div>
   <p class="lede" id="dare">Kamarád ti poslal výsledek z denní hádanky. Zahraj si stejnou a zkus ho překonat.</p>
 
-  <div class="stores" id="open" hidden><a class="store open" id="app">Mám aplikaci, otevřít</a></div>
-  <!-- Store links: swap each .soon span for an <a class="store" href="..."> once the listing is live. -->
   <div class="stores" id="stores">
-    <span class="store soon">App Store · brzy</span>
-    <span class="store soon">Google Play · brzy</span>
+    <a class="store play" id="play" href="hrat/">Hrát zdarma</a>
   </div>
-  <p class="note">Luštilka je zdarma, bez reklam a bez účtu. Aplikaci právě dolaďujeme, bude pro iPhone i Android.</p>
-  <p><a href="./#zkus">Zatím si zkus jednu hádanku tady na webu</a></p>
+  <p class="note">V prohlížeči, bez stahování a bez účtu.</p>
 
   <footer>
     <p>Výsledek je zapsaný přímo v odkazu. Tahle stránka ho nikam neposílá ani neukládá.</p>
@@ -107,8 +104,11 @@ function read() {
 }
 function show() {
   const c = read();
-  $("duel").hidden = $("open").hidden = !c;
+  $("duel").hidden = !c;
   if (!c) return;
+  // the game shows the same challenge with a button to play it; this page is what chats preview
+  $("play").href = "hrat/vyzva" + location.hash;
+  location.replace($("play").href);
   const [title, color] = GAMES[c.game], [y, m, d] = c.day.split("-").map(Number);
   $("who").textContent = `${c.name || "Kamarád"} tě vyzývá`;
   $("game").textContent = title + (c.hard ? " (těžké)" : "");
@@ -118,8 +118,7 @@ function show() {
     : c.game === "connections" ? ["bez chyby", "1 chyba", "2 chyby", "3 chyby"][c.s]
     : `${Math.floor(c.s / 60)}:${String(c.s % 60).padStart(2, "0")}`;
   $("help").hidden = !c.help;
-  $("dare").textContent = `${c.game === "wordle" || c.game === "connections" ? "Jak si povedeš ty?" : "Zvládneš to rychleji?"} V aplikaci na tebe čeká stejné zadání.`;
-  $("app").href = "lustilka://vyzva" + location.hash;
+  $("dare").textContent = `${c.game === "wordle" || c.game === "connections" ? "Jak si povedeš ty?" : "Zvládneš to rychleji?"} V Luštilce na tebe čeká stejné zadání.`;
 }
 addEventListener("hashchange", show);
 show();
