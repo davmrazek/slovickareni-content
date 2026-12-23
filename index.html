@@ -21,7 +21,7 @@
 <meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Luštilka", "url": "https://lustilka.cz/", "inLanguage": "cs"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kolik Luštilka stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Nic. Je zdarma, nemá reklamy ani placené funkce."}}, {"@type": "Question", "name": "Musím se registrovat?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Účet neexistuje a série i statistiky se ukládají jen v tvém zařízení."}}, {"@type": "Question", "name": "Kdy vycházejí nové hádanky?", "acceptedAnswer": {"@type": "Answer", "text": "Každý den o půlnoci. Všech osm her dostane nové zadání a zmeškané dny si dohraješ v archivu."}}, {"@type": "Question", "name": "Musím něco stahovat?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Luštilka poběží v prohlížeči na telefonu i na počítači. Stačí otevřít lustilka.cz."}}, {"@type": "Question", "name": "Píše se v křížovce s háčky a čárkami?", "acceptedAnswer": {"@type": "Answer", "text": "Nemusíš je psát. Á, Ě i Š platí stejně jako A, E a S. CH jsou dvě písmena ve dvou políčkách."}}, {"@type": "Question", "name": "Jsou hry i v těžší verzi?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Slovo dne, Čísla, Počty, Kostky a Dvojice mají každý den i vlastní těžké zadání."}}, {"@type": "Question", "name": "Kdy si zahraju všech osm her?", "acceptedAnswer": {"@type": "Answer", "text": "Datum zatím neznáme. Až bude všech osm her hotových, začneš hrát přímo na téhle stránce."}}, {"@type": "Question", "name": "Bude i aplikace do telefonu?", "acceptedAnswer": {"@type": "Answer", "text": "Možná později. Luštilka začíná na webu a v mobilním prohlížeči si zahraješ stejně jako na počítači."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Luštilka", "url": "https://lustilka.cz/", "inLanguage": "cs"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kolik Luštilka stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Nic. Je zdarma, nemá reklamy ani placené funkce."}}, {"@type": "Question", "name": "Musím se registrovat?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Účet neexistuje a série i statistiky se ukládají jen v tvém zařízení."}}, {"@type": "Question", "name": "Kdy vycházejí nové hádanky?", "acceptedAnswer": {"@type": "Answer", "text": "Každý den o půlnoci. Všech osm her dostane nové zadání a zmeškané dny si dohraješ v archivu."}}, {"@type": "Question", "name": "Musím něco stahovat?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Luštilka běží v prohlížeči na telefonu i na počítači. Stačí otevřít lustilka.cz."}}, {"@type": "Question", "name": "Píše se v křížovce s háčky a čárkami?", "acceptedAnswer": {"@type": "Answer", "text": "Ne, stačí obyčejná písmena: A platí za Á, S za Š. Po vyřešení uvidíš slova i s háčky a čárkami. CH jsou dvě písmena ve dvou políčkách."}}, {"@type": "Question", "name": "Jsou hry i v těžší verzi?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Slovo dne, Čísla, Počty, Kostky a Dvojice mají každý den i vlastní těžké zadání."}}, {"@type": "Question", "name": "Nezmizí mi výsledky?", "acceptedAnswer": {"@type": "Answer", "text": "Jsou uložené jen v tvém prohlížeči. Když ho vymažeš nebo dlouho nehraješ, můžou zmizet. V Nastavení si je zkopíruješ jako kód a přeneseš třeba do jiného telefonu."}}, {"@type": "Question", "name": "Bude i aplikace do telefonu?", "acceptedAnswer": {"@type": "Answer", "text": "Možná později. Luštilka začíná na webu a v mobilním prohlížeči si zahraješ stejně jako na počítači."}}]}]}</script>
 <style>
   @font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
   @font-face { font-family: "Fraunces"; font-weight: 700; src: url(fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
@@ -75,6 +75,8 @@
   details p { margin: .5rem 0 0; }
   main a { color: var(--green); }
   main a.store { color: var(--ink); }
+  .store.play { background: var(--ink); }
+  main a.store.play { color: var(--bg); }
   footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
   footer a { color: var(--muted); }
 </style>
@@ -90,11 +92,10 @@
 
   <p class="lede">Osm nových českých hádanek každý den o půlnoci. Křížovka, Slovo dne, Souvislosti a dalších pět her na jednom místě. Jedna zabere pár minut u kávy nebo v tramvaji.</p>
 
-  <!-- Launch day: swap the .soon span for a link to the playable web version ("Hrát zdarma"). -->
   <div class="stores" id="stores">
-    <span class="store soon">Brzy tady na lustilka.cz</span>
+    <a class="store play" href="hrat/">Hrát zdarma</a>
   </div>
-  <p class="note">Luštilku právě dolaďujeme. Hrát se bude přímo tady v prohlížeči, na telefonu i na počítači, a nic nestahuješ. Jednu hádanku si můžeš zahrát hned teď.</p>
+  <p class="note">V prohlížeči, na telefonu i na počítači, bez stahování a bez účtu.</p>
 
   <h2 id="zkus">Zkus si Souvislosti</h2>
   <div class="try">
@@ -138,10 +139,10 @@
   <details><summary>Kolik Luštilka stojí?</summary><p>Nic. Je zdarma, nemá reklamy ani placené funkce.</p></details>
   <details><summary>Musím se registrovat?</summary><p>Ne. Účet neexistuje a série i statistiky se ukládají jen v tvém zařízení.</p></details>
   <details><summary>Kdy vycházejí nové hádanky?</summary><p>Každý den o půlnoci. Všech osm her dostane nové zadání a zmeškané dny si dohraješ v archivu.</p></details>
-  <details><summary>Musím něco stahovat?</summary><p>Ne. Luštilka poběží v prohlížeči na telefonu i na počítači. Stačí otevřít lustilka.cz.</p></details>
-  <details><summary>Píše se v křížovce s háčky a čárkami?</summary><p>Nemusíš je psát. Á, Ě i Š platí stejně jako A, E a S. CH jsou dvě písmena ve dvou políčkách.</p></details>
+  <details><summary>Musím něco stahovat?</summary><p>Ne. Luštilka běží v prohlížeči na telefonu i na počítači. Stačí otevřít lustilka.cz.</p></details>
+  <details><summary>Píše se v křížovce s háčky a čárkami?</summary><p>Ne, stačí obyčejná písmena: A platí za Á, S za Š. Po vyřešení uvidíš slova i s háčky a čárkami. CH jsou dvě písmena ve dvou políčkách.</p></details>
   <details><summary>Jsou hry i v těžší verzi?</summary><p>Ano. Slovo dne, Čísla, Počty, Kostky a Dvojice mají každý den i vlastní těžké zadání.</p></details>
-  <details><summary>Kdy si zahraju všech osm her?</summary><p>Datum zatím neznáme. Až bude všech osm her hotových, začneš hrát přímo na téhle stránce.</p></details>
+  <details><summary>Nezmizí mi výsledky?</summary><p>Jsou uložené jen v tvém prohlížeči. Když ho vymažeš nebo dlouho nehraješ, můžou zmizet. V Nastavení si je zkopíruješ jako kód a přeneseš třeba do jiného telefonu.</p></details>
   <details><summary>Bude i aplikace do telefonu?</summary><p>Možná později. Luštilka začíná na webu a v mobilním prohlížeči si zahraješ stejně jako na počítači.</p></details>
 
   <footer>
@@ -192,7 +193,7 @@ send.onclick = () => {
   solved.push(GROUPS[hits.indexOf(4)]);
   left = left.filter((w) => !picked.includes(w));
   picked = [];
-  say.textContent = left.length ? "Správně!" : misses ? `Hotovo! Počet chyb: ${misses}. Brzy tu bude každý den nová.` : "Hotovo, a bez chyby! Brzy tu bude každý den nová.";
+  say.textContent = left.length ? "Správně!" : misses ? `Hotovo! Počet chyb: ${misses}. Každý den tu čeká nová.` : "Hotovo, a bez chyby! Každý den tu čeká nová.";
   if (!left.length) send.hidden = document.getElementById("mix").hidden = true;
   draw();
 };
