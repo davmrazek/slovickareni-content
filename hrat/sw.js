@@ -1,7 +1,7 @@
 // Keeps the game itself (not the day's puzzles, the app stores those) ready for a slow or missing
 // connection. The page is always asked for first, so a new version shows up on the next opening.
 const BASE = "/hrat";
-const FILES = ["/hrat/","/hrat/_expo/static/js/web/entry-098c994ecadec0e7a9cf6a7016bd4514.js","/hrat/_expo/static/js/web/mega-7cc7bc9e9edfebb7b39b6d1b01e610da.js","/hrat/assets/node_modules/@expo-google-fonts/archivo-narrow/700Bold/ArchivoNarrow_700Bold.f6075d7cfd866ed6b9d80f742f4ea722.ttf","/hrat/assets/node_modules/@expo-google-fonts/fraunces/700Bold/Fraunces_700Bold.0c859ce19af0584bccfc6941addedf34.ttf","/hrat/assets/node_modules/@expo-google-fonts/fraunces/900Black/Fraunces_900Black.64dd2eb4f9509117d7047543a3b7c46a.ttf"];
+const FILES = ["/hrat/","/hrat/_expo/static/js/web/PipsScreen-66654b8b4f2acec950f13705417e352e.js","/hrat/_expo/static/js/web/WordleScreen-3434beebd42cb0644e656a18365fdc5f.js","/hrat/_expo/static/js/web/entry-291ad9aa8d6015ced8f255904d0d6d7c.js","/hrat/_expo/static/js/web/mega-342b539991912834249ac8a4c8205018.js","/hrat/_expo/static/js/web/sentryClient-57cd8e6c4777fb8bef0782cc121f009f.js","/hrat/assets/node_modules/@expo-google-fonts/archivo-narrow/700Bold/ArchivoNarrow_700Bold.f6075d7cfd866ed6b9d80f742f4ea722.ttf","/hrat/assets/node_modules/@expo-google-fonts/fraunces/700Bold/Fraunces_700Bold.0c859ce19af0584bccfc6941addedf34.ttf","/hrat/assets/node_modules/@expo-google-fonts/fraunces/900Black/Fraunces_900Black.64dd2eb4f9509117d7047543a3b7c46a.ttf"];
 const CACHE = "lustilka";
 
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))));
