@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kostky: logická hra s dominem online zdarma | Luštilka</title>
+<meta name="description" content="Polož dvanáct kostek domina tak, aby platilo pravidlo každé oblasti. Vysvětlená pravidla, příklad a tipy. Každý den nové zadání, zdarma.">
+<meta property="og:title" content="Kostky: logická hra s dominem online zdarma">
+<meta property="og:description" content="Polož dvanáct kostek domina tak, aby platilo pravidlo každé oblasti. Vysvětlená pravidla, příklad a tipy. Každý den nové zadání, zdarma.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Luštilka">
+<meta property="og:url" content="https://lustilka.cz/hry/kostky-domino">
+<meta property="og:image" content="https://lustilka.cz/og.png">
+<meta property="og:locale" content="cs_CZ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lustilka.cz/hry/kostky-domino">
+<meta name="theme-color" content="#f7f2e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" href="/fonts/Fraunces_900Black.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Luštilka","item":"https://lustilka.cz/"},{"@type":"ListItem","position":2,"name":"Jak hrát","item":"https://lustilka.cz/jak-hrat.html"},{"@type":"ListItem","position":3,"name":"Kostky","item":"https://lustilka.cz/hry/kostky-domino"}]}</script>
+<style>
+  @font-face { font-family: "Fraunces"; font-weight: 900; src: url(/fonts/Fraunces_900Black.woff2) format("woff2"), url(/fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fraunces"; font-weight: 700; src: url(/fonts/Fraunces_700Bold.woff2) format("woff2"), url(/fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Archivo Narrow"; font-weight: 700; src: url(/fonts/ArchivoNarrow_700Bold.woff2) format("woff2"), url(/fonts/ArchivoNarrow_700Bold.ttf) format("truetype"); font-display: swap; }
+  :root { --bg: #f7f2e6; --surface: #fffcf5; --ink: #191813; --muted: #5f594e; --faint: #756e62; --rule: #e1d8c4; --green: #0b7353;
+    --c1: #1f5bab; --c2: #0e7058; --c3: #447a1f; --c4: #a3550a; --c5: #7a3fae; --c6: #0a6f80; --c7: #c03a2c; --c8: #3e58b0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15140f; --surface: #1d1c16; --ink: #f1ece0; --muted: #b5ad9c; --faint: #8b8372; --rule: #33302a; --green: #3fc49a;
+      --c1: #6aa8f0; --c2: #4fcaa5; --c3: #9fd25f; --c4: #f0a948; --c5: #c08ef0; --c6: #4cc6d8; --c7: #f2806f; --c8: #8fa8f0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  .eyebrow, .label { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .78rem; color: var(--muted); }
+  .masthead { display: flex; align-items: center; gap: .8rem; margin: .3rem 0 .6rem; }
+  .logo { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; width: 40px; height: 40px; flex: none; }
+  .logo i { background: var(--ink); border-radius: 3px; }
+  .logo i:nth-child(2) { background: var(--green); }
+  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 900; font-size: clamp(2.3rem, 8vw, 3.3rem); letter-spacing: -.03em; line-height: 1.05; margin: 0; }
+  .rule { height: 3px; background: var(--ink); margin: .8rem 0 1.4rem; }
+  .lede { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.2rem; }
+  .stores { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.4rem 0 .4rem; }
+  .store { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.2rem; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: .85rem; }
+  .store.soon { border-style: dashed; color: var(--muted); border-color: var(--faint); }
+  .note { color: var(--faint); font-size: .9rem; margin: 0; }
+  h2 { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--ink); padding-top: .6rem; margin: 2.6rem 0 .4rem; }
+  ol.games { list-style: none; padding: 0; margin: 0; }
+  ol.games li { display: grid; grid-template-columns: 2.2rem 1fr; align-items: baseline; padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  .num { font-family: "Archivo Narrow", sans-serif; font-weight: 700; color: var(--faint); font-size: .9rem; }
+  .game { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.3rem; }
+  .sub { color: var(--muted); font-size: .95rem; display: block; }
+  ul.facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0 1.5rem; }
+  ul.facts li { padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  ul.facts b { font-family: "Fraunces", Georgia, serif; font-weight: 700; display: block; font-size: 1.08rem; }
+  .share { background: var(--surface); border: 1px solid var(--rule); padding: 1rem 1.1rem; font-family: ui-monospace, Menlo, monospace; font-size: .95rem; white-space: pre-line; margin: .6rem 0 0; }
+  .try { background: var(--surface); border: 1px solid var(--rule); padding: 1.1rem; margin: .6rem 0 0; }
+  .try p { margin: 0 0 .8rem; }
+  .board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .board button { min-width: 0; min-height: 56px; padding: 0 2px; border: 1px solid var(--rule); border-radius: 6px; background: var(--bg); color: var(--ink); font: 700 clamp(.62rem, 2.9vw, .95rem) "Archivo Narrow", sans-serif; cursor: pointer; }
+  .board button[aria-pressed="true"] { background: #5a594e; color: #fff; }
+  .group { grid-column: 1 / -1; border-radius: 6px; padding: .6rem; text-align: center; color: #1f2230; font: 700 .9rem/1.4 "Archivo Narrow", sans-serif; }
+  .group b { display: block; font-size: 1.02rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: .9rem; }
+  .actions button { min-height: 44px; padding: 0 1.1rem; border: 1px solid var(--ink); background: none; color: var(--ink); font: 700 .85rem "Archivo Narrow", sans-serif; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+  .actions button.main { background: var(--ink); color: var(--bg); }
+  .actions button:disabled { opacity: .4; cursor: default; }
+  #say { color: var(--muted); font-size: .95rem; min-height: 1.5em; }
+  :focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+  details { border-bottom: 1px solid var(--rule); padding: .8rem 0; }
+  summary { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.08rem; cursor: pointer; }
+  details p { margin: .5rem 0 0; }
+  main a { color: var(--green); }
+  main a.store { color: var(--ink); }
+  footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
+  footer a { color: var(--muted); }
+  h3 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.5rem; margin: 0 0 .2rem; }
+  section { padding: 1.3rem 0; border-bottom: 1px solid var(--rule); }
+  section p, section ul { margin: .4rem 0; }
+  main a.store.play { background: var(--ink); color: var(--bg); }
+  ol.steps { padding-left: 1.3rem; }
+  ol.steps li, ul.rules li { margin: .35rem 0; }
+  figure { margin: 1rem 0; }
+  figcaption { color: var(--muted); font-size: .95rem; margin-top: .6rem; }
+  .grid { display: grid; gap: 4px; width: max-content; margin: 0 0 6px; }
+  .grid span { display: grid; place-items: center; width: min(2.5rem, 9vw); height: min(2.5rem, 9vw); border: 1px solid var(--rule); background: var(--surface); font: 700 1.1rem "Archivo Narrow", sans-serif; }
+  .grid .hit { background: #3f7a2a; color: #fff; }
+  .grid .near { background: #8a6a00; color: #fff; }
+  .grid .miss { background: #5a594e; color: #fff; }
+  .grid .new { outline: 3px solid var(--green); outline-offset: -3px; }
+  .grid .right { margin-right: 6px; }
+  .grid .below { margin-bottom: 6px; }
+  .words { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: 6px; }
+  .words span { display: grid; place-items: center; min-height: 2.8rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--surface); font: 700 .95rem "Archivo Narrow", sans-serif; }
+  .words .new { border: 2px solid var(--green); }
+  ul.others { padding-left: 1.2rem; }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow"><a href="/">Luštilka</a> · <a href="/jak-hrat.html">Jak hrát</a></div>
+  <h1 style="color:var(--c7)">Kostky: logická hra s dominem</h1>
+  <div class="rule"></div>
+  <p class="lede">Dvanáct kostek domina, jedna deska a pravidlo pro každou oblast. Vše jde vyřešit úvahou.</p>
+  <div class="stores"><a class="store play" href="/hrat/pips">Hrát dnešní zadání</a></div>
+  <p class="note">Zdarma v prohlížeči, bez reklam a bez účtu.</p>
+
+  <h2>Pravidla</h2>
+  <ul class="rules"><li>Polož na desku všech dvanáct kostek domina. Každá zabere dvě sousední políčka.</li><li>Číslo u oblasti je součet všech bodů v ní.</li><li>Znak = znamená, že jsou v oblasti samé stejné hodnoty, znak ≠ samé různé.</li><li>Kostku přetáhni, nebo na ni ťukni a pak ťukni na dvě sousední políčka. Ťuknutím na položenou kostku ji vrátíš.</li></ul>
+
+  <h2>Příklad</h2>
+  <p>Hodnoty na kostkách jdou od 0 do 6. U oblasti o dvou políčkách proto některé součty nedávají na výběr:</p>
+  <ul class="rules"><li>Součet 12 je jen 6 a 6.</li><li>Součet 11 je jen 5 a 6.</li><li>Součet 1 je jen 0 a 1.</li><li>Součet 0 je jen 0 a 0.</li></ul>
+  <p>Naopak součet 6 se dá složit čtyřmi způsoby (0 a 6, 1 a 5, 2 a 4, 3 a 3), takže ho nech na později. Pozor, kostka nemusí ležet celá v jedné oblasti: její druhá půlka může patřit už do vedlejší.</p>
+
+  <h2>Tipy</h2>
+  <ul class="rules"><li>Začni oblastmi s velmi malým nebo velmi velkým součtem.</li><li>U znaku = spočítej, kolikrát se která hodnota na kostkách vyskytuje. Do oblasti o čtyřech políčkách ji potřebuješ čtyřikrát.</li><li>Hledej políčka, která mají jen jednoho volného souseda. Kostka na nich může ležet jen jedním směrem.</li><li>Než kostku položíš, zkontroluj obě půlky, každá může být v jiné oblasti.</li></ul>
+  <div class="stores"><a class="store play" href="/hrat/pips">Hrát dnešní zadání</a></div>
+
+  <h2>Časté otázky</h2>
+  <h3>Musím umět domino?</h3>
+  <p>Ne. Kostky se tu nenapojují stejnými čísly k sobě, rozhodují jen pravidla oblastí.</p>
+  <h3>Je i těžší verze?</h3>
+  <p>Ano. Každý den vychází lehčí a těžší zadání, přepneš je pod hrou.</p>
+  <h3>Jak často vychází nové zadání?</h3>
+  <p>Nové zadání vychází každý den o půlnoci. Zmeškané dny najdeš v archivu.</p>
+  <h3>Je hra zdarma?</h3>
+  <p>Ano. Nemá reklamy ani placené funkce, nic se nestahuje a účet neexistuje. Hraješ rovnou v prohlížeči, na telefonu i na počítači.</p>
+
+  <h2>Další hry v Luštilce</h2>
+  <ul class="others"><li><a href="/hry/krizovka">Malá křížovka online na každý den</a></li><li><a href="/hry/velka-krizovka">Velká česká křížovka online</a></li><li><a href="/hry/slovo-dne">Slovo dne: uhodni české slovo na šest pokusů</a></li><li><a href="/hry/mini-sudoku">Mini sudoku 6×6 online</a></li><li><a href="/hry/souvislosti">Souvislosti: najdi čtyři skupiny slov</a></li><li><a href="/hry/pocty">Počty: dopočítej se k cílovému číslu</a></li><li><a href="/hry/binairo">Binairo online: logická hra Dvojice</a></li></ul>
+
+  <footer><p><a href="/">Úvodní stránka Luštilky</a> · <a href="/privacy.html">Zásady ochrany osobních údajů</a></p></footer>
+</main>
+</body>
+</html>
