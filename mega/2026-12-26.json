@@ -1,0 +1,466 @@
+{
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "rows": 12,
+  "cols": 9,
+  "grid": [
+    [
+      "#",
+      "#",
+      "J",
+      "A",
+      "#",
+      "P",
+      "O",
+      "P",
+      "#"
+    ],
+    [
+      "#",
+      "B",
+      "A",
+      "K",
+      "C",
+      "H",
+      "U",
+      "S",
+      "#"
+    ],
+    [
+      "S",
+      "A",
+      "N",
+      "C",
+      "E",
+      "#",
+      "T",
+      "A",
+      "M"
+    ],
+    [
+      "U",
+      "D",
+      "#",
+      "E",
+      "R",
+      "A",
+      "#",
+      "T",
+      "Y"
+    ],
+    [
+      "D",
+      "A",
+      "R",
+      "#",
+      "V",
+      "L",
+      "K",
+      "#",
+      "#"
+    ],
+    [
+      "A",
+      "N",
+      "E",
+      "B",
+      "#",
+      "E",
+      "M",
+      "I",
+      "L"
+    ],
+    [
+      "N",
+      "I",
+      "V",
+      "A",
+      "#",
+      "J",
+      "I",
+      "R",
+      "I"
+    ],
+    [
+      "#",
+      "#",
+      "A",
+      "C",
+      "H",
+      "#",
+      "N",
+      "O",
+      "S"
+    ],
+    [
+      "C",
+      "S",
+      "#",
+      "H",
+      "U",
+      "L",
+      "#",
+      "N",
+      "I"
+    ],
+    [
+      "D",
+      "V",
+      "D",
+      "#",
+      "S",
+      "E",
+      "S",
+      "I",
+      "T"
+    ],
+    [
+      "#",
+      "A",
+      "L",
+      "B",
+      "A",
+      "N",
+      "I",
+      "E",
+      "#"
+    ],
+    [
+      "#",
+      "L",
+      "E",
+      "K",
+      "#",
+      "A",
+      "R",
+      "#",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 2,
+      "clue": "Ego"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 5,
+      "cells": 3,
+      "clue": "Pravoslavný kněz"
+    },
+    {
+      "num": 6,
+      "row": 1,
+      "col": 1,
+      "cells": 7,
+      "clue": "Římský protějšek Dionýsa"
+    },
+    {
+      "num": 8,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Vyhlídka na úspěch"
+    },
+    {
+      "num": 9,
+      "row": 2,
+      "col": 6,
+      "cells": 3,
+      "clue": "Na onom místě"
+    },
+    {
+      "num": 11,
+      "row": 3,
+      "col": 0,
+      "cells": 2,
+      "clue": "Končetina"
+    },
+    {
+      "num": 12,
+      "row": 3,
+      "col": 3,
+      "cells": 3,
+      "clue": "Dlouhé dějinné období"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 7,
+      "cells": 2,
+      "clue": "Druhá osoba jednotného čísla"
+    },
+    {
+      "num": 15,
+      "row": 4,
+      "col": 0,
+      "cells": 3,
+      "clue": "Talent"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 4,
+      "cells": 3,
+      "clue": "Psovitá šelma"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 0,
+      "cells": 4,
+      "clue": "Čili"
+    },
+    {
+      "num": 21,
+      "row": 5,
+      "col": 5,
+      "cells": 4,
+      "clue": "Rousseauův spis o výchově"
+    },
+    {
+      "num": 24,
+      "row": 6,
+      "col": 0,
+      "cells": 4,
+      "clue": "Údolní louka"
+    },
+    {
+      "num": 25,
+      "row": 6,
+      "col": 5,
+      "cells": 4,
+      "clue": "Trnka křestním jménem"
+    },
+    {
+      "num": 26,
+      "row": 7,
+      "col": 2,
+      "cells": 3,
+      "clue": "Vzdech"
+    },
+    {
+      "num": 28,
+      "row": 7,
+      "col": 6,
+      "cells": 3,
+      "clue": "Čichový orgán"
+    },
+    {
+      "num": 29,
+      "row": 8,
+      "col": 0,
+      "cells": 2,
+      "clue": "Značka cesia"
+    },
+    {
+      "num": 31,
+      "row": 8,
+      "col": 3,
+      "cells": 3,
+      "clue": "Opora při chůzi"
+    },
+    {
+      "num": 33,
+      "row": 8,
+      "col": 7,
+      "cells": 2,
+      "clue": "Chem. zn. niklu"
+    },
+    {
+      "num": 34,
+      "row": 9,
+      "col": 0,
+      "cells": 3,
+      "clue": "Digitální optický disk (zkr.)"
+    },
+    {
+      "num": 36,
+      "row": 9,
+      "col": 4,
+      "cells": 5,
+      "clue": "Notýsek"
+    },
+    {
+      "num": 38,
+      "row": 10,
+      "col": 1,
+      "cells": 7,
+      "clue": "Stát s metropolí Tirana"
+    },
+    {
+      "num": 40,
+      "row": 11,
+      "col": 1,
+      "cells": 3,
+      "clue": "Medikament"
+    },
+    {
+      "num": 41,
+      "row": 11,
+      "col": 5,
+      "cells": 2,
+      "clue": "Plošná míra"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 3,
+      "clue": "Hus křestním jménem"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "cells": 4,
+      "clue": "Podnik"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 5,
+      "cells": 2,
+      "clue": "Vodíkový exponent"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 6,
+      "cells": 3,
+      "clue": "Zámezí"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 7,
+      "cells": 4,
+      "clue": "Zaznamenávat písmem"
+    },
+    {
+      "num": 6,
+      "row": 1,
+      "col": 1,
+      "cells": 6,
+      "clue": "Vědecké zkoumání"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 4,
+      "cells": 4,
+      "clue": "Drobný beznohý živočich"
+    },
+    {
+      "num": 8,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Stát na středním Nilu"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 8,
+      "cells": 2,
+      "clue": "První osoba množného čísla"
+    },
+    {
+      "num": 13,
+      "row": 3,
+      "col": 5,
+      "cells": 4,
+      "clue": "Stromořadí"
+    },
+    {
+      "num": 16,
+      "row": 4,
+      "col": 2,
+      "cells": 4,
+      "clue": "Rostlina rodu Vitis"
+    },
+    {
+      "num": 18,
+      "row": 4,
+      "col": 6,
+      "cells": 4,
+      "clue": "Miříkovité koření"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 3,
+      "cells": 4,
+      "clue": "Autor Umění fugy"
+    },
+    {
+      "num": 22,
+      "row": 5,
+      "col": 7,
+      "cells": 6,
+      "clue": "Skrytý výsměch"
+    },
+    {
+      "num": 23,
+      "row": 5,
+      "col": 8,
+      "cells": 5,
+      "clue": "Odlišovat (~ se)"
+    },
+    {
+      "num": 27,
+      "row": 7,
+      "col": 4,
+      "cells": 4,
+      "clue": "Vrubozobý pták"
+    },
+    {
+      "num": 29,
+      "row": 8,
+      "col": 0,
+      "cells": 2,
+      "clue": "Kompaktní disk"
+    },
+    {
+      "num": 30,
+      "row": 8,
+      "col": 1,
+      "cells": 4,
+      "clue": "Orgán pohybu"
+    },
+    {
+      "num": 32,
+      "row": 8,
+      "col": 5,
+      "cells": 4,
+      "clue": "Sibiřský veletok"
+    },
+    {
+      "num": 35,
+      "row": 9,
+      "col": 2,
+      "cells": 3,
+      "clue": "V souladu s (předložka)"
+    },
+    {
+      "num": 37,
+      "row": 9,
+      "col": 6,
+      "cells": 3,
+      "clue": "Anglický šlechtický titul"
+    },
+    {
+      "num": 39,
+      "row": 10,
+      "col": 3,
+      "cells": 2,
+      "clue": "Chem. zn. berkelia"
+    }
+  ]
+}
