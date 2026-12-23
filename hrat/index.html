@@ -10,14 +10,20 @@
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Luštilka</title>
+<title>Luštilka: denní české hádanky</title>
 <meta name="description" content="Osm nových českých hádanek každý den. Hraj zdarma v prohlížeči, bez stahování a bez účtu.">
 <meta property="og:title" content="Luštilka: denní české hádanky">
-<meta property="og:description" content="Osm nových hádanek každý den. Hraj zdarma v prohlížeči, bez stahování a bez účtu.">
+<meta property="og:description" content="Osm nových českých hádanek každý den. Hraj zdarma v prohlížeči, bez stahování a bez účtu.">
+<meta property="og:site_name" content="Luštilka">
+<meta property="og:url" content="https://lustilka.cz/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://lustilka.cz/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="cs_CZ">
 <link rel="canonical" href="https://lustilka.cz/">
+<link rel="preload" href="/hrat/assets/node_modules/@expo-google-fonts/archivo-narrow/700Bold/ArchivoNarrow_700Bold.f6075d7cfd866ed6b9d80f742f4ea722.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/hrat/assets/node_modules/@expo-google-fonts/fraunces/700Bold/Fraunces_700Bold.0c859ce19af0584bccfc6941addedf34.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/hrat/assets/node_modules/@expo-google-fonts/fraunces/900Black/Fraunces_900Black.64dd2eb4f9509117d7047543a3b7c46a.ttf" as="font" type="font/ttf" crossorigin>
 <meta name="theme-color" content="#f7f2e6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Luštilka">
@@ -33,6 +39,8 @@
   input, textarea { -webkit-user-select: text; user-select: text; }
   /* on a computer: one readable column, header included, instead of a stretched phone */
   #root { display: flex; height: 100%; max-width: 720px; margin: 0 auto; }
+  /* the crosswords print their clues beside the grid (src/web/wide.ts) */
+  html[data-wide] #root { max-width: 1120px; }
   #root > * { flex: 1; }
   #boot { position: fixed; inset: 0; display: grid; place-items: center; align-content: center; gap: 1rem; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #5f594e; text-align: center; }
   #boot div { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; width: 72px; height: 72px; }
@@ -50,7 +58,7 @@
 <body>
 <div id="root"></div>
 <div id="boot"><div aria-hidden="true"><i></i><i></i><i></i><i></i></div><noscript>Luštilka potřebuje zapnutý JavaScript.</noscript></div>
-<script src="/hrat/_expo/static/js/web/entry-098c994ecadec0e7a9cf6a7016bd4514.js" defer></script>
+<script src="/hrat/_expo/static/js/web/entry-4ce5857728be613ec97971a6f852b759.js" defer></script>
 <script>
 if ("serviceWorker" in navigator) addEventListener("load", function () { navigator.serviceWorker.register("/hrat/sw.js").catch(function () {}); });
 </script>

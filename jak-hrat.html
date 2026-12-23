@@ -15,10 +15,11 @@
 <meta name="theme-color" content="#f7f2e6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.png">
+<link rel="preload" href="fonts/Fraunces_900Black.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  @font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
-  @font-face { font-family: "Fraunces"; font-weight: 700; src: url(fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
-  @font-face { font-family: "Archivo Narrow"; font-weight: 700; src: url(fonts/ArchivoNarrow_700Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/Fraunces_900Black.woff2) format("woff2"), url(fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fraunces"; font-weight: 700; src: url(fonts/Fraunces_700Bold.woff2) format("woff2"), url(fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Archivo Narrow"; font-weight: 700; src: url(fonts/ArchivoNarrow_700Bold.woff2) format("woff2"), url(fonts/ArchivoNarrow_700Bold.ttf) format("truetype"); font-display: swap; }
   :root { --bg: #f7f2e6; --surface: #fffcf5; --ink: #191813; --muted: #5f594e; --faint: #756e62; --rule: #e1d8c4; --green: #0b7353;
     --c1: #1f5bab; --c2: #0e7058; --c3: #447a1f; --c4: #a3550a; --c5: #7a3fae; --c6: #0a6f80; --c7: #c03a2c; --c8: #3e58b0; }
   @media (prefers-color-scheme: dark) {
@@ -87,48 +88,56 @@
     <p>Mini křížovka 5×5 podle tradice švédské křížovky.</p>
     <ul><li>Vyber políčko a piš. Dalším ťuknutím změníš směr na vodorovný nebo svislý.</li><li>Píše se bez háčků a čárek, A platí za Á. Po vyřešení uvidíš slova i s nimi.</li><li>CH jsou dvě písmena ve dvou políčkách.</li></ul>
     <p><b>Tip:</b> Začni nejkratšími hesly. Každé písmeno, které sedí, ti pomůže s heslem v druhém směru.</p>
+    <p><a href="hrat/crossword">Hrát dnešní hru: Křížovka</a> · <a href="hry/krizovka">Příklad a další tipy</a></p>
   </section>
   <section id="megakrizovka">
     <h3 style="color:var(--c2)">MegaKřížovka</h3>
     <p>Velká křížovka 9×12 na delší chvíli.</p>
     <ul><li>Pravidla jsou stejná jako u malé křížovky, legendy jsou kratší a těžší.</li><li>Hesla mohou být i dvoupísmenná: zkratky, jména a místa.</li></ul>
     <p><b>Tip:</b> Projdi nejdřív všechny legendy a vyplň jen to, co víš jistě. Mřížka se pak otevře sama.</p>
+    <p><a href="hrat/megakrizovka">Hrát dnešní hru: MegaKřížovka</a> · <a href="hry/velka-krizovka">Příklad a další tipy</a></p>
   </section>
   <section id="slovo-dne">
     <h3 style="color:var(--c3)">Slovo dne</h3>
     <p>Uhodni české slovo o pěti písmenech na šest pokusů.</p>
     <ul><li>Zelené písmeno sedí na svém místě.</li><li>Žluté písmeno ve slově je, ale jinde. Šedé v něm není.</li><li>Píše se bez háčků a čárek.</li></ul>
     <p><b>Tip:</b> První slovo vyber tak, aby mělo pět různých písmen a aspoň dvě samohlásky.</p>
+    <p><a href="hrat/wordle">Hrát dnešní hru: Slovo dne</a> · <a href="hry/slovo-dne">Příklad a další tipy</a></p>
   </section>
   <section id="cisla">
     <h3 style="color:var(--c4)">Čísla</h3>
     <p>Mini sudoku 6×6.</p>
     <ul><li>Doplň čísla 1 až 6 tak, aby byla v každém řádku, sloupci i bloku 2×3 právě jednou.</li><li>Předvyplněná čísla se nemění.</li></ul>
     <p><b>Tip:</b> Hledej řádek, sloupec nebo blok, kde chybí nejméně čísel. Tam bývá první jistota.</p>
+    <p><a href="hrat/sudoku">Hrát dnešní hru: Čísla</a> · <a href="hry/mini-sudoku">Příklad a další tipy</a></p>
   </section>
   <section id="souvislosti">
     <h3 style="color:var(--c5)">Souvislosti</h3>
     <p>Šestnáct slov, čtyři skryté skupiny po čtyřech.</p>
     <ul><li>Vyber čtyři slova, která k sobě patří, a odešli je.</li><li>Čtvrtá chyba hru ukončí.</li><li>Žlutá skupina je nejlehčí, fialová nejtěžší.</li></ul>
     <p><b>Tip:</b> Když ti do skupiny pasuje pět slov, neposílej ji hned. Jedno z nich je chyták a patří jinam.</p>
+    <p><a href="hrat/connections">Hrát dnešní hru: Souvislosti</a> · <a href="hry/souvislosti">Příklad a další tipy</a></p>
   </section>
   <section id="pocty">
     <h3 style="color:var(--c6)">Počty</h3>
     <p>Slož cílové číslo ze šesti čísel.</p>
     <ul><li>Spojuj vždy dvě čísla sčítáním, odčítáním, násobením nebo dělením.</li><li>Výsledek nahradí obě čísla a můžeš s ním počítat dál.</li><li>Mezivýsledky musí být celá kladná čísla. Všechna čísla použít nemusíš.</li></ul>
     <p><b>Tip:</b> Najdi násobek, který je cíli nejblíž, a zbytek dorovnej malými čísly.</p>
+    <p><a href="hrat/digits">Hrát dnešní hru: Počty</a> · <a href="hry/pocty">Příklad a další tipy</a></p>
   </section>
   <section id="kostky">
     <h3 style="color:var(--c7)">Kostky</h3>
     <p>Rozlož dvanáct kostek domina na desku.</p>
     <ul><li>Každá vyznačená oblast má pravidlo: číslo je součet, = znamená stejné hodnoty a ≠ různé.</li><li>Kostku přetáhni, nebo na ni ťukni a pak ťukni na dvě sousední políčka.</li></ul>
     <p><b>Tip:</b> Začni oblastmi s velmi malým nebo velmi velkým součtem. Mají nejméně možností.</p>
+    <p><a href="hrat/pips">Hrát dnešní hru: Kostky</a> · <a href="hry/kostky-domino">Příklad a další tipy</a></p>
   </section>
   <section id="dvojice">
     <h3 style="color:var(--c8)">Dvojice</h3>
     <p>Logická mřížka 8×8 se dvěma značkami. Podobné hry najdeš pod názvy binairo nebo takuzu.</p>
     <ul><li>Nikdy nesmí být tři stejné značky vedle sebe ani pod sebou.</li><li>V každém řádku a sloupci jsou čtyři ● a čtyři ○.</li><li>Žádné dva řádky ani dva sloupce nejsou stejné.</li></ul>
     <p><b>Tip:</b> Hledej dvě stejné značky vedle sebe. Na obou koncích musí být ta druhá.</p>
+    <p><a href="hrat/takuzu">Hrát dnešní hru: Dvojice</a> · <a href="hry/binairo">Příklad a další tipy</a></p>
   </section>
 
   <footer>
