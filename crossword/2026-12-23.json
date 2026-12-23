@@ -45,35 +45,35 @@
       "row": 0,
       "col": 1,
       "cells": 3,
-      "clue": "Zeus, Odin či Perun"
+      "clue": "Předmět teologie"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 5,
-      "clue": "Skoro"
+      "clue": "Bezmála"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "Už není pondělí, ale víkend je daleko"
+      "clue": "Den zasvěcený Martovi"
     },
     {
       "num": 7,
       "row": 3,
       "col": 0,
       "cells": 5,
-      "clue": "Dobrý, všechno dobré"
+      "clue": "Finále"
     },
     {
       "num": 8,
       "row": 4,
       "col": 1,
       "cells": 3,
-      "clue": "Mnoho povyku pro ~"
+      "clue": "Pranic"
     }
   ],
   "down": [
@@ -82,35 +82,35 @@
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Základ paneláku"
+      "clue": "Stavební hmota"
     },
     {
       "num": 2,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "Galerie ho vystavuje"
+      "clue": "Ars (lat.)"
     },
     {
       "num": 3,
       "row": 0,
       "col": 3,
       "cells": 5,
-      "clue": "Werich či Menzel"
+      "clue": "Člen činohry"
     },
     {
       "num": 4,
       "row": 1,
       "col": 0,
       "cells": 3,
-      "clue": "Sádlo i olej"
+      "clue": "Lipid"
     },
     {
       "num": 5,
       "row": 1,
       "col": 4,
       "cells": 3,
-      "clue": "Záhon s ním na jaře ožije"
+      "clue": "Zahradnické nářadí"
     }
   ]
 }

@@ -45,35 +45,35 @@
       "row": 0,
       "col": 0,
       "cells": 4,
-      "clue": "Prokrustovo"
+      "clue": "Lůžko (kniž.)"
     },
     {
       "num": 5,
       "row": 1,
       "col": 0,
       "cells": 4,
-      "clue": "Nesuďte podle něj knihu"
+      "clue": "Pouzdro"
     },
     {
       "num": 6,
       "row": 2,
       "col": 0,
       "cells": 5,
-      "clue": "~ se jako tele na nová vrata"
+      "clue": "Žasnout (~ se)"
     },
     {
       "num": 8,
       "row": 3,
       "col": 1,
       "cells": 4,
-      "clue": "Babí přichází v září"
+      "clue": "Období od slunovratu do rovnodennosti"
     },
     {
       "num": 9,
       "row": 4,
       "col": 1,
       "cells": 4,
-      "clue": "Persie"
+      "clue": "Někdejší Persie"
     }
   ],
   "down": [
@@ -82,21 +82,21 @@
       "row": 0,
       "col": 0,
       "cells": 3,
-      "clue": "Titanic"
+      "clue": "Plavidlo"
     },
     {
       "num": 2,
       "row": 0,
       "col": 1,
       "cells": 5,
-      "clue": "Zrní na poli"
+      "clue": "Pšenice, žito či oves"
     },
     {
       "num": 3,
       "row": 0,
       "col": 2,
       "cells": 5,
-      "clue": "~ zní: nevinen"
+      "clue": "Konečný úsudek"
     },
     {
       "num": 4,
@@ -110,7 +110,7 @@
       "row": 2,
       "col": 4,
       "cells": 3,
-      "clue": "Zvuk ladičky"
+      "clue": "Zvuk určité výšky"
     }
   ]
 }
