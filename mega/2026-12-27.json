@@ -1,0 +1,466 @@
+{
+  "id": "2026-12-27",
+  "date": "2026-12-27",
+  "rows": 12,
+  "cols": 9,
+  "grid": [
+    [
+      "#",
+      "T",
+      "U",
+      "#",
+      "#",
+      "C",
+      "O",
+      "Z",
+      "#"
+    ],
+    [
+      "N",
+      "A",
+      "S",
+      "#",
+      "M",
+      "U",
+      "S",
+      "E",
+      "T"
+    ],
+    [
+      "H",
+      "L",
+      "A",
+      "V",
+      "A",
+      "#",
+      "M",
+      "U",
+      "Z"
+    ],
+    [
+      "L",
+      "I",
+      "#",
+      "O",
+      "S",
+      "A",
+      "#",
+      "S",
+      "N"
+    ],
+    [
+      "#",
+      "R",
+      "A",
+      "D",
+      "O",
+      "S",
+      "T",
+      "#",
+      "#"
+    ],
+    [
+      "T",
+      "E",
+      "L",
+      "O",
+      "#",
+      "T",
+      "E",
+      "S",
+      "T"
+    ],
+    [
+      "O",
+      "K",
+      "A",
+      "P",
+      "#",
+      "A",
+      "D",
+      "A",
+      "M"
+    ],
+    [
+      "#",
+      "#",
+      "N",
+      "A",
+      "V",
+      "R",
+      "A",
+      "T",
+      "#"
+    ],
+    [
+      "C",
+      "I",
+      "#",
+      "D",
+      "A",
+      "T",
+      "#",
+      "E",
+      "S"
+    ],
+    [
+      "T",
+      "R",
+      "S",
+      "#",
+      "T",
+      "E",
+      "P",
+      "L",
+      "A"
+    ],
+    [
+      "K",
+      "A",
+      "U",
+      "Z",
+      "A",
+      "#",
+      "V",
+      "I",
+      "D"
+    ],
+    [
+      "#",
+      "N",
+      "D",
+      "R",
+      "#",
+      "#",
+      "C",
+      "T",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 2,
+      "clue": "Zde (hovor.)"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 5,
+      "cells": 3,
+      "clue": "Vztažné zájmeno"
+    },
+    {
+      "num": 6,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Přivlastňovací zájmeno (my)"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 4,
+      "cells": 5,
+      "clue": "Být nucen"
+    },
+    {
+      "num": 9,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Caput (lat.)"
+    },
+    {
+      "num": 11,
+      "row": 2,
+      "col": 6,
+      "cells": 3,
+      "clue": "Vir (lat.)"
+    },
+    {
+      "num": 12,
+      "row": 3,
+      "col": 0,
+      "cells": 2,
+      "clue": "Chem. zn. lithia"
+    },
+    {
+      "num": 13,
+      "row": 3,
+      "col": 3,
+      "cells": 3,
+      "clue": "Přímka souměrnosti"
+    },
+    {
+      "num": 15,
+      "row": 3,
+      "col": 7,
+      "cells": 2,
+      "clue": "Chem. zn. cínu"
+    },
+    {
+      "num": 16,
+      "row": 4,
+      "col": 1,
+      "cells": 6,
+      "clue": "Veselí"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 0,
+      "cells": 4,
+      "clue": "Organismus"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 5,
+      "cells": 4,
+      "clue": "Zkouška"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 0,
+      "cells": 4,
+      "clue": "Žlab na dešťovou vodu"
+    },
+    {
+      "num": 24,
+      "row": 6,
+      "col": 5,
+      "cells": 4,
+      "clue": "První člověk"
+    },
+    {
+      "num": 25,
+      "row": 7,
+      "col": 2,
+      "cells": 6,
+      "clue": "Příchod zpět"
+    },
+    {
+      "num": 27,
+      "row": 8,
+      "col": 0,
+      "cells": 2,
+      "clue": "Nebo (kniž.)"
+    },
+    {
+      "num": 29,
+      "row": 8,
+      "col": 3,
+      "cells": 3,
+      "clue": "Věnovat"
+    },
+    {
+      "num": 30,
+      "row": 8,
+      "col": 7,
+      "cells": 2,
+      "clue": "Kód Španělska"
+    },
+    {
+      "num": 32,
+      "row": 9,
+      "col": 0,
+      "cells": 3,
+      "clue": "Drn"
+    },
+    {
+      "num": 34,
+      "row": 9,
+      "col": 4,
+      "cells": 5,
+      "clue": "Řeka Karlových Varů"
+    },
+    {
+      "num": 36,
+      "row": 10,
+      "col": 0,
+      "cells": 5,
+      "clue": "Aféra"
+    },
+    {
+      "num": 38,
+      "row": 10,
+      "col": 6,
+      "cells": 3,
+      "clue": "Slovesný ~"
+    },
+    {
+      "num": 39,
+      "row": 11,
+      "col": 1,
+      "cells": 3,
+      "clue": "Východní Německo (zkr.)"
+    },
+    {
+      "num": 40,
+      "row": 11,
+      "col": 6,
+      "cells": 2,
+      "clue": "Veřejnoprávní televize (zkr.)"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 7,
+      "clue": "Podšálek"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 3,
+      "clue": "Severoamerická federace (zkr.)"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 5,
+      "cells": 2,
+      "clue": "Chem. zn. mědi"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 6,
+      "cells": 3,
+      "clue": "Sudá číslovka"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 7,
+      "cells": 4,
+      "clue": "Vládce Olympu"
+    },
+    {
+      "num": 6,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Zámořská hokejová soutěž (zkr.)"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 4,
+      "cells": 4,
+      "clue": "Řeznický artikl"
+    },
+    {
+      "num": 8,
+      "row": 1,
+      "col": 8,
+      "cells": 3,
+      "clue": "To znamená (zkr.)"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 3,
+      "cells": 7,
+      "clue": "Kaskáda"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 5,
+      "cells": 7,
+      "clue": "Fénická bohyně lásky"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 2,
+      "cells": 4,
+      "clue": "Turing křestním jménem"
+    },
+    {
+      "num": 18,
+      "row": 4,
+      "col": 6,
+      "cells": 4,
+      "clue": "Tudíž (hovor.)"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 0,
+      "cells": 2,
+      "clue": "Ono"
+    },
+    {
+      "num": 21,
+      "row": 5,
+      "col": 7,
+      "cells": 7,
+      "clue": "Družice"
+    },
+    {
+      "num": 22,
+      "row": 5,
+      "col": 8,
+      "cells": 2,
+      "clue": "Chem. zn. thulia"
+    },
+    {
+      "num": 26,
+      "row": 7,
+      "col": 4,
+      "cells": 4,
+      "clue": "Obvazový materiál"
+    },
+    {
+      "num": 27,
+      "row": 8,
+      "col": 0,
+      "cells": 3,
+      "clue": "Tisková kancelář (zkr.)"
+    },
+    {
+      "num": 28,
+      "row": 8,
+      "col": 1,
+      "cells": 4,
+      "clue": "Někdejší Persie"
+    },
+    {
+      "num": 31,
+      "row": 8,
+      "col": 8,
+      "cells": 3,
+      "clue": "Výsadba ovocných stromů"
+    },
+    {
+      "num": 33,
+      "row": 9,
+      "col": 2,
+      "cells": 3,
+      "clue": "Bednářův výrobek"
+    },
+    {
+      "num": 35,
+      "row": 9,
+      "col": 6,
+      "cells": 3,
+      "clue": "Plast (zkr.)"
+    },
+    {
+      "num": 37,
+      "row": 10,
+      "col": 3,
+      "cells": 2,
+      "clue": "Chem. zn. zirkonia"
+    }
+  ]
+}

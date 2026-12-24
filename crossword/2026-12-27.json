@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-27",
+  "date": "2026-12-27",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "L",
+      "U",
+      "P",
+      "A"
+    ],
+    [
+      "#",
+      "O",
+      "S",
+      "E",
+      "L"
+    ],
+    [
+      "S",
+      "V",
+      "I",
+      "C",
+      "E"
+    ],
+    [
+      "M",
+      "I",
+      "L",
+      "E",
+      "#"
+    ],
+    [
+      "S",
+      "T",
+      "I",
+      "T",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Zvětšovací sklo"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Ušatý lichokopytník"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Zdroj světla s knotem"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Anglická délková míra"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 0,
+      "cells": 4,
+      "clue": "Zbraň obranná"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Provozovat myslivost"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Vynaložená námaha"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Otisk ve vosku"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 4,
+      "cells": 3,
+      "clue": "Odporovací spojka"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Krátká textová zpráva (zkr.)"
+    }
+  ]
+}
