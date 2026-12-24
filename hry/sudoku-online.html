@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudoku online zdarma: lehké, střední i těžké | Luštilka</title>
+<meta name="description" content="Sudoku 9×9 online zdarma, lehké, střední i těžké. Každý den nové, další kdykoli chceš. S poznámkami a nápovědou, bez reklam a bez registrace.">
+<meta property="og:title" content="Sudoku online zdarma: lehké, střední i těžké">
+<meta property="og:description" content="Sudoku 9×9 online zdarma, lehké, střední i těžké. Každý den nové, další kdykoli chceš. S poznámkami a nápovědou, bez reklam a bez registrace.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Luštilka">
+<meta property="og:url" content="https://lustilka.cz/hry/sudoku-online">
+<meta property="og:image" content="https://lustilka.cz/og.png">
+<meta property="og:locale" content="cs_CZ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lustilka.cz/hry/sudoku-online">
+<meta name="theme-color" content="#f7f2e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" href="/fonts/Fraunces_900Black.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Luštilka","item":"https://lustilka.cz/"},{"@type":"ListItem","position":2,"name":"Jak hrát","item":"https://lustilka.cz/jak-hrat.html"},{"@type":"ListItem","position":3,"name":"Sudoku online","item":"https://lustilka.cz/hry/sudoku-online"}]}</script>
+<style>
+  @font-face { font-family: "Fraunces"; font-weight: 900; src: url(/fonts/Fraunces_900Black.woff2) format("woff2"), url(/fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fraunces"; font-weight: 700; src: url(/fonts/Fraunces_700Bold.woff2) format("woff2"), url(/fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Archivo Narrow"; font-weight: 700; src: url(/fonts/ArchivoNarrow_700Bold.woff2) format("woff2"), url(/fonts/ArchivoNarrow_700Bold.ttf) format("truetype"); font-display: swap; }
+  :root { --bg: #f7f2e6; --surface: #fffcf5; --ink: #191813; --muted: #5f594e; --faint: #756e62; --rule: #e1d8c4; --green: #0b7353;
+    --c1: #1f5bab; --c2: #0e7058; --c3: #447a1f; --c4: #a3550a; --c5: #7a3fae; --c6: #0a6f80; --c7: #c03a2c; --c8: #3e58b0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15140f; --surface: #1d1c16; --ink: #f1ece0; --muted: #b5ad9c; --faint: #8b8372; --rule: #33302a; --green: #3fc49a;
+      --c1: #6aa8f0; --c2: #4fcaa5; --c3: #9fd25f; --c4: #f0a948; --c5: #c08ef0; --c6: #4cc6d8; --c7: #f2806f; --c8: #8fa8f0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  .eyebrow, .label { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .78rem; color: var(--muted); }
+  .masthead { display: flex; align-items: center; gap: .8rem; margin: .3rem 0 .6rem; }
+  .logo { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; width: 40px; height: 40px; flex: none; }
+  .logo i { background: var(--ink); border-radius: 3px; }
+  .logo i:nth-child(2) { background: var(--green); }
+  h1 { font-family: "Fraunces", Georgia, serif; font-weight: 900; font-size: clamp(2.3rem, 8vw, 3.3rem); letter-spacing: -.03em; line-height: 1.05; margin: 0; }
+  .rule { height: 3px; background: var(--ink); margin: .8rem 0 1.4rem; }
+  .lede { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.2rem; }
+  .stores { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.4rem 0 .4rem; }
+  .store { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.2rem; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: .85rem; }
+  .store.soon { border-style: dashed; color: var(--muted); border-color: var(--faint); }
+  .note { color: var(--faint); font-size: .9rem; margin: 0; }
+  h2 { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--ink); padding-top: .6rem; margin: 2.6rem 0 .4rem; }
+  ol.games { list-style: none; padding: 0; margin: 0; }
+  ol.games li { display: grid; grid-template-columns: 2.2rem 1fr; align-items: baseline; padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  .num { font-family: "Archivo Narrow", sans-serif; font-weight: 700; color: var(--faint); font-size: .9rem; }
+  .game { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.3rem; }
+  .sub { color: var(--muted); font-size: .95rem; display: block; }
+  ul.facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0 1.5rem; }
+  ul.facts li { padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  ul.facts b { font-family: "Fraunces", Georgia, serif; font-weight: 700; display: block; font-size: 1.08rem; }
+  .share { background: var(--surface); border: 1px solid var(--rule); padding: 1rem 1.1rem; font-family: ui-monospace, Menlo, monospace; font-size: .95rem; white-space: pre-line; margin: .6rem 0 0; }
+  .try { background: var(--surface); border: 1px solid var(--rule); padding: 1.1rem; margin: .6rem 0 0; }
+  .try p { margin: 0 0 .8rem; }
+  .board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .board button { min-width: 0; min-height: 56px; padding: 0 2px; border: 1px solid var(--rule); border-radius: 6px; background: var(--bg); color: var(--ink); font: 700 clamp(.62rem, 2.9vw, .95rem) "Archivo Narrow", sans-serif; cursor: pointer; }
+  .board button[aria-pressed="true"] { background: #5a594e; color: #fff; }
+  .group { grid-column: 1 / -1; border-radius: 6px; padding: .6rem; text-align: center; color: #1f2230; font: 700 .9rem/1.4 "Archivo Narrow", sans-serif; }
+  .group b { display: block; font-size: 1.02rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: .9rem; }
+  .actions button { min-height: 44px; padding: 0 1.1rem; border: 1px solid var(--ink); background: none; color: var(--ink); font: 700 .85rem "Archivo Narrow", sans-serif; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+  .actions button.main { background: var(--ink); color: var(--bg); }
+  .actions button:disabled { opacity: .4; cursor: default; }
+  #say { color: var(--muted); font-size: .95rem; min-height: 1.5em; }
+  :focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+  details { border-bottom: 1px solid var(--rule); padding: .8rem 0; }
+  summary { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.08rem; cursor: pointer; }
+  details p { margin: .5rem 0 0; }
+  main a { color: var(--green); }
+  main a.store { color: var(--ink); }
+  footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
+  footer a { color: var(--muted); }
+  h3 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.5rem; margin: 0 0 .2rem; }
+  section { padding: 1.3rem 0; border-bottom: 1px solid var(--rule); }
+  section p, section ul { margin: .4rem 0; }
+  main a.store.play { background: var(--ink); color: var(--bg); }
+  ol.steps { padding-left: 1.3rem; }
+  ol.steps li, ul.rules li { margin: .35rem 0; }
+  figure { margin: 1rem 0; }
+  figcaption { color: var(--muted); font-size: .95rem; margin-top: .6rem; }
+  .grid { display: grid; gap: 4px; width: max-content; margin: 0 0 6px; }
+  .grid span { display: grid; place-items: center; width: min(2.5rem, 9vw); height: min(2.5rem, 9vw); border: 1px solid var(--rule); background: var(--surface); font: 700 1.1rem "Archivo Narrow", sans-serif; }
+  .grid .hit { background: #3f7a2a; color: #fff; }
+  .grid .near { background: #8a6a00; color: #fff; }
+  .grid .miss { background: #5a594e; color: #fff; }
+  .grid .new { outline: 3px solid var(--green); outline-offset: -3px; }
+  .grid .right { margin-right: 6px; }
+  .grid .below { margin-bottom: 6px; }
+  .words { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: 6px; }
+  .words span { display: grid; place-items: center; min-height: 2.8rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--surface); font: 700 .95rem "Archivo Narrow", sans-serif; }
+  .words .new { border: 2px solid var(--green); }
+  ul.others { padding-left: 1.2rem; }
+
+  #game[hidden], #end[hidden] { display: none; }
+  .bar { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0; }
+  .bar button, .bar select { min-height: 44px; padding: 0 .9rem; border: 1px solid var(--ink); border-radius: 0; background: none; color: var(--ink); font: 700 .85rem "Archivo Narrow", sans-serif; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; }
+  .bar button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .bar button:disabled { opacity: .4; cursor: default; }
+  #say { margin: .4rem 0; }
+  #end { background: var(--surface); border: 1px solid var(--rule); padding: 1rem 1.1rem; margin: 1rem 0; }
+  #end p { margin: 0 0 .8rem; }
+  @media print {
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --muted: #000; --faint: #000; --rule: #777; }
+    .lede, .note, .bar, #pad, #say, #end, #left, .eyebrow, .rest-of-page, footer { display: none !important; }
+    main { padding: 0; }
+  }
+
+  #board { display: grid; grid-template-columns: repeat(9, 1fr); width: min(100%, 30rem); aspect-ratio: 1; border: 2px solid var(--ink); margin: .6rem 0; }
+  #board button { min-width: 0; min-height: 0; padding: 0; border: 0; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); border-radius: 0; background: var(--surface); color: var(--c1); font: 700 clamp(1.1rem, 5.2vw, 1.7rem)/1 "Archivo Narrow", sans-serif; cursor: pointer; touch-action: manipulation; }
+  #board .r { border-right: 2px solid var(--ink); }
+  #board .b { border-bottom: 2px solid var(--ink); }
+  #board .given { color: var(--ink); }
+  #board .near { background: var(--bg); }
+  #board .same { background: color-mix(in srgb, var(--c4) 22%, var(--surface)); }
+  #board .on { outline: 3px solid var(--c4); outline-offset: -3px; position: relative; }
+  #board .bad { color: var(--c7); text-decoration: underline; }
+  #board .notes { font-size: clamp(.55rem, 2.3vw, .75rem); line-height: 1.15; color: var(--muted); }
+  #pad { display: grid; grid-template-columns: repeat(9, 1fr); gap: 4px; width: min(100%, 30rem); }
+  #pad button { min-width: 0; min-height: 52px; padding: 0; border: 1px solid var(--ink); background: var(--surface); color: var(--ink); font: 700 1.4rem "Archivo Narrow", sans-serif; cursor: pointer; touch-action: manipulation; }
+  #pad button:disabled { opacity: .25; }
+  @media print { #board button { background: #fff !important; outline: 0 !important; color: #000 !important; } #board .notes { color: transparent !important; } }
+</style>
+<script src="/navsteva.js" async></script>
+</head>
+<body>
+<main>
+  <div class="eyebrow"><a href="/">Luštilka</a> · <a href="/jak-hrat.html">Jak hrát</a></div>
+  <h1 style="color:var(--c4)">Sudoku online</h1>
+  <div class="rule"></div>
+  <p class="lede">Klasické sudoku 9×9 ve třech obtížnostech. Každý den nové, a když nestačí, dostaneš hned další.</p>
+  <noscript><p>Sudoku potřebuje zapnutý JavaScript. Bez něj si můžeš <a href="/hry/sudoku-k-tisku">sudoku vytisknout</a>.</p></noscript>
+  <div id="game" hidden>
+    <div class="bar" id="levels"><button type="button" data-level="lehke">Lehké</button><button type="button" data-level="stredni">Střední</button><button type="button" data-level="tezke">Těžké</button></div>
+    <div class="label" id="which"></div>
+    <div id="board" role="group" aria-label="Sudoku 9×9"></div>
+    <div id="pad"></div>
+    <div id="say" role="status"></div>
+    <div id="end" hidden><p>Hotovo, správně! Každý den máme i osm dalších hádanek: křížovku, Slovo dne, Souvislosti a další.</p><a class="store play" href="/hrat/">Dnešní hádanky v Luštilce</a></div>
+    <div class="bar"><button type="button" id="pencil" aria-pressed="false">Tužka</button><button type="button" id="erase">Smazat</button><button type="button" id="back">Zpět</button><button type="button" id="hint">Napovědět</button><button type="button" id="fresh">Nové</button><button type="button" id="print">Vytisknout</button></div>
+  </div>
+  <div class="rest-of-page">
+  <h2>Pravidla sudoku</h2>
+  <ul class="rules"><li>Doplň do prázdných políček čísla 1 až 9.</li><li>V každém řádku, v každém sloupci a v každém čtverci 3×3 je každé číslo právě jednou.</li><li>Každé zadání má jediné řešení.</li></ul>
+
+  <h2>Jak na sudoku krok za krokem</h2>
+  <ol class="steps"><li><b>Jediné možné číslo.</b> Vyber políčko, které má kolem sebe hodně vyplněných čísel, a vyškrtej všechna z jeho řádku, sloupce a čtverce. Když zbude jedno, patří sem.</li><li><b>Jediné možné místo.</b> Vezmi jedno číslo a hledej ve čtverci 3×3, kam se ještě vejde. Řádky a sloupce, které už ho mají, odpadají.</li><li><b>Tužka.</b> Zapni ji a zapiš si do políček, co připadá v úvahu. Po každém doplněném čísle poznámky ubývají samy.</li><li><b>Dvojice.</b> Když dvě políčka v řádku mohou obsahovat jen stejná dvě čísla, žádné jiné políčko toho řádku je mít nemůže.</li></ol>
+  <p>Na lehké a střední sudoku v Luštilce stačí první dva kroky. Těžké vždycky chce i něco navíc.</p>
+
+  <h2>K vytištění a pro kratší chvíle</h2>
+  <ul class="others"><li><a href="/hry/sudoku-k-tisku">Sudoku k vytištění v PDF, i pro děti</a></li><li><a href="/hry/mini-sudoku">Mini sudoku 6×6 na pár minut</a></li><li><a href="/hry/osmismerky">Osmisměrky online</a></li><li><a href="/hry/binairo">Binairo, logická hra se dvěma značkami</a></li></ul>
+
+  <h2>Časté otázky</h2>
+  <h3>Je sudoku zdarma?</h3>
+  <p>Ano. Nemá reklamy ani placené funkce a nemusíš se registrovat. Rozehrané sudoku zůstane uložené v tvém prohlížeči.</p>
+  <h3>Kolik sudoku tu je?</h3>
+  <p>Každý den tři nová, pro každou obtížnost jedno. Tlačítkem Nové dostaneš další, kolikrát chceš.</p>
+  <h3>Co znamenají červená čísla?</h3>
+  <p>Stejné číslo je v řádku, sloupci nebo čtverci dvakrát. Jedno z nich je špatně.</p>
+  <h3>Čím se liší lehké a těžké sudoku?</h3>
+  <p>Lehké má na začátku 40 vyplněných čísel, střední kolem 31 a těžké jen kolem 24. U těžkého navíc nestačí nejjednodušší postupy.</p>
+  </div>
+  <script>
+(() => {
+// Classic sudoku: dealing and solving. Runs in the page (inlined by build-pages.mjs, which drops
+// the word "export") and in Node, where the printable sheets are made. n is 4, 6 or 9.
+const BOX = { 4: [2, 2], 6: [2, 3], 9: [3, 3] };
+
+/** For every cell, the other cells of its row, column and box. */
+const PEERS = {};
+function peers(n) {
+  if (PEERS[n]) return PEERS[n];
+  const [h, w] = BOX[n];
+  const box = (i) => Math.floor(Math.floor(i / n) / h) * n + Math.floor((i % n) / w);
+  const cells = [...Array(n * n).keys()];
+  return (PEERS[n] = cells.map((i) => cells.filter((j) => j !== i && (Math.floor(i / n) === Math.floor(j / n) || i % n === j % n || box(i) === box(j)))));
+}
+
+function options(board, i, n) {
+  let mask = (1 << (n + 1)) - 2;
+  for (const j of peers(n)[i]) mask &= ~(1 << board[j]);
+  return mask;
+}
+const bits = (m) => {
+  let c = 0;
+  for (; m; m &= m - 1) c++;
+  return c;
+};
+
+/** Up to `limit` solutions, trying the values in the order `values` gives. */
+function solve(board, n, limit = 2, values = () => [...Array(n).keys()].map((v) => v + 1)) {
+  const b = [...board], found = [];
+  (function go() {
+    let at = -1, best = 99, mask = 0;
+    for (let i = 0; i < b.length; i++) {
+      if (b[i]) continue;
+      const m = options(b, i, n), c = bits(m);
+      if (c < best) [at, best, mask] = [i, c, m];
+      if (c < 2) break;
+    }
+    if (at < 0) return void found.push([...b]);
+    for (const v of values()) {
+      if (!(mask & (1 << v))) continue;
+      b[at] = v;
+      go();
+      b[at] = 0;
+      if (found.length >= limit) return;
+    }
+  })();
+  return found;
+}
+
+/** Can it be finished with single candidates alone (the only value for a cell, the only cell for a value)? */
+function bySingles(board, n) {
+  const b = [...board], P = peers(n);
+  for (let moved = true; moved; ) {
+    moved = false;
+    for (let i = 0; i < b.length; i++) {
+      if (b[i]) continue;
+      const m = options(b, i, n);
+      if (bits(m) === 1) {
+        b[i] = 31 - Math.clz32(m);
+        moved = true;
+        continue;
+      }
+      const row = P[i].filter((j) => Math.floor(j / n) === Math.floor(i / n));
+      const col = P[i].filter((j) => j % n === i % n);
+      const box = boxOf(i, n);
+      for (const unit of [row, col, box]) {
+        let rest = m;
+        for (const j of unit) if (!b[j]) rest &= ~options(b, j, n);
+        if (bits(rest) === 1) {
+          b[i] = 31 - Math.clz32(rest);
+          moved = true;
+          break;
+        }
+      }
+    }
+  }
+  return b.every(Boolean);
+}
+function boxOf(i, n) {
+  const [h, w] = BOX[n], r = Math.floor(i / n / h) * h, c = Math.floor((i % n) / w) * w;
+  return [...Array(n).keys()].map((k) => (r + Math.floor(k / w)) * n + c + (k % w)).filter((j) => j !== i);
+}
+
+const LEVELS = { lehke: { givens: 40, singles: true }, stredni: { givens: 31, singles: true }, tezke: { givens: 24, singles: false } };
+
+/** A board with exactly one solution. Easy and medium ones never need more than single candidates; hard ones do. */
+function deal(level, random = Math.random, n = 9) {
+  const shuffle = (a) => {
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  };
+  const { givens, singles } = n === 9 ? LEVELS[level] : { givens: n === 6 ? 16 : 7, singles: true };
+  for (;;) {
+    const solution = solve(Array(n * n).fill(0), n, 1, () => shuffle([...Array(n).keys()].map((v) => v + 1)))[0];
+    const board = [...solution];
+    let left = n * n;
+    for (const i of shuffle([...Array(n * n).keys()])) {
+      if (left <= givens) break;
+      const v = board[i];
+      board[i] = 0;
+      if (singles ? bySingles(board, n) : solve(board, n).length === 1) left--;
+      else board[i] = v;
+    }
+    if (n === 9 && !singles && bySingles(board, n)) continue; // turned out easy
+    if (singles && left > givens + 2) continue;
+    return { board, solution };
+  }
+}
+
+// Plays sudoku on /hry/sudoku-online. build-pages.mjs puts sudoku.mjs (deal, solve) above this.
+const KEY = "hry:sudoku", NAMES = { lehke: "lehké", stredni: "střední", tezke: "těžké" };
+const $ = (id) => document.getElementById(id);
+const board = $("board"), say = $("say");
+const today = () => new Date().toLocaleDateString("sv", { timeZone: "Europe/Prague" });
+const seeded = (text) => {
+  let s = [...text].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) | 0, 7);
+  return () => {
+    s = (s + 0x6d2b79f5) | 0;
+    let t = Math.imul(s ^ (s >>> 15), 1 | s);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+};
+let games = {}, level = "lehke", at = 0, pencil = false;
+try {
+  const kept = JSON.parse(localStorage.getItem(KEY));
+  if (kept?.games && NAMES[kept.level]) ({ games, level } = kept);
+} catch {}
+const keep = () => {
+  try { localStorage.setItem(KEY, JSON.stringify({ games, level })); } catch {}
+};
+const start = (daily) => {
+  const { board: given, solution } = deal(level, daily ? seeded(today() + level) : Math.random);
+  games[level] = { given, solution, cells: [...given], notes: Array(81).fill(0), day: daily ? today() : null, back: [] };
+  at = given.indexOf(0);
+};
+const sameUnit = (a, b) => peers(9)[a].includes(b);
+
+const cells = [...Array(81).keys()].map((i) => {
+  const el = document.createElement("button");
+  el.type = "button";
+  el.tabIndex = -1;
+  el.onclick = () => { at = i; draw(); el.focus(); };
+  if (i % 9 === 2 || i % 9 === 5) el.classList.add("r");
+  if (Math.floor(i / 9) === 2 || Math.floor(i / 9) === 5) el.classList.add("b");
+  board.append(el);
+  return el;
+});
+
+function draw() {
+  const g = games[level], done = g.cells.every((v, i) => v === g.solution[i]);
+  cells.forEach((el, i) => {
+    const v = g.cells[i], bad = v && peers(9)[i].some((j) => g.cells[j] === v);
+    el.className = el.className.replace(/ ?(given|on|near|same|bad|notes)\b/g, "");
+    if (g.given[i]) el.classList.add("given");
+    if (i === at) el.classList.add("on");
+    else if (sameUnit(at, i)) el.classList.add("near");
+    if (v && v === g.cells[at] && i !== at) el.classList.add("same");
+    if (bad) el.classList.add("bad");
+    el.tabIndex = i === at ? 0 : -1;
+    const notes = [1, 2, 3, 4, 5, 6, 7, 8, 9].filter((n) => g.notes[i] & (1 << n));
+    if (!v && notes.length) el.classList.add("notes");
+    el.textContent = v || notes.join(" ");
+    el.setAttribute("aria-label", `řádek ${Math.floor(i / 9) + 1}, sloupec ${(i % 9) + 1}: ${v ? v + (bad ? ", opakuje se" : "") : "prázdné"}`);
+  });
+  for (const b of $("levels").children) b.setAttribute("aria-pressed", b.dataset.level === level);
+  for (const b of $("pad").children) if (b.dataset.n) b.disabled = done || g.cells.filter((v) => v === +b.dataset.n).length === 9;
+  $("pencil").setAttribute("aria-pressed", pencil);
+  $("back").disabled = done || !g.back.length;
+  $("hint").disabled = $("erase").disabled = done;
+  $("which").textContent = `${g.day === today() ? "Dnešní" : "Náhodné"} sudoku, ${NAMES[level]}`;
+  $("end").hidden = !done;
+  if (done) say.textContent = "Hotovo, správně!";
+}
+function put(i, v) {
+  const g = games[level];
+  if (g.given[i]) return;
+  g.back.push([g.cells.join(""), [...g.notes]]);
+  if (g.back.length > 200) g.back.shift();
+  if (pencil && v) {
+    g.cells[i] = 0;
+    g.notes[i] ^= 1 << v;
+  } else {
+    g.cells[i] = g.cells[i] === v ? 0 : v;
+    g.notes[i] = 0;
+    if (g.cells[i]) for (const j of peers(9)[i]) g.notes[j] &= ~(1 << v);
+  }
+  say.textContent = g.cells.every(Boolean) ? "Něco nesedí. Čísla, která se opakují, jsou červená." : "";
+  keep();
+  draw();
+}
+for (let n = 1; n <= 9; n++) {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.dataset.n = b.textContent = n;
+  b.onclick = () => put(at, n);
+  $("pad").append(b);
+}
+$("erase").onclick = () => { if (games[level].cells[at] || games[level].notes[at]) put(at, 0); };
+$("pencil").onclick = () => { pencil = !pencil; draw(); };
+$("back").onclick = () => {
+  const g = games[level], last = g.back.pop();
+  if (!last) return;
+  g.cells = [...last[0]].map(Number);
+  g.notes = last[1];
+  say.textContent = "";
+  keep();
+  draw();
+};
+$("hint").onclick = () => {
+  const g = games[level];
+  const wrong = g.cells.findIndex((v, i) => v && v !== g.solution[i]);
+  if (wrong >= 0) {
+    at = wrong;
+    draw();
+    say.textContent = "Označené číslo je špatně.";
+    return;
+  }
+  if (g.cells[at]) at = g.cells.indexOf(0);
+  const was = pencil;
+  pencil = false;
+  put(at, g.solution[at]);
+  pencil = was;
+  draw();
+};
+$("fresh").onclick = () => {
+  const g = games[level], begun = g.back.length && !g.cells.every((v, i) => v === g.solution[i]);
+  // a second press starts a new one: a half-solved board is not thrown away by accident
+  if (begun && $("fresh").dataset.sure !== "1") {
+    $("fresh").dataset.sure = "1";
+    say.textContent = "Rozehrané sudoku se smaže. Stiskni Nové ještě jednou.";
+    return;
+  }
+  delete $("fresh").dataset.sure;
+  start(false);
+  say.textContent = "";
+  keep();
+  draw();
+};
+for (const b of $("levels").children)
+  b.onclick = () => {
+    level = b.dataset.level;
+    delete $("fresh").dataset.sure;
+    if (!games[level]) start(true);
+    at = Math.max(0, games[level].cells.indexOf(0));
+    say.textContent = "";
+    keep();
+    draw();
+  };
+board.onkeydown = (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const step = { ArrowUp: -9, ArrowDown: 9, ArrowLeft: -1, ArrowRight: 1 }[e.key];
+  if (step) at = (at + step + 81) % 81;
+  else if (/^[1-9]$/.test(e.key)) put(at, +e.key);
+  else if (e.key === "Backspace" || e.key === "Delete" || e.key === "0") $("erase").click();
+  else return;
+  e.preventDefault();
+  draw();
+  cells[at].focus();
+};
+$("print").onclick = () => print();
+// yesterday's daily board that nobody touched gives way to today's
+for (const [l, g] of Object.entries(games)) if (g.day && g.day !== today() && (!g.back.length || g.cells.every((v, i) => v === g.solution[i]))) delete games[l];
+if (!games[level]) start(true);
+at = Math.max(0, games[level].cells.indexOf(0));
+$("game").hidden = false;
+draw();
+
+})();
+</script>
+
+  <footer><p><a href="/">Úvodní stránka Luštilky</a> · <a href="/privacy.html">Zásady ochrany osobních údajů</a></p></footer>
+</main>
+<script>
+try {
+  if (!localStorage.getItem("app:onboarded")) for (const a of document.querySelectorAll('a.play[href="/hrat/"]')) a.href = "/hrat/wordle";
+} catch {}
+</script>
+</body>
+</html>

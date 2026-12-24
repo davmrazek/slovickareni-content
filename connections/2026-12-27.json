@@ -1,0 +1,42 @@
+{
+  "id": "conn-375",
+  "groups": [
+    {
+      "name": "Stroje na stavbě",
+      "words": [
+        "JEŘÁB",
+        "BAGR",
+        "MÍCHAČKA",
+        "BULDOZER"
+      ]
+    },
+    {
+      "name": "Na pušce",
+      "words": [
+        "KOHOUTEK",
+        "MUŠKA",
+        "HLAVEŇ",
+        "SPOUŠŤ"
+      ]
+    },
+    {
+      "name": "Noční ___",
+      "words": [
+        "MŮRA",
+        "STOLEK",
+        "KLID",
+        "SMĚNA"
+      ]
+    },
+    {
+      "name": "Pije, spí, kouří a jí jako ___",
+      "words": [
+        "DUHA",
+        "DUDEK",
+        "KOMÍN",
+        "VRABEC"
+      ]
+    }
+  ],
+  "date": "2026-12-27"
+}
