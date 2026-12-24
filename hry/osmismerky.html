@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Osmisměrky online zdarma, česky a s tajenkou | Luštilka</title>
-<meta name="description" content="Osmisměrky online zdarma: 12 témat od Vánoc po pohádky, všechny česky a s tajenkou. Na telefonu i na počítači, i k vytištění. Bez registrace.">
+<meta name="description" content="Osmisměrky online zdarma, kolik jich chceš. Česky a s tajenkou, 12 témat od Vánoc po pohádky. Na telefonu, na počítači i k vytištění.">
 <meta property="og:title" content="Osmisměrky online zdarma, česky a s tajenkou">
-<meta property="og:description" content="Osmisměrky online zdarma: 12 témat od Vánoc po pohádky, všechny česky a s tajenkou. Na telefonu i na počítači, i k vytištění. Bez registrace.">
+<meta property="og:description" content="Osmisměrky online zdarma, kolik jich chceš. Česky a s tajenkou, 12 témat od Vánoc po pohádky. Na telefonu, na počítači i k vytištění.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Luštilka">
 <meta property="og:url" content="https://lustilka.cz/hry/osmismerky">
@@ -110,7 +110,7 @@
     main { padding: 0; }
   }
 
-  #letters { display: grid; gap: 2px; width: min(100%, 30rem); margin: .6rem 0; touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
+  #letters { display: grid; gap: 2px; -webkit-tap-highlight-color: transparent; width: min(100%, 30rem); margin: .6rem 0; touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
   #letters span { display: grid; place-items: center; aspect-ratio: 1; background: var(--surface); font: 700 clamp(1rem, 4.8vw, 1.45rem)/1 "Archivo Narrow", sans-serif; }
   #letters .hit { background: color-mix(in srgb, var(--c2) 30%, var(--surface)); }
   #letters .line { background: var(--c2); color: var(--bg); }
@@ -127,10 +127,10 @@
   <div class="eyebrow"><a href="/">Luštilka</a> · <a href="/jak-hrat.html">Jak hrát</a></div>
   <h1 style="color:var(--c2)">Osmisměrky online</h1>
   <div class="rule"></div>
-  <p class="lede">Najdi v mřížce všechna slova ze seznamu. Písmena, která zbydou, dají dohromady tajenku.</p>
+  <p class="lede">Najdi v mřížce všechna slova ze seznamu. Písmena, která zbydou, dají tajenku. Až ji budeš mít, dostaneš další.</p>
   <noscript><p>Online osmisměrka potřebuje zapnutý JavaScript. Bez něj si můžeš <a href="/hry/osmismerky-k-tisku">osmisměrky vytisknout</a>.</p></noscript>
   <div id="game" hidden>
-    <div class="bar"><select id="pick" aria-label="Téma"></select><button type="button" id="print">Vytisknout</button></div>
+    <div class="bar"><select id="pick" aria-label="Téma"></select><button type="button" id="fresh">Nová</button><button type="button" id="print">Tisk</button></div>
     <div class="label" id="theme"></div>
     <div id="letters"></div>
     <div id="say" role="status">&nbsp;</div>
@@ -154,6 +154,8 @@
   <h2>Časté otázky</h2>
   <h3>Jsou osmisměrky zdarma?</h3>
   <p>Ano. Nemají reklamy, nic se nestahuje a nemusíš se registrovat. Nalezená slova zůstanou uložená v tvém prohlížeči.</p>
+  <h3>Kolik osmisměrek tu je?</h3>
+  <p>Kolik chceš. Vyber si téma a tlačítkem Nová dostaneš pokaždé jinou mřížku, jiná slova i jinou tajenku.</p>
   <h3>Mají slova háčky a čárky?</h3>
   <p>Ano, v mřížce jsou stejně jako v seznamu. E a Ě jsou tedy dvě různá písmena.</p>
   <h3>Hodí se pro seniory a děti?</h3>
@@ -162,8 +164,146 @@
   <script>
 (() => {
 const BOARDS = [{"theme":"Vánoce","slug":"vanoce","tajenka":"ŠŤASTNÉ A VESELÉ VÁNOCE","rows":["ŠŤASTKDÁREK","KAPROHVĚZDA","NÉJLAADVENT","VEEARUPRUPA","SDŽANDĚLŮEK","ASÍVANILKAV","JVŠLÉVNÁNOA","MÍEÍVORKUCK","EČKEČEMORTS","LKCNBETLÉMR","ÍAÍOZDOBAEP"],"words":["ADVENT","ANDĚL","BETLÉM","CUKROVÍ","DÁREK","HVĚZDA","JEŽÍŠEK","JMELÍ","KAPR","KOLEDA","OZDOBA","PRSKAVKA","PŮLNOČNÍ","PURPURA","STROMEČEK","SVÍČKA","VANILKA"]},{"theme":"Zima","slug":"zima","tajenka":"ÚNOR BÍLÝ POLE SÍLÍ","rows":["ÚÍBRUSLENO","ASNRBMCCJS","NVÍÁRIKILN","IEÝÁVANPPĚ","VTZAMOSEAH","ARKNVÁLČKU","LUAAŇOLUČL","RETKEŽYLOÁ","SKYHOKEJLK","AKVODELÍVL","ALÁŠJĚVÁZÍ"],"words":["BRUSLE","ČEPICE","HOKEJ","JINOVATKA","KAMNA","KOULOVÁNÍ","LAVINA","LEDOVKA","LYŽE","MRÁZ","RUKAVICE","SÁŇKY","SNĚHULÁK","SVETR","ŠÁLA","VLOČKA","ZÁVĚJ"]},{"theme":"Lesní zvířata","slug":"lesni-zvirata","tajenka":"VLK SE NAŽRAL A KOZA ZŮSTALA CELÁ","rows":["VDATELKUNA","JNOLFUMLKV","MEKZAJÍCEE","SEŽCESLNTV","AŽDERAILRE","NAKVKOŠČKR","KEZEĚAKZKK","ĚALZŮDASTA","NVAELCENRS","AOAJJRBOBC","DSARDYVELÁ"],"words":["BOBR","DANĚK","DATEL","JELEN","JEZEVEC","JEŽEK","KRTEK","KUNA","LASIČKA","LIŠKA","MEDVĚD","MUFLON","SOVA","SRNEC","VEVERKA","VYDRA","ZAJÍC"]},{"theme":"Ovoce","slug":"ovoce","tajenka":"JABLKO NEPADÁ DALEKO OD STROMU","rows":["HNJADOHAJAB","RÁTŠERGNALK","ONAONEPVADÁ","ZADNATŘEŠEŇ","NBBLIEKKŠRM","YOOODŽSSVYA","AKŠURHUOEBL","VIŠNĚŮTRSÍI","CITRONVBTZN","NUOLEMRKKSA","OMMERUŇKAUO"],"words":["ANGREŠT","BANÁN","BORŮVKA","BROSKEV","CITRON","HROZNY","HRUŠKA","JAHODA","MALINA","MELOUN","MERUŇKA","OSTRUŽINA","RYBÍZ","ŠVESTKA","TŘEŠEŇ","VIŠNĚ"]},{"theme":"Zelenina","slug":"zelenina","tajenka":"KDO NEPRACUJE AŤ NEJÍ","rows":["ANBULDEKKCD","KDTÁNEPŠOIÝ","ČPÓREKŽNEBN","IMRKEVPRRUĚ","VAFAZOLETLP","KENSEČCUJEA","DECUKETAAŤP","ECILOKORBNR","ŘKEŠÁRHEJÍI","RELECKVĚTÁK","RAJČEOKURKA"],"words":["BROKOLICE","CELER","CIBULE","CUKETA","ČESNEK","DÝNĚ","FAZOLE","HRÁŠEK","KEDLUBNA","KVĚTÁK","MRKEV","OKURKA","PAPRIKA","PETRŽEL","PÓREK","RAJČE","ŘEDKVIČKA","ŠPENÁT"]},{"theme":"Česká města","slug":"ceska-mesta","tajenka":"VŠUDE DOBŘE DOMA NEJLÉPE","rows":["VŠTEPLICEU","AVAPOLUDDT","KLADNOZĚES","ZNOJMOČEDO","NÍLOKÍOBŇM","ŘELSNDBRNO","ROOTŘEBÍČM","OCEREBILAN","BEJALZLÍNÉ","ÁPAVALHIJE","TAHARPÍSEK"],"words":["BRNO","DĚČÍN","JIHLAVA","KLADNO","KOLÍN","LIBEREC","MOST","OLOMOUC","OPAVA","OSTRAVA","PÍSEK","PLZEŇ","PRAHA","TÁBOR","TEPLICE","TŘEBÍČ","ZLÍN","ZNOJMO"]},{"theme":"Stromy","slug":"stromy","tajenka":"JAK SE DO LESA VOLÁ TAK SE Z LESA OZÝVÁ","rows":["AOLÍPATJAK","BALSEEODOL","RJKŠECPSJA","VAAIEIOAVN","OSLVSVLBÍA","ÁATAOOKŘTT","JNSEVRDÍÁŠ","ELDEJOZZKA","ŘLCEMBSAAK","ÁMLIJAKRMS","BOZÝVHABRÁ"],"words":["AKÁT","BOROVICE","BŘÍZA","HABR","JALOVEC","JASAN","JAVOR","JEDLE","JEŘÁB","JILM","KAŠTAN","LÍPA","MODŘÍN","OLŠE","OSIKA","SMRK","TOPOL","VRBA"]},{"theme":"V kuchyni","slug":"v-kuchyni","tajenka":"BEZ PRÁCE NEJSOU KOLÁČE","rows":["STRUHADLOE","BOKNÉKRPMC","VIDLIČKAÍÍ","ÁEZPRAÁPSŽ","LABUORTOAL","EDCUTĚRKAT","ČŘCEEBNLEA","EEJSDAOIUL","KZLEDNICEÍ","VENÁPKÍEOŘ","LÁKENRHKČE"],"words":["CEDNÍK","DŘEZ","HRNEK","LEDNICE","LŽÍCE","MÍSA","NABĚRAČKA","PÁNEV","POKLICE","PRKÉNKO","STRUHADLO","TALÍŘ","TROUBA","UTĚRKA","VÁLEČEK","VIDLIČKA"]},{"theme":"Povolání","slug":"povolani","tajenka":"ŘEMESLO MÁ ZLATÉ DNO","rows":["MŘŘEMŠESŘC","AUALOVHPÁE","LMČKÁAAOVR","ÍPZIÉDSLOE","ŘČRLTLIIKH","IÁJOAEČCÍS","DPLEDNLINO","ITEHRAÉSDU","ČDNKUKVTED","KÍNDARHAZC","TOLIPŘTOČE"],"words":["HASIČ","HEREC","KOVÁŘ","KREJČÍ","LÉKAŘ","MALÍŘ","PEKAŘ","PILOT","POLICISTA","PRODAVAČ","ŘIDIČ","SOUDCE","ŠVADLENA","TRUHLÁŘ","UČITEL","ZAHRADNÍK","ZEDNÍK"]},{"theme":"Hudební nástroje","slug":"hudebni-nastroje","tajenka":"VESELÁ MYSL PŮL ZDRAVÍ","rows":["VNEBUBEASA","ELSUOHSEFL","YLGÁDAMLYO","NSTNBUÉLPI","AASEATDŮAV","HRLANIZYNR","RADAXIRRTÍ","ATEPMORTUV","VYABUTFAOA","AKAFRAHOLL","VCIMBÁLÍNK"],"words":["BASA","BUBEN","CIMBÁL","DUDY","FLÉTNA","HARFA","HOUSLE","KLARINET","KLAVÍR","KYTARA","LOUTNA","SAXOFON","TRIANGL","TROMPETA","TUBA","VARHANY","VIOLA"]},{"theme":"Na zahradě","slug":"na-zahrade","tajenka":"JAKÁ SETBA TAKOVÁ SKLIZEŇ","rows":["JĚPANVZSTR","KBLÁŮEÁERÝ","EÁOTŽNHMÁČ","CRTSKOOEVE","IHMOYKNNNK","DAOPSETAÍB","ATTMATANKK","HAYOKČELOK","OPKKVLÁSKL","IOAZKNÁTLA","ELŇSEKAČKA"],"words":["ALTÁN","HADICE","HRÁBĚ","KOLEČKO","KOMPOST","KONEV","LOPATA","MOTYKA","NŮŽKY","PLOT","RÝČE","SEKAČKA","SEMENA","SKLENÍK","TRÁVNÍK","ZÁHON"]},{"theme":"Pohádky","slug":"pohadky","tajenka":"ZAZVONIL ZVONEC A POHÁDKY JE KONEC","rows":["OLZUOKZAZSV","LÁRKVODNÍKO","NANUROKILŘZ","ČKJĚDORAČÍK","EÍHONZABVTÍ","RLOKARDANEN","TSECAPOBHKR","ÁANZECNIRPE","DPZÁMEKŽKYP","JREKAKLEPOP","OTRYTÍŘJNEC"],"words":["ČARODĚJ","ČERT","DRAK","HONZA","JEŽIBABA","KORUNA","KOUZLO","KRÁL","PERNÍK","POPELKA","PRINCEZNA","RYTÍŘ","SKŘÍTEK","TRPASLÍK","VODNÍK","ZÁMEK"]}];
-// Plays osmisměrky on /hry/osmismerky. build-pages.mjs puts the boards in BOARDS above this.
-const KEY = "hry:osmismerky";
+// Osmisměrky: the themes, and the boards made from them. A board is dealt so that the letters
+// left over, read row by row, spell the tajenka exactly, and every word can be found in one
+// place only. No word has a CH: the classic puzzle gives it one box, which confuses on a screen.
+const THEMES = [
+  ["Vánoce", "ŠŤASTNÉ A VESELÉ VÁNOCE", "STROMEČEK DÁREK CUKROVÍ KAPR JMELÍ KOLEDA BETLÉM SVÍČKA PURPURA JEŽÍŠEK HVĚZDA ANDĚL PŮLNOČNÍ PRSKAVKA OZDOBA VANILKA ADVENT"],
+  ["Zima", "ÚNOR BÍLÝ POLE SÍLÍ", "SNĚHULÁK LYŽE SÁŇKY BRUSLE RUKAVICE ČEPICE MRÁZ VLOČKA ŠÁLA LEDOVKA ZÁVĚJ KOULOVÁNÍ KAMNA JINOVATKA SVETR HOKEJ LAVINA"],
+  ["Lesní zvířata", "VLK SE NAŽRAL A KOZA ZŮSTALA CELÁ", "LIŠKA MEDVĚD JELEN VEVERKA JEŽEK ZAJÍC SRNEC VYDRA BOBR KUNA JEZEVEC KRTEK SOVA DATEL MUFLON DANĚK LASIČKA"],
+  ["Ovoce", "JABLKO NEPADÁ DALEKO OD STROMU", "HRUŠKA ŠVESTKA TŘEŠEŇ MERUŇKA BROSKEV JAHODA MALINA BORŮVKA RYBÍZ ANGREŠT OSTRUŽINA BANÁN CITRON HROZNY VIŠNĚ MELOUN"],
+  ["Zelenina", "KDO NEPRACUJE AŤ NEJÍ", "MRKEV PETRŽEL CELER CIBULE ČESNEK PAPRIKA RAJČE OKURKA ŘEDKVIČKA KEDLUBNA BROKOLICE KVĚTÁK ŠPENÁT HRÁŠEK FAZOLE PÓREK CUKETA DÝNĚ"],
+  ["Česká města", "VŠUDE DOBŘE DOMA NEJLÉPE", "PRAHA BRNO OSTRAVA PLZEŇ LIBEREC OLOMOUC JIHLAVA ZLÍN TŘEBÍČ KOLÍN PÍSEK TÁBOR KLADNO OPAVA MOST ZNOJMO TEPLICE DĚČÍN"],
+  ["Stromy", "JAK SE DO LESA VOLÁ TAK SE Z LESA OZÝVÁ", "BŘÍZA JAVOR SMRK BOROVICE MODŘÍN JASAN TOPOL VRBA KAŠTAN JEDLE OLŠE HABR JILM AKÁT JALOVEC LÍPA OSIKA JEŘÁB"],
+  ["V kuchyni", "BEZ PRÁCE NEJSOU KOLÁČE", "PÁNEV TALÍŘ LŽÍCE VIDLIČKA STRUHADLO CEDNÍK VÁLEČEK MÍSA PRKÉNKO TROUBA LEDNICE DŘEZ UTĚRKA POKLICE NABĚRAČKA HRNEK"],
+  ["Povolání", "ŘEMESLO MÁ ZLATÉ DNO", "UČITEL LÉKAŘ PEKAŘ ZEDNÍK TRUHLÁŘ ŘIDIČ HASIČ POLICISTA PRODAVAČ ZAHRADNÍK PILOT HEREC MALÍŘ SOUDCE KOVÁŘ KREJČÍ ŠVADLENA"],
+  ["Hudební nástroje", "VESELÁ MYSL PŮL ZDRAVÍ", "HOUSLE KLAVÍR KYTARA FLÉTNA TROMPETA BUBEN HARFA VARHANY KLARINET VIOLA BASA TRIANGL SAXOFON DUDY TUBA LOUTNA CIMBÁL"],
+  ["Na zahradě", "JAKÁ SETBA TAKOVÁ SKLIZEŇ", "LOPATA HRÁBĚ KONEV MOTYKA RÝČE KOLEČKO SKLENÍK ZÁHON PLOT TRÁVNÍK SEKAČKA HADICE KOMPOST SEMENA NŮŽKY ALTÁN"],
+  ["Pohádky", "ZAZVONIL ZVONEC A POHÁDKY JE KONEC", "PRINCEZNA DRAK HONZA POPELKA VODNÍK ČERT KRÁL PERNÍK ČARODĚJ JEŽIBABA RYTÍŘ KORUNA ZÁMEK KOUZLO TRPASLÍK SKŘÍTEK"],
+];
+
+/** More words for each theme: a new board (newBoard) draws from these and from the ones above. */
+const EXTRA = {
+  "Vánoce": "JESLIČKY PASTÝŘ ROHLÍČKY PERNÍČKY FRANTIŠEK POHÁDKA ZVONEČEK KOMETA PUNČ MANDLE LAMETA SNÍH RODINA PAPÍR MAŠLE ŘETĚZ SALÁT",
+  "Zima": "SNÍH LEDEN ÚNOR BUNDA VLEK SJEZDOVKA VÁNICE MLHA NÁLEDÍ PALČÁKY TERMOSKA KLUZIŠTĚ BOBY SVAH RADIÁTOR PROSINEC NÁMRAZA",
+  "Lesní zvířata": "DIVOČÁK SÝKORA STRAKAPOUD KUKAČKA SOJKA PUŠTÍK NETOPÝR SRNKA MYŠICE HRABOŠ UŽOVKA ZMIJE MLOK JEŠTĚRKA KAMZÍK",
+  "Ovoce": "KIWI ANANAS MANGO POMERANČ MANDARINKA DATLE FÍKY GRAPEFRUIT BRUSINKA NEKTARINKA LIMETKA KDOULE PAPÁJA MIŠPULE BLUMA RYNGLE KLIKVA",
+  "Zelenina": "SALÁT KAPUSTA ŘEPA KUKUŘICE LILEK PATIZON FENYKL PASTINÁK KŘEN RUKOLA MANGOLD PAŽITKA ARTYČOK ČEKANKA TUŘÍN ŠALOTKA",
+  "Česká města": "HODONÍN VSETÍN TRUTNOV BEROUN RAKOVNÍK SVITAVY PŘEROV PROSTĚJOV KROMĚŘÍŽ BŘECLAV VYŠKOV KARVINÁ LITOMYŠL TELČ SOKOLOV KLATOVY STRAKONICE PARDUBICE BLANSKO LOUNY NYMBURK JIČÍN ŽATEC PELHŘIMOV",
+  "Stromy": "TŘEŠEŇ HRUŠEŇ JABLOŇ OŘEŠÁK DOUGLASKA CYPŘIŠ CEDR PLATAN SEKVOJE HLOH MORUŠE OLIVOVNÍK PALMA KLEN JÍROVEC SLIVOŇ VIŠEŇ EUKALYPT",
+  "V kuchyni": "HRNEC MIXÉR TOUSTOVAČ KONVICE SPORÁK SÍTKO VAŘEČKA METLIČKA ŠLEHAČ MISKA PEKÁČ FORMIČKA SKLENICE UBROUSEK ZÁSTĚRA OTVÍRÁK STĚRKA DIGESTOŘ KOŘENKA TÁCEK",
+  "Povolání": "ČÍŠNÍK NOVINÁŘ INSTALATÉR TESAŘ ELEKTRIKÁŘ MYSLIVEC RYBÁŘ VĚDEC PRÁVNÍK LÉKÁRNÍK UKLÍZEČKA ÚČETNÍ KNIHOVNÍK HODINÁŘ ŘEZNÍK CUKRÁŘ POKRÝVAČ VČELAŘ KOMINÍK",
+  "Hudební nástroje": "KONTRABAS HOBOJ FAGOT TAMBURÍNA MANDOLÍNA AKORDEON HARMONIKA PÍŠŤALA CEMBALO ČINELY GONG LYRA BANJO UKULELE KASTANĚTY POZOUN XYLOFON OKARÍNA TYMPÁNY CITERA",
+  "Na zahradě": "VIDLE KOSA PLEVEL KVĚTINA ZÁVLAHA BAZÉN LAVIČKA PERGOLA KEŘE TRAKAŘ STUDNA JEZÍRKO SKALKA BRANKA KŮLNA HNOJIVO TULIPÁN RŮŽE GRIL HOUPAČKA KROKUS",
+  "Pohádky": "VÍLA HEJKAL RUSALKA BLUDIČKA LOUPEŽNÍK KAŠPÁREK SNĚHURKA KRAKONOŠ BAZILIŠEK KOUZELNÍK HASTRMAN PASÁČEK OTESÁNEK KOBLÍŽEK BUDULÍNEK SMOLÍČEK RARÁŠEK KOČÁR STŘEVÍČEK HRAD DĚDEČEK",
+};
+
+/** Sayings for the tajenka of a new board, besides the themes' own. */
+const SAYINGS = [
+  "RANNÍ PTÁČE DÁL DOSKÁČE", "KDO SE MOC PTÁ MOC SE DOZVÍ", "KDO JINÉMU JÁMU KOPÁ SÁM DO NÍ PADÁ", "LEPŠÍ VRABEC V HRSTI NEŽ HOLUB NA STŘEŠE",
+  "MLUVITI STŘÍBRO MLČETI ZLATO", "KOLIK ŘEČÍ UMÍŠ TOLIKRÁT JSI ČLOVĚKEM", "DVAKRÁT MĚŘ JEDNOU ŘEŽ", "KDO ŠETŘÍ MÁ ZA TŘI", "LEŽ MÁ KRÁTKÉ NOHY",
+  "HOST DO DOMU BŮH DO DOMU", "VRÁNA K VRÁNĚ SEDÁ", "KOMU SE NELENÍ TOMU SE ZELENÍ", "STOKRÁT NIC UMOŘILO OSLA", "DAROVANÉMU KONI NA ZUBY NEHLEĎ",
+  "JAK K JÍDLU TAK K DÍLU", "NOUZE NAUČILA DALIBORA HOUSTI", "OPATRNOSTI NIKDY NEZBÝVÁ", "TRPĚLIVOST RŮŽE PŘINÁŠÍ", "V NEJLEPŠÍM SE MÁ PŘESTAT",
+  "KDO DŘÍV PŘIJDE TEN DŘÍV MELE", "POD SVÍCNEM BÝVÁ NEJVĚTŠÍ TMA", "ODVÁŽNÉMU ŠTĚSTÍ PŘEJE", "SEJDE Z OČÍ SEJDE Z MYSLI", "VE DVOU SE TO LÉPE TÁHNE",
+  "BEZ PENĚZ DO HOSPODY NELEZ", "ŠATY DĚLAJÍ ČLOVĚKA", "SLIBEM NEZARMOUTÍŠ", "LÁSKA HORY PŘENÁŠÍ", "BŘEZEN ZA KAMNA VLEZEM", "DUBEN JEŠTĚ TAM BUDEM",
+  "MEDARDOVA KÁPĚ ČTYŘICET DNÍ KAPE", "JAK NA NOVÝ ROK TAK PO CELÝ ROK", "JEDNA VLAŠTOVKA JARO NEDĚLÁ", "RYBA SMRDÍ OD HLAVY", "KDO NIC NEDĚLÁ NIC NEZKAZÍ",
+  "CO JE ŠEPTEM TO JE S ČERTEM", "ŽÁDNÝ UČENÝ Z NEBE NESPADL", "STARÁ LÁSKA NEREZAVÍ", "KDYŽ SE KÁCÍ LES LÉTAJÍ TŘÍSKY",
+];
+
+const DIRS = [[0, 1], [0, -1], [1, 0], [-1, 0], [1, 1], [1, -1], [-1, 1], [-1, -1]];
+const slug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replaceAll(" ", "-");
+
+/** Every place where the word can be read, as lists of cell numbers. */
+function places(rows, word) {
+  const N = rows[0].length, out = [];
+  for (let r = 0; r < rows.length; r++)
+    for (let c = 0; c < N; c++)
+      for (const [dr, dc] of DIRS) {
+        const cells = [];
+        for (let k = 0; k < word.length && rows[r + dr * k]?.[c + dc * k] === word[k]; k++) cells.push((r + dr * k) * N + c + dc * k);
+        if (cells.length === word.length) out.push(cells);
+      }
+  return out;
+}
+
+function deal([theme, tajenka, list], random, limit = 3000) {
+  const words = list.split(" ").sort((a, b) => b.length - a.length);
+  const secret = tajenka.replaceAll(" ", "");
+  for (const w of words) if (w.includes("CH") || words.some((o) => o !== w && o.includes(w))) throw new Error(`${theme}: ${w} can't be used`);
+  const letters = words.join("").length;
+  // R rows by N columns, never wider than a phone can show; a few letters have to be shared
+  const sizes = [[11, 11], [12, 11], [11, 10], [12, 10], [13, 11], [12, 12], [13, 10], [13, 12]].filter(([R, N]) => {
+    const spare = letters - (R * N - secret.length);
+    return spare >= 2 && spare <= 16;
+  });
+  for (const [R, N] of sizes) {
+    for (let tries = 0; tries < limit; tries++) {
+      const g = Array(R * N).fill("");
+      let filled = 0, ok = true;
+      const room = R * N - secret.length;
+      for (const [k, w] of words.entries()) {
+        const rest = words.slice(k + 1).reduce((s, x) => s + x.length, 0);
+        const spots = [];
+        for (let r = 0; r < R; r++)
+          for (let c = 0; c < N; c++)
+            for (const [dr, dc] of DIRS) {
+              const er = r + dr * (w.length - 1), ec = c + dc * (w.length - 1);
+              if (er < 0 || ec < 0 || er >= R || ec >= N) continue;
+              let shared = 0, fits = true;
+              for (let i = 0; i < w.length && fits; i++) {
+                const v = g[(r + dr * i) * N + c + dc * i];
+                if (v === w[i]) shared++;
+                else if (v) fits = false;
+              }
+              if (fits && shared < w.length) spots.push([r, c, dr, dc, shared]);
+            }
+        // cross when the board is too full for the words that are left, spread out otherwise
+        const need = filled + w.length + rest - room;
+        const good = need > 0 ? spots.filter((s) => s[4] > 0) : spots.filter((s) => s[4] === 0);
+        const pool = good.length ? good : spots;
+        if (!pool.length) {
+          ok = false;
+          break;
+        }
+        const [r, c, dr, dc, shared] = pool[Math.floor(random() * pool.length)];
+        for (let i = 0; i < w.length; i++) g[(r + dr * i) * N + c + dc * i] = w[i];
+        filled += w.length - shared;
+      }
+      if (!ok || filled !== room) continue;
+      let s = 0;
+      const all = g.map((v) => v || secret[s++]);
+      const rows = [...Array(R).keys()].map((r) => all.slice(r * N, r * N + N).join(""));
+      if (words.every((w) => places(rows, w).length === 1)) return { theme, slug: slug(theme), tajenka, rows, words: list.split(" ").sort((a, b) => a.localeCompare(b, "cs")) };
+    }
+  }
+  throw new Error(`${theme}: no board`);
+}
+
+/** A new board on a theme: other words, another place for each, another tajenka. Never `not`, the last one's tajenka. */
+function newBoard(theme, not, random = Math.random) {
+  const mix = (list) => list.map((v) => [random(), v]).sort((a, b) => a[0] - b[0]).map((v) => v[1]);
+  const pool = `${THEMES.find((t) => t[0] === theme)[2]} ${EXTRA[theme]}`.split(" ");
+  const sayings = [...SAYINGS, ...THEMES.map((t) => t[1])].filter((s) => s !== not);
+  for (;;) {
+    const tajenka = mix(sayings)[0], words = [];
+    let room = 11 * 11 + 4 - tajenka.replaceAll(" ", "").length;
+    for (const w of mix(pool)) {
+      if (room <= 0) break;
+      if (words.some((o) => o.includes(w) || w.includes(o))) continue;
+      words.push(w);
+      room -= w.length;
+    }
+    try {
+      return deal([theme, tajenka, words.join(" ")], random, 60);
+    } catch {
+      // these words don't fit together, others will
+    }
+  }
+}
+
+// Plays osmisměrky on /hry/osmismerky. build-pages.mjs puts the boards in BOARDS above this, and
+// osmismerky.mjs, which makes a new board whenever the player wants one.
+const KEY = "hry:osmismerky", NEW = "hry:osmismerky-nova";
 const $ = (id) => document.getElementById(id);
 const grid = $("letters"), say = $("say"), pick = $("pick");
 let found = {};
@@ -171,7 +311,14 @@ try { found = JSON.parse(localStorage.getItem(KEY)) ?? {}; } catch {}
 const day = Math.floor((Date.now() + 3600e3) / 864e5);
 const asked = () => BOARDS.find((b) => "#" + b.slug === location.hash);
 const christmas = /-12-(1[89]|2[0-6])$/.test(new Date().toLocaleDateString("sv", { timeZone: "Europe/Prague" }));
-let game = asked() ?? BOARDS[christmas ? 0 : day % BOARDS.length];
+/** A new board somebody has started and not finished. */
+function started() {
+  try {
+    const b = JSON.parse(localStorage.getItem(NEW)), n = Object.keys(found[b.slug] ?? {}).length;
+    return n && n < b.words.length ? b : undefined;
+  } catch {}
+}
+let game = asked() ?? started() ?? BOARDS[christmas ? 0 : day % BOARDS.length];
 let width = 0, from = null, moved = false;
 
 BOARDS.forEach((b) => pick.add(new Option(b.theme, b.slug)));
@@ -199,7 +346,7 @@ function draw(line = []) {
 function open() {
   width = game.rows[0].length;
   from = null;
-  pick.value = game.slug;
+  pick.value = slug(game.theme);
   $("theme").textContent = game.theme;
   grid.style.gridTemplateColumns = `repeat(${width}, 1fr)`;
   grid.replaceChildren(...[...game.rows.join("")].map((l) => {
@@ -263,11 +410,28 @@ pick.onchange = () => {
   history.replaceState(null, "", "#" + game.slug);
   open();
 };
-$("next").onclick = () => {
-  const i = BOARDS.indexOf(game);
-  game = BOARDS.map((_, k) => BOARDS[(i + 1 + k) % BOARDS.length]).find((b) => Object.keys(found[b.slug] ?? {}).length < b.words.length) ?? BOARDS[(i + 1) % BOARDS.length];
-  history.replaceState(null, "", "#" + game.slug);
+/** Deals a new board; the last one is forgotten. */
+function fresh(theme) {
+  game = { ...newBoard(theme, game.tajenka), slug: "nova" };
+  delete found.nova;
+  try {
+    localStorage.setItem(NEW, JSON.stringify(game));
+    localStorage.setItem(KEY, JSON.stringify(found));
+  } catch {}
+  history.replaceState(null, "", location.pathname);
   open();
+}
+$("fresh").onclick = () => fresh(game.theme);
+// the ready boards first, then new ones without end
+$("next").onclick = () => {
+  const i = BOARDS.findIndex((b) => b.theme === game.theme);
+  const after = BOARDS.map((_, k) => BOARDS[(i + 1 + k) % BOARDS.length]);
+  const ready = after.find((b) => Object.keys(found[b.slug] ?? {}).length < b.words.length);
+  if (ready) {
+    game = ready;
+    history.replaceState(null, "", "#" + game.slug);
+    open();
+  } else fresh(after[0].theme);
   grid.scrollIntoView({ block: "center" });
 };
 $("again").onclick = () => {
