@@ -100,8 +100,12 @@
   dl.w dt { color: var(--muted); font-size: .95rem; padding-top: .1rem; }
   dl.w dd { margin: 0; font: 700 1.05rem "Archivo Narrow", sans-serif; letter-spacing: .03em; text-transform: uppercase; overflow-wrap: anywhere; }
   main h2.c { font-size: 1.25rem; margin: 1.4rem 0 0; scroll-margin-top: 1rem; }
-  nav.t { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: 1rem 0; }
-  nav.t a { display: inline-block; padding: .35rem 0; }
+  details.t { border-block: 1px solid var(--rule); margin: 1rem 0; }
+  details.t + details.t { border-top: 0; margin-top: -1rem; }
+  details.t summary { padding: .8rem 0; cursor: pointer; font-weight: 700; }
+  details.t ul { columns: 15rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+  details.t li { break-inside: avoid; }
+  details.t li a { display: block; padding: .35rem 0; }
   table.k { border-collapse: collapse; width: 100%; margin: 1rem 0; }
   table.k th, table.k td { text-align: left; padding: .4rem .5rem .4rem 0; border-bottom: 1px solid var(--rule); }
   table.k td + td { font: 700 1.05rem "Archivo Narrow", sans-serif; }
@@ -116,9 +120,8 @@
   <div class="eyebrow"><a href="/">Luštilka</a> · <a href="/jak-hrat.html">Jak hrát</a></div>
   <h1 style="color:var(--c2)">Řeky a přítoky</h1>
   <div class="rule"></div>
-  <p class="lede">Odpovědi na časté legendy z křížovek, seřazené podle počtu písmen.</p>
-  <nav class="t" aria-label="Legendy na stránce"><a href="#pritok-svratky">Přítok Svratky</a><a href="#pritok-odry">Přítok Odry</a><a href="#pritok-vltavy">Přítok Vltavy</a><a href="#pritok-labe">Přítok Labe</a><a href="#pritok-moravy">Přítok Moravy</a><a href="#pritok-vahu">Přítok Váhu</a><a href="#pritok-dunaje">Přítok Dunaje</a><a href="#pritok-ryna">Přítok Rýna</a><a href="#pritok-volhy">Přítok Volhy</a><a href="#reka-v-italii">Řeka v Itálii</a><a href="#spanelska-reka">Španělská řeka</a><a href="#francouzska-reka">Francouzská řeka</a><a href="#reka-v-usa">Řeka v USA</a><a href="#sibirska-reka">Sibiřská řeka</a><a href="#reka-v-jar">Řeka v JAR</a><a href="#indicka-reka">Indická řeka</a><a href="#africka-reka">Africká řeka</a><a href="#reka-v-podsveti">Řeka v podsvětí</a></nav>
-  <p class="note">Písmeno CH počítáme jako jedno, jak je v českých křížovkách zvykem. Mezery se nepočítají.</p>
+  <p class="lede">Odpovědi podle počtu písmen.</p>
+  <details class="t"><summary>Najít legendu na stránce</summary><ul><li><a href="#africka-reka">Africká řeka</a></li><li><a href="#francouzska-reka">Francouzská řeka</a></li><li><a href="#indicka-reka">Indická řeka</a></li><li><a href="#pritok-dunaje">Přítok Dunaje</a></li><li><a href="#pritok-labe">Přítok Labe</a></li><li><a href="#pritok-moravy">Přítok Moravy</a></li><li><a href="#pritok-odry">Přítok Odry</a></li><li><a href="#pritok-ryna">Přítok Rýna</a></li><li><a href="#pritok-svratky">Přítok Svratky</a></li><li><a href="#pritok-vahu">Přítok Váhu</a></li><li><a href="#pritok-vltavy">Přítok Vltavy</a></li><li><a href="#pritok-volhy">Přítok Volhy</a></li><li><a href="#reka-v-italii">Řeka v Itálii</a></li><li><a href="#reka-v-jar">Řeka v JAR</a></li><li><a href="#reka-v-podsveti">Řeka v podsvětí</a></li><li><a href="#reka-v-usa">Řeka v USA</a></li><li><a href="#sibirska-reka">Sibiřská řeka</a></li><li><a href="#spanelska-reka">Španělská řeka</a></li></ul></details>
   <h2 class="c" id="pritok-svratky">Přítok Svratky</h2>
   <dl class="w"><dt>6 písmen</dt><dd>Litava, Loučka</dd><dt>7 písmen</dt><dd>Bobrava, Jihlava, Svitava</dd></dl>
   <h2 class="c" id="pritok-odry">Přítok Odry</h2>
@@ -155,11 +158,10 @@
   <dl class="w"><dt>3 písmena</dt><dd>Nil</dd><dt>4 písmena</dt><dd>Uele</dd><dt>5 písmen</dt><dd>Kongo, Niger, Volta</dd><dt>6 písmen</dt><dd>Oranje</dd><dt>7 písmen</dt><dd>Senegal, Zambezi</dd></dl>
   <h2 class="c" id="reka-v-podsveti">Řeka v podsvětí</h2>
   <dl class="w"><dt>4 písmena</dt><dd>Styx</dd><dt>5 písmen</dt><dd>Léthé</dd><dt>6 písmen</dt><dd>Acherón</dd><dt>7 písmen</dt><dd>Kókytos</dd></dl>
-  <h2>Zahraj si dnešní křížovku</h2>
-  <p>Luštilka má každý den novou malou i velkou českou křížovku, zdarma a bez registrace.</p>
-  <a class="store play" href="/hrat/crossword">Otevřít dnešní křížovku</a>
-  <h2>Další témata slovníku</h2>
-  <ul class="others"><li><a href="/hry/krizovkarsky-slovnik">Hledat v celém slovníku</a></li><li><a href="/hry/slovnik-zvirata">Zvířata a rostliny</a></li><li><a href="/hry/slovnik-bohove">Bohové a bohyně</a></li><li><a href="/hry/slovnik-zemepis">Zeměpis a měny</a></li><li><a href="/hry/slovnik-hudba-a-jazyky">Hudba, tanec a jazyky</a></li><li><a href="/hry/slovnik-vesmir">Vesmír</a></li><li><a href="/hry/slovnik-mpz">MPZ a kódy států</a></li><li><a href="/hry/slovnik-chemicke-znacky">Chemické značky</a></li></ul>
+  <p class="note">CH počítáme jako jedno písmeno, mezery ne.</p>
+  <a class="store play" href="/hrat/crossword">Zahrát si dnešní křížovku</a>
+  <p><a href="/hry/krizovkarsky-slovnik">Hledat v celém slovníku</a></p>
+  <details class="t"><summary>Další témata</summary><ul><li><a href="/hry/slovnik-zvirata">Zvířata</a></li><li><a href="/hry/slovnik-bohove">Bohové a bohyně</a></li><li><a href="/hry/slovnik-zemepis">Zeměpis a měny</a></li><li><a href="/hry/slovnik-hudba-a-jazyky">Hudba a tanec</a></li><li><a href="/hry/slovnik-vesmir">Vesmír</a></li><li><a href="/hry/slovnik-psi">Plemena psů</a></li><li><a href="/hry/slovnik-rostliny">Rostliny a houby</a></li><li><a href="/hry/slovnik-zeme-a-mesta">Města, státy a pohoří</a></li><li><a href="/hry/slovnik-cizi-slova">Cizí slova</a></li><li><a href="/hry/slovnik-lide">Osobnosti a postavy</a></li><li><a href="/hry/slovnik-kameny-a-chemie">Kameny a chemie</a></li><li><a href="/hry/slovnik-jidlo-a-piti">Jídlo a pití</a></li><li><a href="/hry/slovnik-veci">Oděv, lodě, zbraně a stavby</a></li><li><a href="/hry/slovnik-znacky-aut-a-firem">Značky aut a firem</a></li><li><a href="/hry/slovnik-umeni-a-sport">Umění, karty a sport</a></li><li><a href="/hry/slovnik-zkratky-a-jednotky">Zkratky, předpony a jednotky</a></li><li><a href="/hry/slovnik-nauky-a-lekarstvi">Nauky a lékařství</a></li><li><a href="/hry/slovnik-caste-legendy">Synonyma a časté legendy</a></li><li><a href="/hry/slovnik-mpz">MPZ a kódy států</a></li><li><a href="/hry/slovnik-chemicke-znacky">Chemické značky</a></li><li><a href="/hry/slovnik-hlavni-mesta">Hlavní města</a></li><li><a href="/hry/slovnik-obce">Obce podle okresů</a></li></ul></details>
 
   <footer><p><a href="/">Úvodní stránka Luštilky</a> · <a href="/privacy.html">Zásady ochrany osobních údajů</a></p></footer>
 </main>
