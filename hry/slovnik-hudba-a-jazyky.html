@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hudba, tance, karty a cizí slova do křížovky | Luštilka</title>
-<meta name="description" content="Křížovkářský slovník: hudební nástroje, český lidový tanec, hazardní karetní hra, řecká písmena a latina.">
-<meta property="og:title" content="Hudba, tance, karty a cizí slova do křížovky">
-<meta property="og:description" content="Křížovkářský slovník: hudební nástroje, český lidový tanec, hazardní karetní hra, řecká písmena a latina.">
+<title>Hudba, tóny a tance do křížovky | Luštilka</title>
+<meta name="description" content="Křížovkářský slovník: hudební nástroj, snížený a zvýšený tón, stará solmizační slabika, v hudbě volně, český lidový tanec, karetní hra.">
+<meta property="og:title" content="Hudba, tóny a tance do křížovky">
+<meta property="og:description" content="Křížovkářský slovník: hudební nástroj, snížený a zvýšený tón, stará solmizační slabika, v hudbě volně, český lidový tanec, karetní hra.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Luštilka">
 <meta property="og:url" content="https://lustilka.cz/hry/slovnik-hudba-a-jazyky">
@@ -19,7 +19,7 @@
 <link rel="icon" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
 <link rel="preload" href="/fonts/Fraunces_900Black.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Luštilka","item":"https://lustilka.cz/"},{"@type":"ListItem","position":2,"name":"Jak hrát","item":"https://lustilka.cz/jak-hrat.html"},{"@type":"ListItem","position":3,"name":"Hudba, tanec a jazyky","item":"https://lustilka.cz/hry/slovnik-hudba-a-jazyky"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Luštilka","item":"https://lustilka.cz/"},{"@type":"ListItem","position":2,"name":"Jak hrát","item":"https://lustilka.cz/jak-hrat.html"},{"@type":"ListItem","position":3,"name":"Hudba a tanec","item":"https://lustilka.cz/hry/slovnik-hudba-a-jazyky"}]}</script>
 <style>
   @font-face { font-family: "Fraunces"; font-weight: 900; src: url(/fonts/Fraunces_900Black.woff2) format("woff2"), url(/fonts/Fraunces_900Black.ttf) format("truetype"); font-display: swap; }
   @font-face { font-family: "Fraunces"; font-weight: 700; src: url(/fonts/Fraunces_700Bold.woff2) format("woff2"), url(/fonts/Fraunces_700Bold.ttf) format("truetype"); font-display: swap; }
@@ -100,8 +100,12 @@
   dl.w dt { color: var(--muted); font-size: .95rem; padding-top: .1rem; }
   dl.w dd { margin: 0; font: 700 1.05rem "Archivo Narrow", sans-serif; letter-spacing: .03em; text-transform: uppercase; overflow-wrap: anywhere; }
   main h2.c { font-size: 1.25rem; margin: 1.4rem 0 0; scroll-margin-top: 1rem; }
-  nav.t { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: 1rem 0; }
-  nav.t a { display: inline-block; padding: .35rem 0; }
+  details.t { border-block: 1px solid var(--rule); margin: 1rem 0; }
+  details.t + details.t { border-top: 0; margin-top: -1rem; }
+  details.t summary { padding: .8rem 0; cursor: pointer; font-weight: 700; }
+  details.t ul { columns: 15rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+  details.t li { break-inside: avoid; }
+  details.t li a { display: block; padding: .35rem 0; }
   table.k { border-collapse: collapse; width: 100%; margin: 1rem 0; }
   table.k th, table.k td { text-align: left; padding: .4rem .5rem .4rem 0; border-bottom: 1px solid var(--rule); }
   table.k td + td { font: 700 1.05rem "Archivo Narrow", sans-serif; }
@@ -114,11 +118,10 @@
 <body>
 <main>
   <div class="eyebrow"><a href="/">Luštilka</a> · <a href="/jak-hrat.html">Jak hrát</a></div>
-  <h1 style="color:var(--c2)">Hudba, tanec a jazyky</h1>
+  <h1 style="color:var(--c2)">Hudba a tanec</h1>
   <div class="rule"></div>
-  <p class="lede">Odpovědi na časté legendy z křížovek, seřazené podle počtu písmen.</p>
-  <nav class="t" aria-label="Legendy na stránce"><a href="#hudebni-nastroj">Hudební nástroj</a><a href="#bici-hudebni-nastroj">Bicí hudební nástroj</a><a href="#arabsky-hudebni-nastroj">Arabský hudební nástroj</a><a href="#kavkazsky-hudebni-nastroj">Kavkazský hudební nástroj</a><a href="#samozvucny-hudebni-nastroj">Samozvučný hudební nástroj</a><a href="#dechovy-hudebni-nastroj">Dechový hudební nástroj</a><a href="#drnkaci-hudebni-nastroj">Drnkací hudební nástroj</a><a href="#cesky-lidovy-tanec">Český lidový tanec</a><a href="#moravsky-lidovy-tanec">Moravský lidový tanec</a><a href="#americky-tanec">Americký tanec</a><a href="#moderni-tanec">Moderní tanec</a><a href="#latinskoamericky-tanec">Latinskoamerický tanec</a><a href="#polsky-tanec">Polský tanec</a><a href="#hazardni-karetni-hra">Hazardní karetní hra</a><a href="#karetni-hra">Karetní hra</a><a href="#recke-pismeno">Řecké písmeno</a><a href="#recke-pismeno-h">Řecké písmeno H</a><a href="#latinsky-a">Latinsky a</a><a href="#latinsky-kridlo">Latinsky křídlo</a><a href="#latinsky-kridla">Latinsky křídla</a><a href="#latinsky-vlakno">Latinsky vlákno</a><a href="#latinsky-vejce">Latinsky vejce</a><a href="#latinsky-kysela">Latinsky kyselá</a><a href="#latinsky-zapor">Latinsky zápor</a><a href="#latinsky-ja">Latinsky já</a><a href="#latinsky-clovek">Latinsky člověk</a><a href="#latinsky-kral">Latinsky král</a><a href="#latinsky-zivot">Latinsky život</a><a href="#latinsky-umeni">Latinsky umění</a><a href="#latinsky-laska">Latinsky láska</a><a href="#latinsky-voda">Latinsky voda</a><a href="#latinsky-zeme">Latinsky země</a><a href="#latinsky-slunce">Latinsky slunce</a><a href="#latinsky-mesic">Latinsky měsíc</a><a href="#latinsky-zakon">Latinsky zákon</a><a href="#latinsky-pravo">Latinsky právo</a><a href="#latinsky-mir">Latinsky mír</a><a href="#latinsky-valka">Latinsky válka</a><a href="#latinsky-ptak">Latinsky pták</a><a href="#latinsky-pes">Latinsky pes</a><a href="#latinsky-orel">Latinsky orel</a><a href="#latinsky-vcela">Latinsky včela</a><a href="#latinsky-kost">Latinsky kost</a><a href="#latinsky-srdce">Latinsky srdce</a><a href="#latinsky-cesta">Latinsky cesta</a><a href="#latinsky-jedna">Latinsky jedna</a><a href="#latinsky-dve">Latinsky dvě</a><a href="#latinsky-tri">Latinsky tři</a><a href="#latinsky-pet">Latinsky pět</a><a href="#latinsky-sest">Latinsky šest</a><a href="#latinsky-sedm">Latinsky sedm</a><a href="#latinsky-osm">Latinsky osm</a><a href="#latinsky-devet">Latinsky devět</a><a href="#latinsky-deset">Latinsky deset</a><a href="#nemecky-zapor">Německy zápor</a><a href="#nemecky-jezero">Německy jezero</a><a href="#madarsky-zapor">Maďarský zápor</a><a href="#rusky-zapor">Ruský zápor</a><a href="#anglicky-zapor">Anglický zápor</a></nav>
-  <p class="note">Písmeno CH počítáme jako jedno, jak je v českých křížovkách zvykem. Mezery se nepočítají.</p>
+  <p class="lede">Odpovědi podle počtu písmen.</p>
+  <details class="t"><summary>Najít legendu na stránce</summary><ul><li><a href="#americky-tanec">Americký tanec</a></li><li><a href="#arabsky-hudebni-nastroj">Arabský hudební nástroj</a></li><li><a href="#bici-hudebni-nastroj">Bicí hudební nástroj</a></li><li><a href="#cesky-lidovy-tanec">Český lidový tanec</a></li><li><a href="#dechovy-hudebni-nastroj">Dechový hudební nástroj</a></li><li><a href="#drnkaci-hudebni-nastroj">Drnkací hudební nástroj</a></li><li><a href="#dvakrat-snizeny-ton-a">Dvakrát snížený tón A</a></li><li><a href="#dvakrat-snizeny-ton-c">Dvakrát snížený tón C</a></li><li><a href="#dvakrat-snizeny-ton-d">Dvakrát snížený tón D</a></li><li><a href="#dvakrat-snizeny-ton-e">Dvakrát snížený tón E</a></li><li><a href="#dvakrat-snizeny-ton-f">Dvakrát snížený tón F</a></li><li><a href="#dvakrat-snizeny-ton-g">Dvakrát snížený tón G</a></li><li><a href="#dvakrat-snizeny-ton-h">Dvakrát snížený tón H</a></li><li><a href="#dvakrat-zvyseny-ton-a">Dvakrát zvýšený tón A</a></li><li><a href="#dvakrat-zvyseny-ton-c">Dvakrát zvýšený tón C</a></li><li><a href="#dvakrat-zvyseny-ton-d">Dvakrát zvýšený tón D</a></li><li><a href="#dvakrat-zvyseny-ton-e">Dvakrát zvýšený tón E</a></li><li><a href="#dvakrat-zvyseny-ton-f">Dvakrát zvýšený tón F</a></li><li><a href="#dvakrat-zvyseny-ton-g">Dvakrát zvýšený tón G</a></li><li><a href="#dvakrat-zvyseny-ton-h">Dvakrát zvýšený tón H</a></li><li><a href="#hazardni-karetni-hra">Hazardní karetní hra</a></li><li><a href="#hudebni-nastroj">Hudební nástroj</a></li><li><a href="#hudebni-skladba">Hudební skladba</a></li><li><a href="#hudebni-stupnice">Hudební stupnice</a></li><li><a href="#hudebni-ukazka">Hudební ukázka</a></li><li><a href="#hudebni-zanr">Hudební žánr</a></li><li><a href="#karetni-hra">Karetní hra</a></li><li><a href="#kavkazsky-hudebni-nastroj">Kavkazský hudební nástroj</a></li><li><a href="#kratka-lyricka-arie">Krátká lyrická árie</a></li><li><a href="#latinskoamericky-tanec">Latinskoamerický tanec</a></li><li><a href="#mekka-stupnice">Měkká stupnice</a></li><li><a href="#moderni-tanec">Moderní tanec</a></li><li><a href="#moravsky-lidovy-tanec">Moravský lidový tanec</a></li><li><a href="#nastroj-podobny-harfe">Nástroj podobný harfě</a></li><li><a href="#operni-hlas">Operní hlas</a></li><li><a href="#polsky-tanec">Polský tanec</a></li><li><a href="#samozvucny-hudebni-nastroj">Samozvučný hudební nástroj</a></li><li><a href="#skupina-tri-not">Skupina tří not</a></li><li><a href="#snizeny-ton-a">Snížený tón A</a></li><li><a href="#snizeny-ton-c">Snížený tón C</a></li><li><a href="#snizeny-ton-d">Snížený tón D</a></li><li><a href="#snizeny-ton-e">Snížený tón E</a></li><li><a href="#snizeny-ton-f">Snížený tón F</a></li><li><a href="#snizeny-ton-g">Snížený tón G</a></li><li><a href="#snizeny-ton-h">Snížený tón H</a></li><li><a href="#solmizacni-slabika">Solmizační slabika</a></li><li><a href="#souzvuk-tri-tonu">Souzvuk tří tónů</a></li><li><a href="#stara-solmizacni-slabika">Stará solmizační slabika</a></li><li><a href="#taktovac-v-hudbe">Taktovač v hudbě</a></li><li><a href="#tvrda-stupnice">Tvrdá stupnice</a></li><li><a href="#v-hudbe-co-nejslabeji">V hudbě co nejslaběji</a></li><li><a href="#v-hudbe-harfa">V hudbě harfa</a></li><li><a href="#v-hudbe-kratce">V hudbě krátce</a></li><li><a href="#v-hudbe-od-zacatku">V hudbě od začátku</a></li><li><a href="#v-hudbe-pomalu">V hudbě pomalu</a></li><li><a href="#v-hudbe-potom">V hudbě potom</a></li><li><a href="#v-hudbe-rychle">V hudbě rychle</a></li><li><a href="#v-hudbe-silne">V hudbě silně</a></li><li><a href="#v-hudbe-slabe">V hudbě slabě</a></li><li><a href="#v-hudbe-vazane">V hudbě vázaně</a></li><li><a href="#v-hudbe-volne">V hudbě volně</a></li><li><a href="#v-puvodnim-tempu-hudebne">V původním tempu hudebně</a></li><li><a href="#zpev-bez-nastroju">Zpěv bez nástrojů</a></li><li><a href="#zvyseny-ton-a">Zvýšený tón A</a></li><li><a href="#zvyseny-ton-c">Zvýšený tón C</a></li><li><a href="#zvyseny-ton-d">Zvýšený tón D</a></li><li><a href="#zvyseny-ton-e">Zvýšený tón E</a></li><li><a href="#zvyseny-ton-f">Zvýšený tón F</a></li><li><a href="#zvyseny-ton-g">Zvýšený tón G</a></li><li><a href="#zvyseny-ton-h">Zvýšený tón H</a></li></ul></details>
   <h2 class="c" id="hudebni-nastroj">Hudební nástroj</h2>
   <dl class="w"><dt>2 písmena</dt><dd>úd</dd><dt>3 písmena</dt><dd>tar</dd><dt>4 písmena</dt><dd>gong, lyra, tuba</dd><dt>5 písmen</dt><dd>buben, fagot, harfa, hoboj, viola</dd><dt>6 písmen</dt><dd>flétna, housle, kytara, loutna</dd><dt>7 písmen</dt><dd>varhany</dd><dt>8 písmen</dt><dd>lesní roh</dd></dl>
   <h2 class="c" id="bici-hudebni-nastroj">Bicí hudební nástroj</h2>
@@ -149,99 +152,120 @@
   <dl class="w"><dt>3 písmena</dt><dd>oko</dd><dt>5 písmen</dt><dd>farao, ferbl, poker</dd><dt>7 písmen</dt><dd>bakarat</dd></dl>
   <h2 class="c" id="karetni-hra">Karetní hra</h2>
   <dl class="w"><dt>3 písmena</dt><dd>oko</dd><dt>4 písmena</dt><dd>prší, skat</dd><dt>5 písmen</dt><dd>bridž, poker, sedma, whist</dd><dt>6 písmen</dt><dd>mariáš, taroky, žolíky</dd><dt>7 písmen</dt><dd>kanasta</dd></dl>
-  <h2 class="c" id="recke-pismeno">Řecké písmeno</h2>
-  <dl class="w"><dt>2 písmena</dt><dd>fí, chí, mí, ný, pí, ró</dd><dt>3 písmena</dt><dd>éta, ksí, psí, tau</dd><dt>4 písmena</dt><dd>alfa, beta, gama, ióta, zéta</dd><dt>5 písmen</dt><dd>delta, kappa, omega, sigma, théta</dd><dt>6 písmen</dt><dd>lambda</dd><dt>7 písmen</dt><dd>epsilon, omikron, ypsilon</dd></dl>
-  <h2 class="c" id="recke-pismeno-h">Řecké písmeno H</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>éta</dd></dl>
-  <h2 class="c" id="latinsky-a">Latinsky a</h2>
-  <dl class="w"><dt>2 písmena</dt><dd>et</dd></dl>
-  <h2 class="c" id="latinsky-kridlo">Latinsky křídlo</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>ala</dd></dl>
-  <h2 class="c" id="latinsky-kridla">Latinsky křídla</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>alae</dd></dl>
-  <h2 class="c" id="latinsky-vlakno">Latinsky vlákno</h2>
-  <dl class="w"><dt>5 písmen</dt><dd>fibra, filum</dd></dl>
-  <h2 class="c" id="latinsky-vejce">Latinsky vejce</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>ovum</dd></dl>
-  <h2 class="c" id="latinsky-kysela">Latinsky kyselá</h2>
-  <dl class="w"><dt>5 písmen</dt><dd>acida</dd></dl>
-  <h2 class="c" id="latinsky-zapor">Latinsky zápor</h2>
-  <dl class="w"><dt>2 písmena</dt><dd>ne</dd><dt>3 písmena</dt><dd>non</dd></dl>
-  <h2 class="c" id="latinsky-ja">Latinsky já</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>ego</dd></dl>
-  <h2 class="c" id="latinsky-clovek">Latinsky člověk</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>homo</dd></dl>
-  <h2 class="c" id="latinsky-kral">Latinsky král</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>rex</dd></dl>
-  <h2 class="c" id="latinsky-zivot">Latinsky život</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>vita</dd></dl>
-  <h2 class="c" id="latinsky-umeni">Latinsky umění</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>ars</dd></dl>
-  <h2 class="c" id="latinsky-laska">Latinsky láska</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>amor</dd></dl>
-  <h2 class="c" id="latinsky-voda">Latinsky voda</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>aqua</dd></dl>
-  <h2 class="c" id="latinsky-zeme">Latinsky země</h2>
-  <dl class="w"><dt>5 písmen</dt><dd>terra</dd></dl>
-  <h2 class="c" id="latinsky-slunce">Latinsky slunce</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>sol</dd></dl>
-  <h2 class="c" id="latinsky-mesic">Latinsky měsíc</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>luna</dd></dl>
-  <h2 class="c" id="latinsky-zakon">Latinsky zákon</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>lex</dd></dl>
-  <h2 class="c" id="latinsky-pravo">Latinsky právo</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>ius</dd></dl>
-  <h2 class="c" id="latinsky-mir">Latinsky mír</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>pax</dd></dl>
-  <h2 class="c" id="latinsky-valka">Latinsky válka</h2>
-  <dl class="w"><dt>6 písmen</dt><dd>bellum</dd></dl>
-  <h2 class="c" id="latinsky-ptak">Latinsky pták</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>avis</dd></dl>
-  <h2 class="c" id="latinsky-pes">Latinsky pes</h2>
-  <dl class="w"><dt>5 písmen</dt><dd>canis</dd></dl>
-  <h2 class="c" id="latinsky-orel">Latinsky orel</h2>
-  <dl class="w"><dt>6 písmen</dt><dd>aquila</dd></dl>
-  <h2 class="c" id="latinsky-vcela">Latinsky včela</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>apis</dd></dl>
-  <h2 class="c" id="latinsky-kost">Latinsky kost</h2>
-  <dl class="w"><dt>2 písmena</dt><dd>os</dd></dl>
-  <h2 class="c" id="latinsky-srdce">Latinsky srdce</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>cor</dd></dl>
-  <h2 class="c" id="latinsky-cesta">Latinsky cesta</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>via</dd></dl>
-  <h2 class="c" id="latinsky-jedna">Latinsky jedna</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>una</dd><dt>4 písmena</dt><dd>unum, unus</dd></dl>
-  <h2 class="c" id="latinsky-dve">Latinsky dvě</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>duo</dd><dt>4 písmena</dt><dd>duae</dd></dl>
-  <h2 class="c" id="latinsky-tri">Latinsky tři</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>tres, tria</dd></dl>
-  <h2 class="c" id="latinsky-pet">Latinsky pět</h2>
-  <dl class="w"><dt>7 písmen</dt><dd>quinque</dd></dl>
-  <h2 class="c" id="latinsky-sest">Latinsky šest</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>sex</dd></dl>
-  <h2 class="c" id="latinsky-sedm">Latinsky sedm</h2>
-  <dl class="w"><dt>6 písmen</dt><dd>septem</dd></dl>
-  <h2 class="c" id="latinsky-osm">Latinsky osm</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>octo</dd></dl>
-  <h2 class="c" id="latinsky-devet">Latinsky devět</h2>
-  <dl class="w"><dt>5 písmen</dt><dd>novem</dd></dl>
-  <h2 class="c" id="latinsky-deset">Latinsky deset</h2>
-  <dl class="w"><dt>5 písmen</dt><dd>decem</dd></dl>
-  <h2 class="c" id="nemecky-zapor">Německy zápor</h2>
-  <dl class="w"><dt>4 písmena</dt><dd>kein, nein, nicht</dd></dl>
-  <h2 class="c" id="nemecky-jezero">Německy jezero</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>See</dd></dl>
-  <h2 class="c" id="madarsky-zapor">Maďarský zápor</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>nem</dd></dl>
-  <h2 class="c" id="rusky-zapor">Ruský zápor</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>nět</dd></dl>
-  <h2 class="c" id="anglicky-zapor">Anglický zápor</h2>
-  <dl class="w"><dt>2 písmena</dt><dd>no</dd><dt>3 písmena</dt><dd>not</dd></dl>
-  <h2>Zahraj si dnešní křížovku</h2>
-  <p>Luštilka má každý den novou malou i velkou českou křížovku, zdarma a bez registrace.</p>
-  <a class="store play" href="/hrat/crossword">Otevřít dnešní křížovku</a>
-  <h2>Další témata slovníku</h2>
-  <ul class="others"><li><a href="/hry/krizovkarsky-slovnik">Hledat v celém slovníku</a></li><li><a href="/hry/slovnik-reky">Řeky a přítoky</a></li><li><a href="/hry/slovnik-zvirata">Zvířata a rostliny</a></li><li><a href="/hry/slovnik-bohove">Bohové a bohyně</a></li><li><a href="/hry/slovnik-zemepis">Zeměpis a měny</a></li><li><a href="/hry/slovnik-vesmir">Vesmír</a></li><li><a href="/hry/slovnik-mpz">MPZ a kódy států</a></li><li><a href="/hry/slovnik-chemicke-znacky">Chemické značky</a></li></ul>
+  <h2 class="c" id="zvyseny-ton-c">Zvýšený tón C</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>cis</dd></dl>
+  <h2 class="c" id="zvyseny-ton-d">Zvýšený tón D</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>dis</dd></dl>
+  <h2 class="c" id="zvyseny-ton-e">Zvýšený tón E</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>eis</dd></dl>
+  <h2 class="c" id="zvyseny-ton-f">Zvýšený tón F</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>fis</dd></dl>
+  <h2 class="c" id="zvyseny-ton-g">Zvýšený tón G</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>gis</dd></dl>
+  <h2 class="c" id="zvyseny-ton-a">Zvýšený tón A</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>ais</dd></dl>
+  <h2 class="c" id="zvyseny-ton-h">Zvýšený tón H</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>his</dd></dl>
+  <h2 class="c" id="snizeny-ton-c">Snížený tón C</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>ces</dd></dl>
+  <h2 class="c" id="snizeny-ton-d">Snížený tón D</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>des</dd></dl>
+  <h2 class="c" id="snizeny-ton-e">Snížený tón E</h2>
+  <dl class="w"><dt>2 písmena</dt><dd>es</dd></dl>
+  <h2 class="c" id="snizeny-ton-f">Snížený tón F</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>fes</dd></dl>
+  <h2 class="c" id="snizeny-ton-g">Snížený tón G</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>ges</dd></dl>
+  <h2 class="c" id="snizeny-ton-a">Snížený tón A</h2>
+  <dl class="w"><dt>2 písmena</dt><dd>as</dd></dl>
+  <h2 class="c" id="snizeny-ton-h">Snížený tón H</h2>
+  <dl class="w"><dt>1 písmeno</dt><dd>b</dd><dt>3 písmena</dt><dd>hes</dd></dl>
+  <h2 class="c" id="dvakrat-zvyseny-ton-c">Dvakrát zvýšený tón C</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>cisis</dd></dl>
+  <h2 class="c" id="dvakrat-zvyseny-ton-d">Dvakrát zvýšený tón D</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>disis</dd></dl>
+  <h2 class="c" id="dvakrat-zvyseny-ton-e">Dvakrát zvýšený tón E</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>eisis</dd></dl>
+  <h2 class="c" id="dvakrat-zvyseny-ton-f">Dvakrát zvýšený tón F</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>fisis</dd></dl>
+  <h2 class="c" id="dvakrat-zvyseny-ton-g">Dvakrát zvýšený tón G</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>gisis</dd></dl>
+  <h2 class="c" id="dvakrat-zvyseny-ton-a">Dvakrát zvýšený tón A</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>aisis</dd></dl>
+  <h2 class="c" id="dvakrat-zvyseny-ton-h">Dvakrát zvýšený tón H</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>hisis</dd></dl>
+  <h2 class="c" id="dvakrat-snizeny-ton-c">Dvakrát snížený tón C</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>ceses</dd></dl>
+  <h2 class="c" id="dvakrat-snizeny-ton-d">Dvakrát snížený tón D</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>deses</dd></dl>
+  <h2 class="c" id="dvakrat-snizeny-ton-e">Dvakrát snížený tón E</h2>
+  <dl class="w"><dt>4 písmena</dt><dd>eses</dd></dl>
+  <h2 class="c" id="dvakrat-snizeny-ton-f">Dvakrát snížený tón F</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>feses</dd></dl>
+  <h2 class="c" id="dvakrat-snizeny-ton-g">Dvakrát snížený tón G</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>geses</dd></dl>
+  <h2 class="c" id="dvakrat-snizeny-ton-a">Dvakrát snížený tón A</h2>
+  <dl class="w"><dt>4 písmena</dt><dd>asas, ases</dd></dl>
+  <h2 class="c" id="dvakrat-snizeny-ton-h">Dvakrát snížený tón H</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>bes</dd><dt>5 písmen</dt><dd>heses</dd></dl>
+  <h2 class="c" id="stara-solmizacni-slabika">Stará solmizační slabika</h2>
+  <dl class="w"><dt>2 písmena</dt><dd>ut</dd></dl>
+  <h2 class="c" id="solmizacni-slabika">Solmizační slabika</h2>
+  <dl class="w"><dt>2 písmena</dt><dd>do, fa, la, mi, re, si</dd><dt>3 písmena</dt><dd>sol</dd></dl>
+  <h2 class="c" id="hudebni-stupnice">Hudební stupnice</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>dur</dd><dt>4 písmena</dt><dd>moll</dd></dl>
+  <h2 class="c" id="tvrda-stupnice">Tvrdá stupnice</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>dur</dd></dl>
+  <h2 class="c" id="mekka-stupnice">Měkká stupnice</h2>
+  <dl class="w"><dt>4 písmena</dt><dd>moll</dd></dl>
+  <h2 class="c" id="v-hudbe-volne">V hudbě volně</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>largo, lento</dd><dt>6 písmen</dt><dd>adagio, rubato</dd></dl>
+  <h2 class="c" id="v-hudbe-pomalu">V hudbě pomalu</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>grave, largo, lento</dd><dt>6 písmen</dt><dd>adagio</dd></dl>
+  <h2 class="c" id="v-hudbe-rychle">V hudbě rychle</h2>
+  <dl class="w"><dt>6 písmen</dt><dd>presto, vivace</dd><dt>7 písmen</dt><dd>allegro</dd></dl>
+  <h2 class="c" id="v-hudbe-slabe">V hudbě slabě</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>piano</dd></dl>
+  <h2 class="c" id="v-hudbe-co-nejslabeji">V hudbě co nejslaběji</h2>
+  <dl class="w"><dt>10 písmen</dt><dd>pianissimo</dd></dl>
+  <h2 class="c" id="v-hudbe-silne">V hudbě silně</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>forte</dd></dl>
+  <h2 class="c" id="v-hudbe-vazane">V hudbě vázaně</h2>
+  <dl class="w"><dt>6 písmen</dt><dd>legato</dd></dl>
+  <h2 class="c" id="v-hudbe-kratce">V hudbě krátce</h2>
+  <dl class="w"><dt>8 písmen</dt><dd>staccato</dd></dl>
+  <h2 class="c" id="v-hudbe-potom">V hudbě potom</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>poi</dd></dl>
+  <h2 class="c" id="v-hudbe-harfa">V hudbě harfa</h2>
+  <dl class="w"><dt>4 písmena</dt><dd>arpa</dd></dl>
+  <h2 class="c" id="v-hudbe-od-zacatku">V hudbě od začátku</h2>
+  <dl class="w"><dt>6 písmen</dt><dd>da capo</dd></dl>
+  <h2 class="c" id="v-puvodnim-tempu-hudebne">V původním tempu hudebně</h2>
+  <dl class="w"><dt>6 písmen</dt><dd>a tempo</dd></dl>
+  <h2 class="c" id="zpev-bez-nastroju">Zpěv bez nástrojů</h2>
+  <dl class="w"><dt>9 písmen</dt><dd>a cappella</dd></dl>
+  <h2 class="c" id="taktovac-v-hudbe">Taktovač v hudbě</h2>
+  <dl class="w"><dt>8 písmen</dt><dd>dirigent</dd></dl>
+  <h2 class="c" id="skupina-tri-not">Skupina tří not</h2>
+  <dl class="w"><dt>6 písmen</dt><dd>triola</dd></dl>
+  <h2 class="c" id="souzvuk-tri-tonu">Souzvuk tří tónů</h2>
+  <dl class="w"><dt>8 písmen</dt><dd>trojzvuk</dd></dl>
+  <h2 class="c" id="kratka-lyricka-arie">Krátká lyrická árie</h2>
+  <dl class="w"><dt>6 písmen</dt><dd>arieta</dd><dt>8 písmen</dt><dd>kavatina</dd></dl>
+  <h2 class="c" id="operni-hlas">Operní hlas</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>alt, bas</dd><dt>5 písmen</dt><dd>tenor</dd><dt>6 písmen</dt><dd>soprán</dd><dt>7 písmen</dt><dd>baryton</dd><dt>11 písmen</dt><dd>mezzosoprán</dd></dl>
+  <h2 class="c" id="hudebni-skladba">Hudební skladba</h2>
+  <dl class="w"><dt>4 písmena</dt><dd>fuga, opus</dd><dt>5 písmen</dt><dd>etuda, rondo, suita</dd><dt>6 písmen</dt><dd>sonáta</dd><dt>7 písmen</dt><dd>kantáta, koncert</dd><dt>8 písmen</dt><dd>nokturno, serenáda, symfonie</dd><dt>9 písmen</dt><dd>preludium</dd></dl>
+  <h2 class="c" id="hudebni-ukazka">Hudební ukázka</h2>
+  <dl class="w"><dt>4 písmena</dt><dd>demo</dd></dl>
+  <h2 class="c" id="hudebni-zanr">Hudební žánr</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>pop, rap, ska</dd><dt>4 písmena</dt><dd>folk, funk, jazz, punk, rock, soul</dd><dt>5 písmen</dt><dd>blues, metal, swing, techno</dd><dt>6 písmen</dt><dd>reggae</dd><dt>7 písmen</dt><dd>country</dd></dl>
+  <h2 class="c" id="nastroj-podobny-harfe">Nástroj podobný harfě</h2>
+  <dl class="w"><dt>4 písmena</dt><dd>lyra</dd></dl>
+  <p class="note">CH počítáme jako jedno písmeno, mezery ne.</p>
+  <a class="store play" href="/hrat/crossword">Zahrát si dnešní křížovku</a>
+  <p><a href="/hry/krizovkarsky-slovnik">Hledat v celém slovníku</a></p>
+  <details class="t"><summary>Další témata</summary><ul><li><a href="/hry/slovnik-reky">Řeky a přítoky</a></li><li><a href="/hry/slovnik-zvirata">Zvířata</a></li><li><a href="/hry/slovnik-bohove">Bohové a bohyně</a></li><li><a href="/hry/slovnik-zemepis">Zeměpis a měny</a></li><li><a href="/hry/slovnik-vesmir">Vesmír</a></li><li><a href="/hry/slovnik-psi">Plemena psů</a></li><li><a href="/hry/slovnik-rostliny">Rostliny a houby</a></li><li><a href="/hry/slovnik-zeme-a-mesta">Města, státy a pohoří</a></li><li><a href="/hry/slovnik-cizi-slova">Cizí slova</a></li><li><a href="/hry/slovnik-lide">Osobnosti a postavy</a></li><li><a href="/hry/slovnik-kameny-a-chemie">Kameny a chemie</a></li><li><a href="/hry/slovnik-jidlo-a-piti">Jídlo a pití</a></li><li><a href="/hry/slovnik-veci">Oděv, lodě, zbraně a stavby</a></li><li><a href="/hry/slovnik-znacky-aut-a-firem">Značky aut a firem</a></li><li><a href="/hry/slovnik-umeni-a-sport">Umění, karty a sport</a></li><li><a href="/hry/slovnik-zkratky-a-jednotky">Zkratky, předpony a jednotky</a></li><li><a href="/hry/slovnik-nauky-a-lekarstvi">Nauky a lékařství</a></li><li><a href="/hry/slovnik-caste-legendy">Synonyma a časté legendy</a></li><li><a href="/hry/slovnik-mpz">MPZ a kódy států</a></li><li><a href="/hry/slovnik-chemicke-znacky">Chemické značky</a></li><li><a href="/hry/slovnik-hlavni-mesta">Hlavní města</a></li><li><a href="/hry/slovnik-obce">Obce podle okresů</a></li></ul></details>
 
   <footer><p><a href="/">Úvodní stránka Luštilky</a> · <a href="/privacy.html">Zásady ochrany osobních údajů</a></p></footer>
 </main>

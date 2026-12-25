@@ -100,8 +100,12 @@
   dl.w dt { color: var(--muted); font-size: .95rem; padding-top: .1rem; }
   dl.w dd { margin: 0; font: 700 1.05rem "Archivo Narrow", sans-serif; letter-spacing: .03em; text-transform: uppercase; overflow-wrap: anywhere; }
   main h2.c { font-size: 1.25rem; margin: 1.4rem 0 0; scroll-margin-top: 1rem; }
-  nav.t { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: 1rem 0; }
-  nav.t a { display: inline-block; padding: .35rem 0; }
+  details.t { border-block: 1px solid var(--rule); margin: 1rem 0; }
+  details.t + details.t { border-top: 0; margin-top: -1rem; }
+  details.t summary { padding: .8rem 0; cursor: pointer; font-weight: 700; }
+  details.t ul { columns: 15rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+  details.t li { break-inside: avoid; }
+  details.t li a { display: block; padding: .35rem 0; }
   table.k { border-collapse: collapse; width: 100%; margin: 1rem 0; }
   table.k th, table.k td { text-align: left; padding: .4rem .5rem .4rem 0; border-bottom: 1px solid var(--rule); }
   table.k td + td { font: 700 1.05rem "Archivo Narrow", sans-serif; }
@@ -116,11 +120,10 @@
   <div class="eyebrow"><a href="/">Luštilka</a> · <a href="/jak-hrat.html">Jak hrát</a></div>
   <h1 style="color:var(--c2)">Vesmír</h1>
   <div class="rule"></div>
-  <p class="lede">Odpovědi na časté legendy z křížovek, seřazené podle počtu písmen.</p>
-  <nav class="t" aria-label="Legendy na stránce"><a href="#planetka">Planetka</a><a href="#trpaslici-planeta">Trpasličí planeta</a><a href="#planeta">Planeta</a><a href="#mesic-marsu">Měsíc Marsu</a><a href="#mesic-jupitera">Měsíc Jupitera</a><a href="#mesic-saturnu">Měsíc Saturnu</a><a href="#mesic-uranu">Měsíc Uranu</a><a href="#mesic-neptunu">Měsíc Neptunu</a><a href="#mesic-pluta">Měsíc Pluta</a><a href="#jasna-hvezda">Jasná hvězda</a><a href="#souhvezdi-jizni-oblohy">Souhvězdí jižní oblohy</a><a href="#souhvezdi-severni-oblohy">Souhvězdí severní oblohy</a><a href="#souhvezdi-zverokruhu">Souhvězdí zvěrokruhu</a></nav>
-  <p class="note">Písmeno CH počítáme jako jedno, jak je v českých křížovkách zvykem. Mezery se nepočítají.</p>
+  <p class="lede">Odpovědi podle počtu písmen.</p>
+  <details class="t"><summary>Najít legendu na stránce</summary><ul><li><a href="#hvezda-v-souhvezdi-orla">Hvězda v souhvězdí Orla</a></li><li><a href="#hvezda-v-souhvezdi-ryb">Hvězda v souhvězdí Ryb</a></li><li><a href="#hvezda-velkeho-psa">Hvězda velkého psa</a></li><li><a href="#hvezda-velkeho-vozu">Hvězda velkého vozu</a></li><li><a href="#jasna-hvezda">Jasná hvězda</a></li><li><a href="#mesic-jupitera">Měsíc Jupitera</a></li><li><a href="#mesic-marsu">Měsíc Marsu</a></li><li><a href="#mesic-neptunu">Měsíc Neptunu</a></li><li><a href="#mesic-pluta">Měsíc Pluta</a></li><li><a href="#mesic-saturnu">Měsíc Saturnu</a></li><li><a href="#mesic-uranu">Měsíc Uranu</a></li><li><a href="#planeta">Planeta</a></li><li><a href="#planetka">Planetka</a></li><li><a href="#planetka-c-111">Planetka č. 111</a></li><li><a href="#planetka-c-152">Planetka č. 152</a></li><li><a href="#planetka-c-1603">Planetka č. 1603</a></li><li><a href="#planetka-c-2463">Planetka č. 2463</a></li><li><a href="#planetka-c-4104">Planetka č. 4104</a></li><li><a href="#planetka-c-634">Planetka č. 634</a></li><li><a href="#souhvezdi-jizni-oblohy">Souhvězdí jižní oblohy</a></li><li><a href="#souhvezdi-severni-oblohy">Souhvězdí severní oblohy</a></li><li><a href="#souhvezdi-zverokruhu">Souhvězdí zvěrokruhu</a></li><li><a href="#trpaslici-planeta">Trpasličí planeta</a></li></ul></details>
   <h2 class="c" id="planetka">Planetka</h2>
-  <dl class="w"><dt>3 písmena</dt><dd>Ida</dd><dt>4 písmena</dt><dd>Eros, Hebe, Iris, Juno</dd><dt>5 písmen</dt><dd>Flora, Metis, Psyche, Vesta</dd><dt>6 písmen</dt><dd>Gaspra, Hygiea, Pallas</dd><dt>7 písmen</dt><dd>Astraea</dd><dt>8 písmen</dt><dd>Mathilda</dd></dl>
+  <dl class="w"><dt>3 písmena</dt><dd>Ate, Echo, Ida, Ino</dd><dt>4 písmena</dt><dd>Eros, Hebe, Iris, Juno, Leto, Maja</dd><dt>5 písmen</dt><dd>Flora, Irene, Metis, Psyche, Vesta</dd><dt>6 písmen</dt><dd>Gaspra, Hygiea, Pallas, Sylvia, Thalia, Themis</dd><dt>7 písmen</dt><dd>Astraea</dd><dt>8 písmen</dt><dd>Mathilda</dd></dl>
   <h2 class="c" id="trpaslici-planeta">Trpasličí planeta</h2>
   <dl class="w"><dt>4 písmena</dt><dd>Eris</dd><dt>5 písmen</dt><dd>Ceres, Pluto</dd><dt>6 písmen</dt><dd>Haumea</dd><dt>8 písmen</dt><dd>Makemake</dd></dl>
   <h2 class="c" id="planeta">Planeta</h2>
@@ -145,11 +148,30 @@
   <dl class="w"><dt>4 písmena</dt><dd>Drak, Lyra</dd><dt>5 písmen</dt><dd>Labuť, Pegas, Vozka</dd><dt>6 písmen</dt><dd>Kefeus, Pastýř, Žirafa</dd><dt>7 písmen</dt><dd>Perseus</dd><dt>8 písmen</dt><dd>Herkules</dd><dt>9 písmen</dt><dd>Andromeda, Kasiopeja</dd><dt>13 písmen</dt><dd>Malá medvědice</dd><dt>14 písmen</dt><dd>Velká medvědice</dd></dl>
   <h2 class="c" id="souhvezdi-zverokruhu">Souhvězdí zvěrokruhu</h2>
   <dl class="w"><dt>3 písmena</dt><dd>Býk, Lev, Rak</dd><dt>4 písmena</dt><dd>Ryby, Štír, Váhy</dd><dt>5 písmen</dt><dd>Beran, Panna</dd><dt>6 písmen</dt><dd>Vodnář</dd><dt>7 písmen</dt><dd>Kozoroh, Střelec</dd><dt>8 písmen</dt><dd>Blíženci</dd></dl>
-  <h2>Zahraj si dnešní křížovku</h2>
-  <p>Luštilka má každý den novou malou i velkou českou křížovku, zdarma a bez registrace.</p>
-  <a class="store play" href="/hrat/crossword">Otevřít dnešní křížovku</a>
-  <h2>Další témata slovníku</h2>
-  <ul class="others"><li><a href="/hry/krizovkarsky-slovnik">Hledat v celém slovníku</a></li><li><a href="/hry/slovnik-reky">Řeky a přítoky</a></li><li><a href="/hry/slovnik-zvirata">Zvířata a rostliny</a></li><li><a href="/hry/slovnik-bohove">Bohové a bohyně</a></li><li><a href="/hry/slovnik-zemepis">Zeměpis a měny</a></li><li><a href="/hry/slovnik-hudba-a-jazyky">Hudba, tanec a jazyky</a></li><li><a href="/hry/slovnik-mpz">MPZ a kódy států</a></li><li><a href="/hry/slovnik-chemicke-znacky">Chemické značky</a></li></ul>
+  <h2 class="c" id="hvezda-velkeho-vozu">Hvězda velkého vozu</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>Alkor, Dubhe, Merak, Mizar</dd><dt>6 písmen</dt><dd>Alioth, Alkaid, Megrez, Phekda</dd></dl>
+  <h2 class="c" id="hvezda-velkeho-psa">Hvězda velkého psa</h2>
+  <dl class="w"><dt>6 písmen</dt><dd>Adhara, Sirius</dd></dl>
+  <h2 class="c" id="hvezda-v-souhvezdi-orla">Hvězda v souhvězdí Orla</h2>
+  <dl class="w"><dt>6 písmen</dt><dd>Altair</dd></dl>
+  <h2 class="c" id="hvezda-v-souhvezdi-ryb">Hvězda v souhvězdí Ryb</h2>
+  <dl class="w"><dt>7 písmen</dt><dd>Alrischa</dd></dl>
+  <h2 class="c" id="planetka-c-111">Planetka č. 111</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>Ate</dd></dl>
+  <h2 class="c" id="planetka-c-152">Planetka č. 152</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>Atala</dd></dl>
+  <h2 class="c" id="planetka-c-634">Planetka č. 634</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>Ute</dd></dl>
+  <h2 class="c" id="planetka-c-1603">Planetka č. 1603</h2>
+  <dl class="w"><dt>4 písmena</dt><dd>Neva</dd></dl>
+  <h2 class="c" id="planetka-c-2463">Planetka č. 2463</h2>
+  <dl class="w"><dt>7 písmen</dt><dd>Sterpin</dd></dl>
+  <h2 class="c" id="planetka-c-4104">Planetka č. 4104</h2>
+  <dl class="w"><dt>3 písmena</dt><dd>Alu</dd></dl>
+  <p class="note">CH počítáme jako jedno písmeno, mezery ne.</p>
+  <a class="store play" href="/hrat/crossword">Zahrát si dnešní křížovku</a>
+  <p><a href="/hry/krizovkarsky-slovnik">Hledat v celém slovníku</a></p>
+  <details class="t"><summary>Další témata</summary><ul><li><a href="/hry/slovnik-reky">Řeky a přítoky</a></li><li><a href="/hry/slovnik-zvirata">Zvířata</a></li><li><a href="/hry/slovnik-bohove">Bohové a bohyně</a></li><li><a href="/hry/slovnik-zemepis">Zeměpis a měny</a></li><li><a href="/hry/slovnik-hudba-a-jazyky">Hudba a tanec</a></li><li><a href="/hry/slovnik-psi">Plemena psů</a></li><li><a href="/hry/slovnik-rostliny">Rostliny a houby</a></li><li><a href="/hry/slovnik-zeme-a-mesta">Města, státy a pohoří</a></li><li><a href="/hry/slovnik-cizi-slova">Cizí slova</a></li><li><a href="/hry/slovnik-lide">Osobnosti a postavy</a></li><li><a href="/hry/slovnik-kameny-a-chemie">Kameny a chemie</a></li><li><a href="/hry/slovnik-jidlo-a-piti">Jídlo a pití</a></li><li><a href="/hry/slovnik-veci">Oděv, lodě, zbraně a stavby</a></li><li><a href="/hry/slovnik-znacky-aut-a-firem">Značky aut a firem</a></li><li><a href="/hry/slovnik-umeni-a-sport">Umění, karty a sport</a></li><li><a href="/hry/slovnik-zkratky-a-jednotky">Zkratky, předpony a jednotky</a></li><li><a href="/hry/slovnik-nauky-a-lekarstvi">Nauky a lékařství</a></li><li><a href="/hry/slovnik-caste-legendy">Synonyma a časté legendy</a></li><li><a href="/hry/slovnik-mpz">MPZ a kódy států</a></li><li><a href="/hry/slovnik-chemicke-znacky">Chemické značky</a></li><li><a href="/hry/slovnik-hlavni-mesta">Hlavní města</a></li><li><a href="/hry/slovnik-obce">Obce podle okresů</a></li></ul></details>
 
   <footer><p><a href="/">Úvodní stránka Luštilky</a> · <a href="/privacy.html">Zásady ochrany osobních údajů</a></p></footer>
 </main>

@@ -100,8 +100,12 @@
   dl.w dt { color: var(--muted); font-size: .95rem; padding-top: .1rem; }
   dl.w dd { margin: 0; font: 700 1.05rem "Archivo Narrow", sans-serif; letter-spacing: .03em; text-transform: uppercase; overflow-wrap: anywhere; }
   main h2.c { font-size: 1.25rem; margin: 1.4rem 0 0; scroll-margin-top: 1rem; }
-  nav.t { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: 1rem 0; }
-  nav.t a { display: inline-block; padding: .35rem 0; }
+  details.t { border-block: 1px solid var(--rule); margin: 1rem 0; }
+  details.t + details.t { border-top: 0; margin-top: -1rem; }
+  details.t summary { padding: .8rem 0; cursor: pointer; font-weight: 700; }
+  details.t ul { columns: 15rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+  details.t li { break-inside: avoid; }
+  details.t li a { display: block; padding: .35rem 0; }
   table.k { border-collapse: collapse; width: 100%; margin: 1rem 0; }
   table.k th, table.k td { text-align: left; padding: .4rem .5rem .4rem 0; border-bottom: 1px solid var(--rule); }
   table.k td + td { font: 700 1.05rem "Archivo Narrow", sans-serif; }
@@ -116,9 +120,8 @@
   <div class="eyebrow"><a href="/">Luštilka</a> · <a href="/jak-hrat.html">Jak hrát</a></div>
   <h1 style="color:var(--c2)">Bohové a bohyně</h1>
   <div class="rule"></div>
-  <p class="lede">Odpovědi na časté legendy z křížovek, seřazené podle počtu písmen.</p>
-  <nav class="t" aria-label="Legendy na stránce"><a href="#recky-buh-lasky">Řecký bůh lásky</a><a href="#rimsky-buh-lasky">Římský bůh lásky</a><a href="#recky-buh-valky">Řecký bůh války</a><a href="#recky-buh-more">Řecký bůh moře</a><a href="#recky-buh-slunce">Řecký bůh slunce</a><a href="#recky-buh-nebe">Řecký bůh nebe</a><a href="#recky-buh-vina">Řecký bůh vína</a><a href="#recky-buh-stad">Řecký bůh stád</a><a href="#recky-buh-vetru">Řecký bůh větrů</a><a href="#recky-buh-ohne">Řecký bůh ohně</a><a href="#recky-buh-podsveti">Řecký bůh podsvětí</a><a href="#recky-buh-spanku">Řecký bůh spánku</a><a href="#recky-buh-smrti">Řecký bůh smrti</a><a href="#recky-buh-obchodu">Řecký bůh obchodu</a><a href="#recka-bohyne">Řecká bohyně</a><a href="#bohyne-jara">Bohyně jara</a><a href="#bohyne-jitra">Bohyně jitra</a><a href="#bohyne-pomsty">Bohyně pomsty</a><a href="#bohyne-duhy">Bohyně duhy</a><a href="#bohyne-lovu">Bohyně lovu</a><a href="#bohyne-lasky">Bohyně lásky</a><a href="#bohyne-vitezstvi">Bohyně vítězství</a><a href="#bohyne-svaru">Bohyně sváru</a><a href="#bohyne-urody">Bohyně úrody</a><a href="#bohyne-mesice">Bohyně měsíce</a><a href="#bohyne-moudrosti">Bohyně moudrosti</a><a href="#bohyne-stesti">Bohyně štěstí</a><a href="#bohyne-zimy">Bohyně zimy</a><a href="#rimsky-buh">Římský bůh</a><a href="#buh-hromu">Bůh hromu</a><a href="#buh-nebe">Bůh nebe</a><a href="#egyptsky-buh-slunce">Egyptský bůh slunce</a><a href="#egyptsky-buh-zeme">Egyptský bůh země</a><a href="#egyptsky-buh-podsveti">Egyptský bůh podsvětí</a><a href="#egyptsky-buh">Egyptský bůh</a><a href="#egyptska-bohyne">Egyptská bohyně</a><a href="#seversky-buh">Severský bůh</a><a href="#severska-bohyne">Severská bohyně</a><a href="#slovansky-buh">Slovanský bůh</a><a href="#hinduisticky-buh">Hinduistický bůh</a><a href="#hinduisticky-buh-lasky">Hinduistický bůh lásky</a></nav>
-  <p class="note">Písmeno CH počítáme jako jedno, jak je v českých křížovkách zvykem. Mezery se nepočítají.</p>
+  <p class="lede">Odpovědi podle počtu písmen.</p>
+  <details class="t"><summary>Najít legendu na stránce</summary><ul><li><a href="#bohyne-duhy">Bohyně duhy</a></li><li><a href="#bohyne-jara">Bohyně jara</a></li><li><a href="#bohyne-jitra">Bohyně jitra</a></li><li><a href="#bohyne-lasky">Bohyně lásky</a></li><li><a href="#bohyne-lovu">Bohyně lovu</a></li><li><a href="#bohyne-mesice">Bohyně měsíce</a></li><li><a href="#bohyne-moudrosti">Bohyně moudrosti</a></li><li><a href="#bohyne-pomsty">Bohyně pomsty</a></li><li><a href="#bohyne-svaru">Bohyně sváru</a></li><li><a href="#bohyne-stesti">Bohyně štěstí</a></li><li><a href="#bohyne-urody">Bohyně úrody</a></li><li><a href="#bohyne-vitezstvi">Bohyně vítězství</a></li><li><a href="#bohyne-zimy">Bohyně zimy</a></li><li><a href="#buh-hromu">Bůh hromu</a></li><li><a href="#buh-nebe">Bůh nebe</a></li><li><a href="#egyptska-bohyne">Egyptská bohyně</a></li><li><a href="#egyptsky-buh">Egyptský bůh</a></li><li><a href="#egyptsky-buh-podsveti">Egyptský bůh podsvětí</a></li><li><a href="#egyptsky-buh-slunce">Egyptský bůh slunce</a></li><li><a href="#egyptsky-buh-zeme">Egyptský bůh země</a></li><li><a href="#hinduisticky-buh">Hinduistický bůh</a></li><li><a href="#hinduisticky-buh-lasky">Hinduistický bůh lásky</a></li><li><a href="#recka-bohyne">Řecká bohyně</a></li><li><a href="#recky-buh-lasky">Řecký bůh lásky</a></li><li><a href="#recky-buh-more">Řecký bůh moře</a></li><li><a href="#recky-buh-nebe">Řecký bůh nebe</a></li><li><a href="#recky-buh-obchodu">Řecký bůh obchodu</a></li><li><a href="#recky-buh-ohne">Řecký bůh ohně</a></li><li><a href="#recky-buh-podsveti">Řecký bůh podsvětí</a></li><li><a href="#recky-buh-slunce">Řecký bůh slunce</a></li><li><a href="#recky-buh-smrti">Řecký bůh smrti</a></li><li><a href="#recky-buh-spanku">Řecký bůh spánku</a></li><li><a href="#recky-buh-stad">Řecký bůh stád</a></li><li><a href="#recky-buh-valky">Řecký bůh války</a></li><li><a href="#recky-buh-vetru">Řecký bůh větrů</a></li><li><a href="#recky-buh-vina">Řecký bůh vína</a></li><li><a href="#rimsky-buh">Římský bůh</a></li><li><a href="#rimsky-buh-lasky">Římský bůh lásky</a></li><li><a href="#severska-bohyne">Severská bohyně</a></li><li><a href="#seversky-buh">Severský bůh</a></li><li><a href="#slovansky-buh">Slovanský bůh</a></li><li><a href="#slovansky-buh-hromu">Slovanský bůh hromu</a></li><li><a href="#sumersky-buh-vod">Sumerský bůh vod</a></li></ul></details>
   <h2 class="c" id="recky-buh-lasky">Řecký bůh lásky</h2>
   <dl class="w"><dt>4 písmena</dt><dd>Erós</dd></dl>
   <h2 class="c" id="rimsky-buh-lasky">Římský bůh lásky</h2>
@@ -197,15 +200,18 @@
   <dl class="w"><dt>3 písmena</dt><dd>Hel, Rán, Sif</dd><dt>4 písmena</dt><dd>Idun</dd><dt>5 písmen</dt><dd>Freya, Frigg</dd></dl>
   <h2 class="c" id="slovansky-buh">Slovanský bůh</h2>
   <dl class="w"><dt>5 písmen</dt><dd>Perun, Veles</dd><dt>6 písmen</dt><dd>Dažbog, Svarog</dd><dt>7 písmen</dt><dd>Stribog</dd><dt>8 písmen</dt><dd>Radegast</dd><dt>9 písmen</dt><dd>Svantovít</dd></dl>
+  <h2 class="c" id="slovansky-buh-hromu">Slovanský bůh hromu</h2>
+  <dl class="w"><dt>5 písmen</dt><dd>Perun</dd></dl>
+  <h2 class="c" id="sumersky-buh-vod">Sumerský bůh vod</h2>
+  <dl class="w"><dt>4 písmena</dt><dd>Enki</dd></dl>
   <h2 class="c" id="hinduisticky-buh">Hinduistický bůh</h2>
   <dl class="w"><dt>4 písmena</dt><dd>Agni, Jama, Káma, Šiva</dd><dt>5 písmen</dt><dd>Indra, Višnu</dd><dt>6 písmen</dt><dd>Brahma, Ganéša, Krišna, Varuna</dd></dl>
   <h2 class="c" id="hinduisticky-buh-lasky">Hinduistický bůh lásky</h2>
   <dl class="w"><dt>4 písmena</dt><dd>Káma</dd></dl>
-  <h2>Zahraj si dnešní křížovku</h2>
-  <p>Luštilka má každý den novou malou i velkou českou křížovku, zdarma a bez registrace.</p>
-  <a class="store play" href="/hrat/crossword">Otevřít dnešní křížovku</a>
-  <h2>Další témata slovníku</h2>
-  <ul class="others"><li><a href="/hry/krizovkarsky-slovnik">Hledat v celém slovníku</a></li><li><a href="/hry/slovnik-reky">Řeky a přítoky</a></li><li><a href="/hry/slovnik-zvirata">Zvířata a rostliny</a></li><li><a href="/hry/slovnik-zemepis">Zeměpis a měny</a></li><li><a href="/hry/slovnik-hudba-a-jazyky">Hudba, tanec a jazyky</a></li><li><a href="/hry/slovnik-vesmir">Vesmír</a></li><li><a href="/hry/slovnik-mpz">MPZ a kódy států</a></li><li><a href="/hry/slovnik-chemicke-znacky">Chemické značky</a></li></ul>
+  <p class="note">CH počítáme jako jedno písmeno, mezery ne.</p>
+  <a class="store play" href="/hrat/crossword">Zahrát si dnešní křížovku</a>
+  <p><a href="/hry/krizovkarsky-slovnik">Hledat v celém slovníku</a></p>
+  <details class="t"><summary>Další témata</summary><ul><li><a href="/hry/slovnik-reky">Řeky a přítoky</a></li><li><a href="/hry/slovnik-zvirata">Zvířata</a></li><li><a href="/hry/slovnik-zemepis">Zeměpis a měny</a></li><li><a href="/hry/slovnik-hudba-a-jazyky">Hudba a tanec</a></li><li><a href="/hry/slovnik-vesmir">Vesmír</a></li><li><a href="/hry/slovnik-psi">Plemena psů</a></li><li><a href="/hry/slovnik-rostliny">Rostliny a houby</a></li><li><a href="/hry/slovnik-zeme-a-mesta">Města, státy a pohoří</a></li><li><a href="/hry/slovnik-cizi-slova">Cizí slova</a></li><li><a href="/hry/slovnik-lide">Osobnosti a postavy</a></li><li><a href="/hry/slovnik-kameny-a-chemie">Kameny a chemie</a></li><li><a href="/hry/slovnik-jidlo-a-piti">Jídlo a pití</a></li><li><a href="/hry/slovnik-veci">Oděv, lodě, zbraně a stavby</a></li><li><a href="/hry/slovnik-znacky-aut-a-firem">Značky aut a firem</a></li><li><a href="/hry/slovnik-umeni-a-sport">Umění, karty a sport</a></li><li><a href="/hry/slovnik-zkratky-a-jednotky">Zkratky, předpony a jednotky</a></li><li><a href="/hry/slovnik-nauky-a-lekarstvi">Nauky a lékařství</a></li><li><a href="/hry/slovnik-caste-legendy">Synonyma a časté legendy</a></li><li><a href="/hry/slovnik-mpz">MPZ a kódy států</a></li><li><a href="/hry/slovnik-chemicke-znacky">Chemické značky</a></li><li><a href="/hry/slovnik-hlavni-mesta">Hlavní města</a></li><li><a href="/hry/slovnik-obce">Obce podle okresů</a></li></ul></details>
 
   <footer><p><a href="/">Úvodní stránka Luštilky</a> · <a href="/privacy.html">Zásady ochrany osobních údajů</a></p></footer>
 </main>
