@@ -1,3 +1,0 @@
-var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="34aba222-d0a5-4cb1-a12d-46571b9a1c95",_sentryDebugIdIdentifier="sentry-dbid-34aba222-d0a5-4cb1-a12d-46571b9a1c95")}catch(e){}
-var SENTRY_RELEASE;SENTRY_RELEASE={name: "Luštilka", version: "1.0.0"};
-__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"megaLoader",{enumerable:!0,get:function(){return L}});var o=r(d[0]),t=r(d[1]),n=r(d[2]),c=r(d[3]);const u=Object.fromEntries(c.PUZZLES.map(o=>[o.id,o])),s=new t.BundledLoader(u),L=o.MEGA_URL?new n.RemoteLoader(o.MEGA_URL,s,"megakrizovka",{rows:12,cols:9}):s},1072,[789,785,989,790]);
