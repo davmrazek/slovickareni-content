@@ -1,0 +1,473 @@
+{
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "rows": 12,
+  "cols": 9,
+  "grid": [
+    [
+      "#",
+      "#",
+      "Z",
+      "A",
+      "D",
+      "#",
+      "V",
+      "U",
+      "Z"
+    ],
+    [
+      "#",
+      "S",
+      "A",
+      "M",
+      "Y",
+      "#",
+      "E",
+      "M",
+      "A"
+    ],
+    [
+      "K",
+      "U",
+      "N",
+      "#",
+      "#",
+      "U",
+      "S",
+      "E",
+      "K"
+    ],
+    [
+      "U",
+      "K",
+      "R",
+      "A",
+      "S",
+      "T",
+      "#",
+      "N",
+      "O"
+    ],
+    [
+      "R",
+      "N",
+      "#",
+      "Z",
+      "L",
+      "O",
+      "C",
+      "I",
+      "N"
+    ],
+    [
+      "T",
+      "E",
+      "Z",
+      "#",
+      "O",
+      "K",
+      "O",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "D",
+      "A",
+      "V",
+      "#",
+      "Z",
+      "A",
+      "K"
+    ],
+    [
+      "S",
+      "K",
+      "A",
+      "L",
+      "N",
+      "I",
+      "#",
+      "K",
+      "R"
+    ],
+    [
+      "E",
+      "R",
+      "#",
+      "F",
+      "I",
+      "N",
+      "S",
+      "K",
+      "O"
+    ],
+    [
+      "N",
+      "A",
+      "S",
+      "A",
+      "#",
+      "#",
+      "K",
+      "R",
+      "K"
+    ],
+    [
+      "O",
+      "S",
+      "M",
+      "#",
+      "M",
+      "I",
+      "R",
+      "A",
+      "#"
+    ],
+    [
+      "V",
+      "A",
+      "S",
+      "#",
+      "L",
+      "E",
+      "Z",
+      "#",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 3,
+      "clue": "Kormidelníkovo místo na lodi"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 6,
+      "cells": 3,
+      "clue": "Povoz"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Pouhý"
+    },
+    {
+      "num": 8,
+      "row": 1,
+      "col": 6,
+      "cells": 3,
+      "clue": "Destinnová křestním jménem"
+    },
+    {
+      "num": 9,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Šachová figura"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 5,
+      "cells": 4,
+      "clue": "Část trati"
+    },
+    {
+      "num": 11,
+      "row": 3,
+      "col": 0,
+      "cells": 6,
+      "clue": "Odcizit"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 7,
+      "cells": 2,
+      "clue": "Kód Norska"
+    },
+    {
+      "num": 15,
+      "row": 4,
+      "col": 0,
+      "cells": 2,
+      "clue": "Chem. zn. radonu"
+    },
+    {
+      "num": 16,
+      "row": 4,
+      "col": 3,
+      "cells": 6,
+      "clue": "Trestný čin"
+    },
+    {
+      "num": 18,
+      "row": 5,
+      "col": 0,
+      "cells": 3,
+      "clue": "Také (kniž.)"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 4,
+      "cells": 3,
+      "clue": "Zrakový orgán"
+    },
+    {
+      "num": 21,
+      "row": 6,
+      "col": 2,
+      "cells": 3,
+      "clue": "Zástup"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 6,
+      "cells": 3,
+      "clue": "Školák"
+    },
+    {
+      "num": 26,
+      "row": 7,
+      "col": 0,
+      "cells": 6,
+      "clue": "Kamenný"
+    },
+    {
+      "num": 29,
+      "row": 7,
+      "col": 7,
+      "cells": 2,
+      "clue": "Chem. zn. kryptonu"
+    },
+    {
+      "num": 30,
+      "row": 8,
+      "col": 0,
+      "cells": 2,
+      "clue": "Chem. zn. erbia"
+    },
+    {
+      "num": 31,
+      "row": 8,
+      "col": 3,
+      "cells": 6,
+      "clue": "Stát s metropolí Helsinky"
+    },
+    {
+      "num": 33,
+      "row": 9,
+      "col": 0,
+      "cells": 4,
+      "clue": "Americký vesmírný úřad"
+    },
+    {
+      "num": 35,
+      "row": 9,
+      "col": 6,
+      "cells": 3,
+      "clue": "Část těla mezi hlavou a trupem"
+    },
+    {
+      "num": 36,
+      "row": 10,
+      "col": 0,
+      "cells": 3,
+      "clue": "Počet noh pavouka"
+    },
+    {
+      "num": 37,
+      "row": 10,
+      "col": 4,
+      "cells": 4,
+      "clue": "Rozměr"
+    },
+    {
+      "num": 39,
+      "row": 11,
+      "col": 0,
+      "cells": 3,
+      "clue": "Přivlastňovací zájmeno (vy)"
+    },
+    {
+      "num": 40,
+      "row": 11,
+      "col": 4,
+      "cells": 3,
+      "clue": "Nepravda"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 4,
+      "clue": "Umělecký druh"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "cells": 2,
+      "clue": "Chem. zn. americia"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "cells": 2,
+      "clue": "Chem. zn. dysprosia"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 6,
+      "cells": 3,
+      "clue": "Dědina"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 7,
+      "cells": 5,
+      "clue": "Ars (lat.)"
+    },
+    {
+      "num": 6,
+      "row": 0,
+      "col": 8,
+      "cells": 5,
+      "clue": "Právní norma"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 1,
+      "cells": 5,
+      "clue": "Dámský oděv"
+    },
+    {
+      "num": 9,
+      "row": 2,
+      "col": 0,
+      "cells": 4,
+      "clue": "Tenisový dvorec"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 5,
+      "cells": 4,
+      "clue": "Ofenziva"
+    },
+    {
+      "num": 12,
+      "row": 3,
+      "col": 3,
+      "cells": 2,
+      "clue": "Teprve"
+    },
+    {
+      "num": 13,
+      "row": 3,
+      "col": 4,
+      "cells": 6,
+      "clue": "Verbální"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 6,
+      "cells": 3,
+      "clue": "Vztažné zájmeno (stř. rod)"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 2,
+      "cells": 3,
+      "clue": "Jestli"
+    },
+    {
+      "num": 22,
+      "row": 6,
+      "col": 3,
+      "cells": 4,
+      "clue": "Řecké A"
+    },
+    {
+      "num": 24,
+      "row": 6,
+      "col": 7,
+      "cells": 5,
+      "clue": "Metropole Ghany"
+    },
+    {
+      "num": 25,
+      "row": 6,
+      "col": 8,
+      "cells": 4,
+      "clue": "Taneční prvek"
+    },
+    {
+      "num": 26,
+      "row": 7,
+      "col": 0,
+      "cells": 5,
+      "clue": "Město u Ostravy"
+    },
+    {
+      "num": 27,
+      "row": 7,
+      "col": 1,
+      "cells": 5,
+      "clue": "Předmět estetiky"
+    },
+    {
+      "num": 28,
+      "row": 7,
+      "col": 5,
+      "cells": 2,
+      "clue": "Chem. zn. india"
+    },
+    {
+      "num": 32,
+      "row": 8,
+      "col": 6,
+      "cells": 4,
+      "clue": "Přes"
+    },
+    {
+      "num": 34,
+      "row": 9,
+      "col": 2,
+      "cells": 3,
+      "clue": "Krátká textová zpráva (zkr.)"
+    },
+    {
+      "num": 37,
+      "row": 10,
+      "col": 4,
+      "cells": 2,
+      "clue": "Mililitr (zn.)"
+    },
+    {
+      "num": 38,
+      "row": 10,
+      "col": 5,
+      "cells": 2,
+      "clue": "Kód Irska"
+    }
+  ]
+}

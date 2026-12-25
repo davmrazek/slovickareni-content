@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "N",
+      "I",
+      "C",
+      "#"
+    ],
+    [
+      "R",
+      "A",
+      "K",
+      "E",
+      "V"
+    ],
+    [
+      "O",
+      "P",
+      "O",
+      "N",
+      "A"
+    ],
+    [
+      "V",
+      "I",
+      "N",
+      "I",
+      "K"
+    ],
+    [
+      "#",
+      "S",
+      "A",
+      "T",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 3,
+      "clue": "Nula (přen.)"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Schránka na ostatky"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Závěs před jevištěm"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Provinilec"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 1,
+      "cells": 3,
+      "clue": "Oděv (kniž.)"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Epitaf"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Pravoslavný obraz"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Ukazovat zuby"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Hrob (kniž.)"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "Pytel"
+    }
+  ]
+}
