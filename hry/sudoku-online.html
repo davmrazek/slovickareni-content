@@ -102,6 +102,13 @@
   .bar button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
   .bar button:disabled { opacity: .4; cursor: default; }
   #say { margin: .4rem 0; }
+  /* everything to read stays closed under the game, so the page is just the game */
+  .rest-of-page { margin-top: 1.2rem; border: 0; padding: 0; }
+  .rest-of-page > summary { display: inline-block; padding: .7rem 0; color: var(--muted); font: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .rest-of-page > summary::after { content: " ▾"; }
+  .rest-of-page[open] > summary::after { content: " ▴"; }
+  .rest-of-page > h2:first-of-type { margin-top: 1rem; }
+  footer { margin-top: 1.5rem; }
   #end { background: var(--surface); border: 1px solid var(--rule); padding: 1rem 1.1rem; margin: 1rem 0; }
   #end p { margin: 0 0 .8rem; }
   @media print {
@@ -176,7 +183,7 @@
     <div id="end" hidden><div class="bar"><button type="button" id="next"></button><button type="button" id="harder"></button></div><a class="play" href="/hrat/">Dnešní křížovka a další hádanky</a></div>
     <button type="button" id="print">Vytisknout tohle sudoku</button>
   </div>
-  <div class="rest-of-page">
+  <details class="rest-of-page"><summary>Pravidla, postup a časté otázky</summary>
   <p class="lede">Klasické sudoku 9×9 v pěti obtížnostech. Každý den nové, a když nestačí, dostaneš hned další. Čas nikdo neměří.</p>
   <h2>Pravidla sudoku</h2>
   <ul class="rules"><li>Doplň do prázdných políček čísla 1 až 9.</li><li>V každém řádku, v každém sloupci a v každém čtverci 3×3 je každé číslo právě jednou.</li><li>Každé zadání má jediné řešení.</li></ul>
@@ -203,7 +210,7 @@
   <p>Stejné číslo je v řádku, sloupci nebo čtverci dvakrát. Jedno z nich je špatně.</p>
   <h3>Čím se liší lehké a těžké sudoku?</h3>
   <p>Velmi lehké má na začátku 48 vyplněných čísel, lehké 40, střední kolem 31 a těžká jen kolem 25. U těžkých navíc nestačí nejjednodušší postupy.</p>
-  </div>
+  </details>
   <script>
 (() => {
 // Classic sudoku: dealing and solving. Runs in the page (inlined by build-pages.mjs, which drops
