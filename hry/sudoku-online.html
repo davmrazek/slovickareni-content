@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sudoku online zdarma: lehké, střední i těžké | Luštilka</title>
-<meta name="description" content="Sudoku 9×9 online zdarma, lehké, střední i těžké. Každý den nové, další kdykoli chceš. S poznámkami a nápovědou, bez reklam a bez registrace.">
-<meta property="og:title" content="Sudoku online zdarma: lehké, střední i těžké">
-<meta property="og:description" content="Sudoku 9×9 online zdarma, lehké, střední i těžké. Každý den nové, další kdykoli chceš. S poznámkami a nápovědou, bez reklam a bez registrace.">
+<title>Sudoku online zdarma, od lehkého po velmi těžké | Luštilka</title>
+<meta name="description" content="Sudoku 9×9 online zdarma v pěti obtížnostech. Každý den nové, další kdykoli chceš. Nápověda poradí další krok. Česky, bez reklam a bez registrace.">
+<meta property="og:title" content="Sudoku online zdarma, od lehkého po velmi těžké">
+<meta property="og:description" content="Sudoku 9×9 online zdarma v pěti obtížnostech. Každý den nové, další kdykoli chceš. Nápověda poradí další krok. Česky, bez reklam a bez registrace.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Luštilka">
 <meta property="og:url" content="https://lustilka.cz/hry/sudoku-online">
@@ -110,20 +110,52 @@
     main { padding: 0; }
   }
 
-  #board { display: grid; grid-template-columns: repeat(9, 1fr); width: min(100%, 30rem); aspect-ratio: 1; border: 2px solid var(--ink); margin: .6rem 0; }
-  #board button { min-width: 0; min-height: 0; padding: 0; border: 0; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); border-radius: 0; background: var(--surface); color: var(--c1); font: 700 clamp(1.1rem, 5.2vw, 1.7rem)/1 "Archivo Narrow", sans-serif; cursor: pointer; touch-action: manipulation; }
+  main { padding-top: 1rem; }
+  h1 { font-size: clamp(1.7rem, 7vw, 2.4rem); }
+  .rule { margin: .4rem 0 .6rem; }
+  #game { --side: min(100%, 30rem, max(17rem, 100svh - 18.2rem)); }
+  #levels { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin: 0; width: min(100%, 30rem); }
+  #game .bar button { min-width: 0; padding: 0 .1rem; font-size: clamp(.66rem, 3.2vw, .86rem); line-height: 1.1; letter-spacing: .02em; }
+  #levels button { position: relative; }
+  #levels .done::after { content: "✓"; position: absolute; top: 1px; right: 4px; font-size: .8rem; color: var(--c4); }
+  #levels .done[aria-pressed="true"]::after { color: inherit; }
+  #status { display: flex; flex-direction: column; justify-content: center; min-height: 2.9rem; margin: .2rem 0; line-height: 1.25; }
+  #status .label { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; width: var(--side); letter-spacing: .06em; }
+  #say { margin: 0; min-height: 0; color: var(--ink); font-size: 1rem; }
+  #say:not(:empty) + .label { display: none; }
+  #board { display: grid; grid-template-columns: repeat(9, 1fr); width: var(--side); aspect-ratio: 1; border: 2px solid var(--ink); margin: 0 0 .5rem; }
+  #board button { min-width: 0; min-height: 0; padding: 0; border: 0; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); border-radius: 0; background: var(--surface); color: var(--c1); font: 700 clamp(1.2rem, 6vw, 1.9rem)/1 "Archivo Narrow", sans-serif; cursor: pointer; touch-action: manipulation; }
   #board .r { border-right: 2px solid var(--ink); }
   #board .b { border-bottom: 2px solid var(--ink); }
   #board .given { color: var(--ink); }
-  #board .near { background: var(--bg); }
-  #board .same { background: color-mix(in srgb, var(--c4) 22%, var(--surface)); }
+  #board .near { background: color-mix(in srgb, var(--ink) 8%, var(--surface)); }
+  #board .same { background: color-mix(in srgb, var(--c4) 28%, var(--surface)); }
+  #board .look { background: color-mix(in srgb, var(--green) 26%, var(--surface)); }
   #board .on { outline: 3px solid var(--c4); outline-offset: -3px; position: relative; }
   #board .bad { color: var(--c7); text-decoration: underline; }
-  #board .notes { font-size: clamp(.55rem, 2.3vw, .75rem); line-height: 1.15; color: var(--muted); }
+  #board .notes { font-size: clamp(.6rem, 2.6vw, .8rem); line-height: 1.15; color: var(--muted); }
+  #play[hidden] { display: none; }
   #pad { display: grid; grid-template-columns: repeat(9, 1fr); gap: 4px; width: min(100%, 30rem); }
-  #pad button { min-width: 0; min-height: 52px; padding: 0; border: 1px solid var(--ink); background: var(--surface); color: var(--ink); font: 700 1.4rem "Archivo Narrow", sans-serif; cursor: pointer; touch-action: manipulation; }
+  #pad button { min-width: 0; min-height: 50px; padding: 0; border: 1px solid var(--ink); background: var(--surface); color: var(--ink); font: 700 1.5rem "Archivo Narrow", sans-serif; cursor: pointer; touch-action: manipulation; }
   #pad button:disabled { opacity: .25; }
-  @media print { #board button { background: #fff !important; outline: 0 !important; color: #000 !important; } #board .notes { color: transparent !important; } }
+  #tools { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin: .5rem 0; width: min(100%, 30rem); }
+  #end { margin: 0; padding: .6rem .8rem; }
+  #end .bar { margin: 0 0 .5rem; }
+  #game #end .bar button { padding: 0 1rem; font-size: .95rem; min-height: 50px; }
+  #next { background: var(--ink); color: var(--bg); }
+  #end a { font-size: 1rem; }
+  #print { min-height: 44px; padding: 0; border: 0; background: none; color: var(--green); font: inherit; text-decoration: underline; cursor: pointer; }
+  .rest-of-page .lede { margin-top: 1rem; }
+  @media (min-width: 46rem) {
+    #game { --side: min(28rem, max(20rem, 100svh - 13.5rem)); display: grid; grid-template-columns: var(--side) 1fr; column-gap: 1.2rem; align-items: start; }
+    #levels, #status { grid-column: 1 / -1; }
+    #print { grid-column: 1; justify-self: start; }
+    #pad { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    #pad button { min-height: 3.6rem; font-size: 1.8rem; }
+    #tools { grid-template-columns: repeat(2, 1fr); gap: 6px; }
+    #fresh { grid-column: 1 / -1; }
+  }
+  @media print { #print, #levels, #status, #play { display: none !important; } #game { display: block; } #board { width: 30rem; } #board button { background: #fff !important; outline: 0 !important; color: #000 !important; } #board .notes { color: transparent !important; } }
 </style>
 <script src="/navsteva.js" async></script>
 </head>
@@ -132,37 +164,45 @@
   <div class="eyebrow"><a href="/">Luštilka</a> · <a href="/jak-hrat.html">Jak hrát</a></div>
   <h1 style="color:var(--c4)">Sudoku online</h1>
   <div class="rule"></div>
-  <p class="lede">Klasické sudoku 9×9 ve třech obtížnostech. Každý den nové, a když nestačí, dostaneš hned další.</p>
   <noscript><p>Sudoku potřebuje zapnutý JavaScript. Bez něj si můžeš <a href="/hry/sudoku-k-tisku">sudoku vytisknout</a>.</p></noscript>
-  <div id="game" hidden>
-    <div class="bar" id="levels"><button type="button" data-level="lehke">Lehké</button><button type="button" data-level="stredni">Střední</button><button type="button" data-level="tezke">Těžké</button></div>
-    <div class="label" id="which"></div>
+  <div id="game" data-level="" hidden>
+    <div class="bar" id="levels"><button type="button" data-level="velmi-lehke">Velmi lehké</button><button type="button" data-level="lehke">Lehké</button><button type="button" data-level="stredni">Střední</button><button type="button" data-level="tezke">Těžké</button><button type="button" data-level="velmi-tezke">Velmi těžké</button></div>
+    <div id="status"><div id="say" role="status"></div><div class="label"><span id="which"></span><span id="won"></span></div></div>
     <div id="board" role="group" aria-label="Sudoku 9×9"></div>
-    <div id="pad"></div>
-    <div id="say" role="status"></div>
-    <div id="end" hidden><p>Hotovo, správně! Každý den máme i osm dalších hádanek: křížovku, Slovo dne, Souvislosti a další.</p><a class="store play" href="/hrat/">Dnešní hádanky v Luštilce</a></div>
-    <div class="bar"><button type="button" id="pencil" aria-pressed="false">Tužka</button><button type="button" id="erase">Smazat</button><button type="button" id="back">Zpět</button><button type="button" id="hint">Napovědět</button><button type="button" id="fresh">Nové</button><button type="button" id="print">Vytisknout</button></div>
+    <div id="play">
+      <div id="pad"></div>
+      <div class="bar" id="tools"><button type="button" id="pencil" aria-pressed="false">Tužka</button><button type="button" id="erase">Smazat</button><button type="button" id="back">Zpět</button><button type="button" id="hint">Nápověda</button><button type="button" id="fresh">Nové</button></div>
+    </div>
+    <div id="end" hidden><div class="bar"><button type="button" id="next"></button><button type="button" id="harder"></button></div><a class="play" href="/hrat/">Dnešní křížovka a další hádanky</a></div>
+    <button type="button" id="print">Vytisknout tohle sudoku</button>
   </div>
   <div class="rest-of-page">
+  <p class="lede">Klasické sudoku 9×9 v pěti obtížnostech. Každý den nové, a když nestačí, dostaneš hned další. Čas nikdo neměří.</p>
   <h2>Pravidla sudoku</h2>
   <ul class="rules"><li>Doplň do prázdných políček čísla 1 až 9.</li><li>V každém řádku, v každém sloupci a v každém čtverci 3×3 je každé číslo právě jednou.</li><li>Každé zadání má jediné řešení.</li></ul>
 
   <h2>Jak na sudoku krok za krokem</h2>
   <ol class="steps"><li><b>Jediné možné číslo.</b> Vyber políčko, které má kolem sebe hodně vyplněných čísel, a vyškrtej všechna z jeho řádku, sloupce a čtverce. Když zbude jedno, patří sem.</li><li><b>Jediné možné místo.</b> Vezmi jedno číslo a hledej ve čtverci 3×3, kam se ještě vejde. Řádky a sloupce, které už ho mají, odpadají.</li><li><b>Tužka.</b> Zapni ji a zapiš si do políček, co připadá v úvahu. Po každém doplněném čísle poznámky ubývají samy.</li><li><b>Dvojice.</b> Když dvě políčka v řádku mohou obsahovat jen stejná dvě čísla, žádné jiné políčko toho řádku je mít nemůže.</li></ol>
-  <p>Na lehké a střední sudoku v Luštilce stačí první dva kroky. Těžké vždycky chce i něco navíc.</p>
+  <p>Na první tři obtížnosti stačí první dva kroky. Těžké chce i tužku a vyškrtávání, ale nikdy hádání. Velmi těžké je pro ty, kdo znají i pokročilé postupy.</p>
+  <p>Začínáš? Postup s obrázky najdeš na stránce <a href="/hry/sudoku-pro-zacatecniky">sudoku pro začátečníky</a>.</p>
+
+  <h2>Když se zasekneš</h2>
+  <p>Stiskni Nápověda. Poprvé ti jen ukáže, kam se podívat. Podruhé číslo doplní. Když máš někde chybu, ukáže ti ji.</p>
 
   <h2>K vytištění a pro kratší chvíle</h2>
   <ul class="others"><li><a href="/hry/sudoku-k-tisku">Sudoku k vytištění v PDF, i pro děti</a></li><li><a href="/hry/mini-sudoku">Mini sudoku 6×6 na pár minut</a></li><li><a href="/hry/osmismerky">Osmisměrky online</a></li><li><a href="/hry/binairo">Binairo, logická hra se dvěma značkami</a></li></ul>
 
   <h2>Časté otázky</h2>
   <h3>Je sudoku zdarma?</h3>
-  <p>Ano. Nemá reklamy ani placené funkce a nemusíš se registrovat. Rozehrané sudoku zůstane uložené v tvém prohlížeči.</p>
+  <p>Ano. Nemá reklamy ani placené funkce a nemusíš se registrovat. Rozehrané sudoku i počet vyřešených zůstanou uložené v tvém prohlížeči.</p>
+  <h3>Hodí se pro seniory?</h3>
+  <p>Ano. Čísla jsou velká, hraje se klepnutím a nikde neběží čas. Kdo má radši papír, může si každé sudoku vytisknout.</p>
   <h3>Kolik sudoku tu je?</h3>
-  <p>Každý den tři nová, pro každou obtížnost jedno. Tlačítkem Nové dostaneš další, kolikrát chceš.</p>
+  <p>Každý den pět nových, pro každou obtížnost jedno. Tlačítkem Nové dostaneš další, kolikrát chceš.</p>
   <h3>Co znamenají červená čísla?</h3>
   <p>Stejné číslo je v řádku, sloupci nebo čtverci dvakrát. Jedno z nich je špatně.</p>
   <h3>Čím se liší lehké a těžké sudoku?</h3>
-  <p>Lehké má na začátku 40 vyplněných čísel, střední kolem 31 a těžké jen kolem 24. U těžkého navíc nestačí nejjednodušší postupy.</p>
+  <p>Velmi lehké má na začátku 48 vyplněných čísel, lehké 40, střední kolem 31 a těžká jen kolem 25. U těžkých navíc nestačí nejjednodušší postupy.</p>
   </div>
   <script>
 (() => {
@@ -248,9 +288,93 @@ function boxOf(i, n) {
   return [...Array(n).keys()].map((k) => (r + Math.floor(k / w)) * n + c + (k % w)).filter((j) => j !== i);
 }
 
-const LEVELS = { lehke: { givens: 40, singles: true }, stredni: { givens: 31, singles: true }, tezke: { givens: 24, singles: false } };
+/** The 27 rows, columns and boxes of a 9×9 board, in that order. */
+const UNITS = [...Array(27).keys()].map((u) => [...Array(9).keys()].map((k) => {
+  const i = u % 9;
+  if (u < 9) return i * 9 + k;
+  if (u < 18) return k * 9 + i;
+  return (Math.floor(i / 3) * 3 + Math.floor(k / 3)) * 9 + (i % 3) * 3 + (k % 3);
+}));
 
-/** A board with exactly one solution. Easy and medium ones never need more than single candidates; hard ones do. */
+/** The easiest cell to fill now: the only place for a number in a box, row or column, or the only number for a cell. */
+function single(marks) {
+  for (const u of [...UNITS.keys()].sort((a, b) => (b >= 18) - (a >= 18)))
+    for (let v = 1; v <= 9; v++) {
+      const places = UNITS[u].filter((i) => marks[i] & (1 << v));
+      if (places.length === 1) return { cell: places[0], value: v, unit: UNITS[u], kind: u < 9 ? "row" : u < 18 ? "column" : "box" };
+    }
+  const cell = marks.findIndex((m) => bits(m) === 1);
+  return cell < 0 ? null : { cell, value: 31 - Math.clz32(marks[cell]), unit: [cell], kind: "cell" };
+}
+
+/** Crosses out candidates with the first of these methods that gets anywhere, and returns its name. */
+function crossOut(marks) {
+  const drop = (cells, mask) => {
+    let hit = false;
+    for (const i of cells) if (marks[i] & mask) (marks[i] &= ~mask), (hit = true);
+    return hit;
+  };
+  // a number that fits a box only in one line, or a line only in one box
+  for (let a = 0; a < 27; a++)
+    for (let b = a < 18 ? 18 : 0; b < (a < 18 ? 27 : 18); b++)
+      for (let v = 1; v <= 9; v++) {
+        const places = UNITS[a].filter((i) => marks[i] & (1 << v));
+        if (places.length && places.every((i) => UNITS[b].includes(i)) && drop(UNITS[b].filter((i) => !UNITS[a].includes(i)), 1 << v)) return "line";
+      }
+  // two or three cells that share two or three numbers; the cells left over can be the ones that share
+  for (const size of [2, 3])
+    for (const unit of UNITS) {
+      const open = unit.filter((i) => marks[i]);
+      const groups = (from, picked) =>
+        picked.length === size ? [picked] : open.slice(from).flatMap((i, k) => groups(from + k + 1, [...picked, i]));
+      for (const group of groups(0, [])) {
+        const rest = open.filter((i) => !group.includes(i));
+        const inside = group.reduce((m, i) => m | marks[i], 0), outside = rest.reduce((m, i) => m | marks[i], 0);
+        if (bits(inside) === size && drop(rest, inside)) return size === 2 ? "pair" : "triple";
+        if (bits(inside & ~outside) === size && drop(group, outside)) return size === 2 ? "pair" : "triple";
+      }
+    }
+  return null;
+}
+
+/**
+ * The next cell a person can work out on a 9×9 board without mistakes: which one, its value, the
+ * cells to look at, and the methods needed before it shows. Null when these methods are not enough.
+ */
+function nextStep(board, marks = board.map((v, i) => (v ? 0 : options(board, i, 9)))) {
+  const methods = new Set();
+  for (;;) {
+    const found = single(marks);
+    if (found) return { ...found, methods: [...methods] };
+    const method = crossOut(marks);
+    if (!method) return null;
+    methods.add(method);
+  }
+}
+
+/** Can it be finished with the methods of nextStep, so without guessing? */
+function byLogic(board) {
+  const b = [...board], marks = b.map((v, i) => (v ? 0 : options(b, i, 9)));
+  for (let step; (step = nextStep(b, marks)); ) {
+    b[step.cell] = step.value;
+    marks[step.cell] = 0;
+    for (const j of peers(9)[step.cell]) marks[j] &= ~(1 << step.value);
+  }
+  return b.every(Boolean);
+}
+
+const LEVELS = {
+  "velmi-lehke": { givens: 48, singles: true },
+  lehke: { givens: 40, singles: true },
+  stredni: { givens: 31, singles: true },
+  tezke: { givens: 26, singles: false, logic: true },
+  "velmi-tezke": { givens: 24, singles: false, logic: false },
+};
+
+/**
+ * A board with exactly one solution. The first three levels never need more than single candidates.
+ * Hard ones do, but no guessing; very hard ones need more than nextStep knows.
+ */
 function deal(level, random = Math.random, n = 9) {
   const shuffle = (a) => {
     for (let i = a.length - 1; i > 0; i--) {
@@ -259,7 +383,7 @@ function deal(level, random = Math.random, n = 9) {
     }
     return a;
   };
-  const { givens, singles } = n === 9 ? LEVELS[level] : { givens: n === 6 ? 16 : 7, singles: true };
+  const { givens, singles, logic } = n === 9 ? LEVELS[level] : { givens: n === 6 ? 16 : 7, singles: true };
   for (;;) {
     const solution = solve(Array(n * n).fill(0), n, 1, () => shuffle([...Array(n).keys()].map((v) => v + 1)))[0];
     const board = [...solution];
@@ -271,17 +395,19 @@ function deal(level, random = Math.random, n = 9) {
       if (singles ? bySingles(board, n) : solve(board, n).length === 1) left--;
       else board[i] = v;
     }
-    if (n === 9 && !singles && bySingles(board, n)) continue; // turned out easy
+    if (n === 9 && !singles && (bySingles(board, n) || byLogic(board) !== logic)) continue; // another level
     if (singles && left > givens + 2) continue;
     return { board, solution };
   }
 }
 
-// Plays sudoku on /hry/sudoku-online. build-pages.mjs puts sudoku.mjs (deal, solve) above this.
-const KEY = "hry:sudoku", NAMES = { lehke: "lehké", stredni: "střední", tezke: "těžké" };
+// Plays sudoku on /hry/sudoku-online and /hry/sudoku-pro-zacatecniky. build-pages.mjs puts sudoku.mjs above this.
+const KEY = "hry:sudoku", NAMES = { "velmi-lehke": "velmi lehké", lehke: "lehké", stredni: "střední", tezke: "těžké", "velmi-tezke": "velmi těžké" };
+const ORDER = Object.keys(NAMES);
 const $ = (id) => document.getElementById(id);
 const board = $("board"), say = $("say");
 const today = () => new Date().toLocaleDateString("sv", { timeZone: "Europe/Prague" });
+const dayBefore = (day) => new Date(Date.parse(`${day}T12:00Z`) - 864e5).toISOString().slice(0, 10);
 const seeded = (text) => {
   let s = [...text].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) | 0, 7);
   return () => {
@@ -291,13 +417,17 @@ const seeded = (text) => {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 };
-let games = {}, level = "lehke", at = 0, pencil = false;
+let games = {}, level = "lehke", at = 0, pencil = false, tip = null;
+// solved boards: how many ever, the last day with one, days in a row up to it, and that day's daily levels
+let won = { total: 0, last: "", streak: 0, daily: [] };
 try {
   const kept = JSON.parse(localStorage.getItem(KEY));
   if (kept?.games && NAMES[kept.level]) ({ games, level } = kept);
+  if (kept?.won) won = kept.won;
 } catch {}
+level = $("game").dataset.level || level;
 const keep = () => {
-  try { localStorage.setItem(KEY, JSON.stringify({ games, level })); } catch {}
+  try { localStorage.setItem(KEY, JSON.stringify({ games, level, won })); } catch {}
 };
 const start = (daily) => {
   const { board: given, solution } = deal(level, daily ? seeded(today() + level) : Math.random);
@@ -305,6 +435,19 @@ const start = (daily) => {
   at = given.indexOf(0);
 };
 const sameUnit = (a, b) => peers(9)[a].includes(b);
+const solved = (g) => g.cells.every((v, i) => v === g.solution[i]);
+const dailyDone = (l) => won.last === today() && won.daily.includes(l);
+const count = (n, one, few, many) => `${n} ${n === 1 ? one : n > 1 && n < 5 ? few : many}`;
+const score = () => {
+  const days = won.last === today() || won.last === dayBefore(today()) ? won.streak : 0;
+  return (won.total ? `Vyřešeno celkem ${won.total}` : "") + (days > 1 ? `, ${count(days, "den", "dny", "dní")} v řadě` : "");
+};
+function win(g) {
+  const day = today();
+  if (won.last !== day) won = { ...won, last: day, streak: won.last === dayBefore(day) ? won.streak + 1 : 1, daily: [] };
+  won.total++;
+  if (g.day === day) won.daily.push(level);
+}
 
 const cells = [...Array(81).keys()].map((i) => {
   const el = document.createElement("button");
@@ -318,29 +461,42 @@ const cells = [...Array(81).keys()].map((i) => {
 });
 
 function draw() {
-  const g = games[level], done = g.cells.every((v, i) => v === g.solution[i]);
+  const g = games[level], done = solved(g);
   cells.forEach((el, i) => {
     const v = g.cells[i], bad = v && peers(9)[i].some((j) => g.cells[j] === v);
-    el.className = el.className.replace(/ ?(given|on|near|same|bad|notes)\b/g, "");
+    el.className = el.className.replace(/ ?(given|on|near|same|bad|notes|look)\b/g, "");
     if (g.given[i]) el.classList.add("given");
     if (i === at) el.classList.add("on");
     else if (sameUnit(at, i)) el.classList.add("near");
     if (v && v === g.cells[at] && i !== at) el.classList.add("same");
     if (bad) el.classList.add("bad");
+    if (tip?.unit.includes(i)) el.classList.add("look");
     el.tabIndex = i === at ? 0 : -1;
     const notes = [1, 2, 3, 4, 5, 6, 7, 8, 9].filter((n) => g.notes[i] & (1 << n));
     if (!v && notes.length) el.classList.add("notes");
     el.textContent = v || notes.join(" ");
     el.setAttribute("aria-label", `řádek ${Math.floor(i / 9) + 1}, sloupec ${(i % 9) + 1}: ${v ? v + (bad ? ", opakuje se" : "") : "prázdné"}`);
   });
-  for (const b of $("levels").children) b.setAttribute("aria-pressed", b.dataset.level === level);
+  for (const b of $("levels").children) {
+    b.setAttribute("aria-pressed", b.dataset.level === level);
+    b.classList.toggle("done", dailyDone(b.dataset.level));
+    b.setAttribute("aria-label", NAMES[b.dataset.level] + (dailyDone(b.dataset.level) ? ", dnešní vyřešené" : ""));
+  }
   for (const b of $("pad").children) if (b.dataset.n) b.disabled = done || g.cells.filter((v) => v === +b.dataset.n).length === 9;
   $("pencil").setAttribute("aria-pressed", pencil);
   $("back").disabled = done || !g.back.length;
   $("hint").disabled = $("erase").disabled = done;
-  $("which").textContent = `${g.day === today() ? "Dnešní" : "Náhodné"} sudoku, ${NAMES[level]}`;
+  $("which").textContent = `${g.day === today() ? "Dnešní" : "Další"} sudoku, ${NAMES[level]}`;
+  $("won").textContent = score();
   $("end").hidden = !done;
-  if (done) say.textContent = "Hotovo, správně!";
+  $("play").hidden = done;
+  if (done) {
+    say.textContent = `Hotovo, správně! ${score()}.`;
+    const harder = ORDER[ORDER.indexOf(level) + 1];
+    $("next").textContent = `Další ${NAMES[level]}`;
+    $("harder").hidden = !harder;
+    if (harder) $("harder").textContent = `Zkusit ${NAMES[harder]}`;
+  }
 }
 function put(i, v) {
   const g = games[level];
@@ -355,7 +511,9 @@ function put(i, v) {
     g.notes[i] = 0;
     if (g.cells[i]) for (const j of peers(9)[i]) g.notes[j] &= ~(1 << v);
   }
+  tip = null;
   say.textContent = g.cells.every(Boolean) ? "Něco nesedí. Čísla, která se opakují, jsou červená." : "";
+  if (solved(g)) win(g);
   keep();
   draw();
 }
@@ -373,50 +531,72 @@ $("back").onclick = () => {
   if (!last) return;
   g.cells = [...last[0]].map(Number);
   g.notes = last[1];
+  tip = null;
   say.textContent = "";
   keep();
   draw();
 };
+// The first press says where to look, the second one fills the number in.
+const LOOK = { box: "Ve vyznačeném čtverci", row: "Ve vyznačeném řádku", column: "Ve vyznačeném sloupci" };
 $("hint").onclick = () => {
   const g = games[level];
+  if (tip) {
+    const { cell, value } = tip, was = pencil;
+    at = cell;
+    pencil = false;
+    put(cell, value);
+    pencil = was;
+    draw();
+    return;
+  }
   const wrong = g.cells.findIndex((v, i) => v && v !== g.solution[i]);
   if (wrong >= 0) {
     at = wrong;
-    draw();
     say.textContent = "Označené číslo je špatně.";
+    draw();
     return;
   }
-  if (g.cells[at]) at = g.cells.indexOf(0);
-  const was = pencil;
-  pencil = false;
-  put(at, g.solution[at]);
-  pencil = was;
+  tip = nextStep(g.cells);
+  if (!tip) {
+    // too hard to explain: the chosen cell, or the first empty one
+    const cell = g.cells[at] ? g.cells.indexOf(0) : at;
+    tip = { cell, value: g.solution[cell], unit: [cell], kind: "guess" };
+  }
+  const more = tip.methods?.length ? "Tady nejdřív pomůže tužka a vyškrtávání. " : "";
+  if (tip.kind === "guess") say.textContent = "Tenhle krok je opravdu těžký. Stiskni Nápověda ještě jednou a číslo se doplní.";
+  else if (tip.kind === "cell") say.textContent = `${more}Do označeného políčka se hodí jen jedno číslo. Které?`;
+  else say.textContent = `${more}${LOOK[tip.kind]} je pro číslo ${tip.value} jen jedno místo. Kde?`;
+  if (tip.unit.length === 1) at = tip.cell;
   draw();
 };
+const open = (l, daily) => {
+  level = l;
+  if (daily !== undefined || !games[level]) start(daily ?? !dailyDone(level));
+  at = Math.max(0, games[level].cells.indexOf(0));
+  tip = null;
+  delete $("fresh").dataset.sure;
+  say.textContent = "";
+  keep();
+  draw();
+};
+// after a win: today's board of that level if it is still waiting, otherwise a new one
+$("next").onclick = () => open(level, !dailyDone(level));
+$("harder").onclick = () => {
+  const l = ORDER[ORDER.indexOf(level) + 1];
+  if (games[l] && !solved(games[l])) open(l);
+  else open(l, !dailyDone(l));
+};
 $("fresh").onclick = () => {
-  const g = games[level], begun = g.back.length && !g.cells.every((v, i) => v === g.solution[i]);
+  const g = games[level], begun = g.back.length && !solved(g);
   // a second press starts a new one: a half-solved board is not thrown away by accident
   if (begun && $("fresh").dataset.sure !== "1") {
     $("fresh").dataset.sure = "1";
     say.textContent = "Rozehrané sudoku se smaže. Stiskni Nové ještě jednou.";
     return;
   }
-  delete $("fresh").dataset.sure;
-  start(false);
-  say.textContent = "";
-  keep();
-  draw();
+  open(level, false);
 };
-for (const b of $("levels").children)
-  b.onclick = () => {
-    level = b.dataset.level;
-    delete $("fresh").dataset.sure;
-    if (!games[level]) start(true);
-    at = Math.max(0, games[level].cells.indexOf(0));
-    say.textContent = "";
-    keep();
-    draw();
-  };
+for (const b of $("levels").children) b.onclick = () => open(b.dataset.level);
 board.onkeydown = (e) => {
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   const step = { ArrowUp: -9, ArrowDown: 9, ArrowLeft: -1, ArrowRight: 1 }[e.key];
@@ -429,9 +609,9 @@ board.onkeydown = (e) => {
   cells[at].focus();
 };
 $("print").onclick = () => print();
-// yesterday's daily board that nobody touched gives way to today's
-for (const [l, g] of Object.entries(games)) if (g.day && g.day !== today() && (!g.back.length || g.cells.every((v, i) => v === g.solution[i]))) delete games[l];
-if (!games[level]) start(true);
+// a solved board, and yesterday's that nobody touched, give way to today's
+for (const [l, g] of Object.entries(games)) if (solved(g) ? !dailyDone(l) || g.day !== today() : g.day && g.day !== today() && !g.back.length) delete games[l];
+if (!games[level]) start(!dailyDone(level));
 at = Math.max(0, games[level].cells.indexOf(0));
 $("game").hidden = false;
 draw();
