@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Luštilka: české hádanky na každý den zdarma | křížovka, sudoku, Slovo dne</title>
+<title>Luštilka: české hádanky na každý den zdarma | křížovky, sudoku, osmisměrky</title>
 <meta name="description" content="Osm nových českých hádanek každý den, k tomu sudoku a osmisměrky, kolik chceš. Zdarma, bez reklam, bez stahování a bez účtu.">
 <meta property="og:title" content="Luštilka: denní české hádanky">
 <meta property="og:description" content="Osm nových českých hádanek každý den, k tomu sudoku a osmisměrky, kolik chceš. Zdarma, bez reklam, bez stahování a bez účtu.">
@@ -45,7 +45,8 @@
   h1 { font: 900 clamp(1.9rem, 8vw, 2.7rem)/1.05 "Fraunces", Georgia, serif; letter-spacing: -.03em; margin: 0; }
   .why { margin-left: auto; padding: .8rem 0 .8rem .5rem; color: var(--muted); font: 700 .95rem "Archivo Narrow", sans-serif; text-underline-offset: 3px; }
   .lede { font-size: 1.15rem; line-height: 1.4; margin: 1.1rem 0; }
-  .play { display: grid; place-items: center; min-height: 58px; padding: 0 1.2rem; background: var(--ink); color: var(--bg); text-decoration: none; font: 700 1.05rem "Archivo Narrow", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+  .play { display: grid; place-items: center; align-content: center; min-height: 64px; padding: .5rem 1.2rem; background: var(--ink); color: var(--bg); text-decoration: none; font: 700 1.05rem "Archivo Narrow", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+  .play small { font-size: .85rem; letter-spacing: .04em; text-transform: none; opacity: .8; }
   h2 { font: 700 .85rem "Archivo Narrow", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 1.7rem 0 .6rem; }
   .endless { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
   .endless a { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem .8rem; padding: .8rem; background: var(--surface); border: 1px solid var(--rule); text-decoration: none; }
@@ -73,8 +74,8 @@
     <a class="why" href="proc-lustilka">Proč Luštilka?</a>
   </header>
 
-  <p class="lede">České hádanky zdarma, bez reklam a bez účtu.</p>
-  <a class="play" id="play" href="hrat/wordle">Hrát dnešní Slovo dne</a>
+  <p class="lede">Křížovky, sudoku, osmisměrky a další české hádanky na jednom místě. Zdarma, bez reklam a bez účtu.</p>
+  <a class="play" id="play" href="hrat/"><span id="go">Hrát dnešní hry</span><small>8 nových každý den</small></a>
 
   <h2>Hraj, kolik chceš</h2>
   <div class="endless">
@@ -85,34 +86,34 @@
   <h2>Každý den nové</h2>
   <ul>
     <li><a href="hrat/crossword"><span class="name" style="color:var(--c1)">Křížovka</span><span class="sub">malá, 5×5</span></a></li>
-    <li><a href="hrat/megakrizovka"><span class="name" style="color:var(--c2)">MegaKřížovka</span><span class="sub">velká, 9×12</span></a></li>
-    <li><a href="hrat/wordle"><span class="name" style="color:var(--c3)">Slovo dne</span><span class="sub">uhodni slovo</span></a></li>
+    <li><a href="hrat/megakrizovka"><span class="name" style="color:var(--c2)">MegaKřížovka</span><span class="sub">velká a těžká, 9×12</span></a></li>
     <li><a href="hrat/connections"><span class="name" style="color:var(--c5)">Souvislosti</span><span class="sub">najdi skupiny slov</span></a></li>
     <li><a href="hrat/sudoku"><span class="name" style="color:var(--c4)">Čísla</span><span class="sub">mini sudoku</span></a></li>
     <li><a href="hrat/digits"><span class="name" style="color:var(--c6)">Počty</span><span class="sub">slož číslo</span></a></li>
     <li><a href="hrat/pips"><span class="name" style="color:var(--c7)">Kostky</span><span class="sub">domino</span></a></li>
     <li><a href="hrat/takuzu"><span class="name" style="color:var(--c8)">Dvojice</span><span class="sub">logická mřížka</span></a></li>
+    <li><a href="hrat/wordle"><span class="name" style="color:var(--c3)">Slovo dne</span><span class="sub">uhodni slovo</span></a></li>
   </ul>
 
   <footer><a href="jak-hrat.html">Jak hrát</a> · <a href="proc-lustilka#tisk">K vytištění</a> · <a href="privacy.html">Soukromí</a></footer>
 </main>
 <script>
-// someone who has played here before goes on, they don't start
+// someone who has played here before goes on, they don't start. A newcomer has just seen all the
+// games on this page, so the button skips the game's own welcome screen with the same list.
 try {
-  if (localStorage.getItem("app:onboarded")) {
-    const play = document.getElementById("play");
-    play.textContent = "Pokračovat ve hraní";
-    play.href = "hrat/";
-  }
+  if (localStorage.getItem("app:onboarded")) document.getElementById("go").textContent = "Pokračovat ve hraní";
+  document.getElementById("play").addEventListener("click", () => {
+    try { localStorage.setItem("app:onboarded", "1"); } catch {}
+  });
 } catch {}
 
-// The game gets ready while the visitor reads, so the first puzzle opens at once. The windows
+// The game gets ready while the visitor reads, so the list of games opens at once. The windows
 // inside Instagram and TikTok on an iPhone have no service worker: there the browser's own
 // cache holds what the game's page asks for.
 if (!navigator.connection?.saveData) {
   addEventListener("load", () => {
     if ("serviceWorker" in navigator) return navigator.serviceWorker.register("/hrat/sw.js").catch(() => {});
-    fetch("/hrat/wordle")
+    fetch("/hrat/")
       .then((r) => r.text())
       .then((html) => {
         for (const [, file] of html.matchAll(/(?:src|href)="(\/hrat\/[^"]+\.(?:js|ttf))"/g)) fetch(file).catch(() => {});
