@@ -1,0 +1,42 @@
+{
+  "id": "conn-377",
+  "groups": [
+    {
+      "name": "Části letadla",
+      "words": [
+        "NOS",
+        "TRUP",
+        "KŘÍDLO",
+        "OCAS"
+      ]
+    },
+    {
+      "name": "Spouští alergii",
+      "words": [
+        "PRACH",
+        "SRST",
+        "LEPEK",
+        "ROZTOČ"
+      ]
+    },
+    {
+      "name": "Cyklistický závod",
+      "words": [
+        "ČELO",
+        "PELOTON",
+        "ETAPA",
+        "SPURT"
+      ]
+    },
+    {
+      "name": "S opačným i/y mají jiný význam",
+      "words": [
+        "PYL",
+        "VÝR",
+        "BIDLO",
+        "LÍČKO"
+      ]
+    }
+  ],
+  "date": "2026-12-29"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "E",
+      "R",
+      "O",
+      "S"
+    ],
+    [
+      "#",
+      "T",
+      "U",
+      "P",
+      "Y"
+    ],
+    [
+      "Z",
+      "A",
+      "K",
+      "O",
+      "N"
+    ],
+    [
+      "O",
+      "P",
+      "A",
+      "R",
+      "#"
+    ],
+    [
+      "K",
+      "A",
+      "V",
+      "A",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Řecký bůh lásky"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Neostrý"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Právní norma"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Lehká mlha"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 0,
+      "cells": 4,
+      "clue": "Nápoj obsahující kofein"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Úsek závodu"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Část kabátu"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Podpěra"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 4,
+      "cells": 3,
+      "clue": "Mužský potomek"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Pytel vlny či chmele"
+    }
+  ]
+}
