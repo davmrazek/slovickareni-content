@@ -1,0 +1,473 @@
+{
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "rows": 12,
+  "cols": 9,
+  "grid": [
+    [
+      "D",
+      "U",
+      "S",
+      "E",
+      "#",
+      "J",
+      "A",
+      "#",
+      "#"
+    ],
+    [
+      "O",
+      "C",
+      "K",
+      "O",
+      "#",
+      "A",
+      "P",
+      "O",
+      "D"
+    ],
+    [
+      "L",
+      "E",
+      "O",
+      "S",
+      "#",
+      "N",
+      "A",
+      "T",
+      "O"
+    ],
+    [
+      "U",
+      "L",
+      "L",
+      "#",
+      "C",
+      "A",
+      "R",
+      "A",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "A",
+      "C",
+      "H",
+      "#",
+      "A",
+      "K",
+      "T"
+    ],
+    [
+      "V",
+      "S",
+      "#",
+      "P",
+      "O",
+      "#",
+      "T",
+      "A",
+      "M"
+    ],
+    [
+      "A",
+      "T",
+      "P",
+      "#",
+      "D",
+      "R",
+      "#",
+      "R",
+      "A"
+    ],
+    [
+      "S",
+      "A",
+      "L",
+      "#",
+      "I",
+      "N",
+      "U",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "C",
+      "A",
+      "S",
+      "T",
+      "#",
+      "V",
+      "I",
+      "T"
+    ],
+    [
+      "R",
+      "I",
+      "T",
+      "A",
+      "#",
+      "L",
+      "E",
+      "D",
+      "A"
+    ],
+    [
+      "S",
+      "T",
+      "I",
+      "T",
+      "#",
+      "O",
+      "S",
+      "E",
+      "K"
+    ],
+    [
+      "#",
+      "#",
+      "T",
+      "Y",
+      "#",
+      "S",
+      "T",
+      "A",
+      "T"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 0,
+      "cells": 4,
+      "clue": "Nitro"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 5,
+      "cells": 2,
+      "clue": "Ego"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Smyčka při pletení"
+    },
+    {
+      "num": 8,
+      "row": 1,
+      "col": 5,
+      "cells": 4,
+      "clue": "A podobně (zkr.)"
+    },
+    {
+      "num": 11,
+      "row": 2,
+      "col": 0,
+      "cells": 4,
+      "clue": "Janáček křestním jménem"
+    },
+    {
+      "num": 12,
+      "row": 2,
+      "col": 5,
+      "cells": 4,
+      "clue": "Potom"
+    },
+    {
+      "num": 13,
+      "row": 3,
+      "col": 0,
+      "cells": 3,
+      "clue": "Severský bůh lyžařů"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 4,
+      "cells": 4,
+      "clue": "Linie"
+    },
+    {
+      "num": 15,
+      "row": 4,
+      "col": 2,
+      "cells": 3,
+      "clue": "Vzdech"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 6,
+      "cells": 3,
+      "clue": "Obraz nahého těla"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 0,
+      "cells": 2,
+      "clue": "Proti (ve sportu)"
+    },
+    {
+      "num": 21,
+      "row": 5,
+      "col": 3,
+      "cells": 2,
+      "clue": "Poté"
+    },
+    {
+      "num": 22,
+      "row": 5,
+      "col": 6,
+      "cells": 3,
+      "clue": "Na onom místě"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 0,
+      "cells": 3,
+      "clue": "Tenisová asociace (zkr.)"
+    },
+    {
+      "num": 25,
+      "row": 6,
+      "col": 4,
+      "cells": 2,
+      "clue": "Doktor (zkr.)"
+    },
+    {
+      "num": 27,
+      "row": 6,
+      "col": 7,
+      "cells": 2,
+      "clue": "Chem. zn. radia"
+    },
+    {
+      "num": 28,
+      "row": 7,
+      "col": 0,
+      "cells": 3,
+      "clue": "Velká místnost"
+    },
+    {
+      "num": 29,
+      "row": 7,
+      "col": 4,
+      "cells": 3,
+      "clue": "Nuže"
+    },
+    {
+      "num": 31,
+      "row": 8,
+      "col": 1,
+      "cells": 4,
+      "clue": "Díl"
+    },
+    {
+      "num": 33,
+      "row": 8,
+      "col": 6,
+      "cells": 3,
+      "clue": "Patron pražské katedrály"
+    },
+    {
+      "num": 36,
+      "row": 9,
+      "col": 0,
+      "cells": 4,
+      "clue": "Hayworthová křestním jménem"
+    },
+    {
+      "num": 37,
+      "row": 9,
+      "col": 5,
+      "cells": 4,
+      "clue": "Matka krásné Heleny"
+    },
+    {
+      "num": 38,
+      "row": 10,
+      "col": 0,
+      "cells": 4,
+      "clue": "Zbraň obranná"
+    },
+    {
+      "num": 39,
+      "row": 10,
+      "col": 5,
+      "cells": 4,
+      "clue": "Cisterciácký klášter u Duchcova"
+    },
+    {
+      "num": 40,
+      "row": 11,
+      "col": 2,
+      "cells": 2,
+      "clue": "Zájmeno 2. osoby"
+    },
+    {
+      "num": 41,
+      "row": 11,
+      "col": 5,
+      "cells": 4,
+      "clue": "Země"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 0,
+      "cells": 4,
+      "clue": "Směrem k zemi"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Smysl konání"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Vzdělávací ústav"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 3,
+      "cells": 3,
+      "clue": "Řecká bohyně úsvitu"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 5,
+      "cells": 4,
+      "clue": "Brejchová křestním jménem"
+    },
+    {
+      "num": 6,
+      "row": 0,
+      "col": 6,
+      "cells": 6,
+      "clue": "Ústrojí"
+    },
+    {
+      "num": 9,
+      "row": 1,
+      "col": 7,
+      "cells": 6,
+      "clue": "Ševčík křestním jménem"
+    },
+    {
+      "num": 10,
+      "row": 1,
+      "col": 8,
+      "cells": 2,
+      "clue": "Předložka směru"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 4,
+      "cells": 6,
+      "clue": "Kráčet"
+    },
+    {
+      "num": 16,
+      "row": 4,
+      "col": 3,
+      "cells": 2,
+      "clue": "Číslo popisné (zkr.)"
+    },
+    {
+      "num": 18,
+      "row": 4,
+      "col": 8,
+      "cells": 3,
+      "clue": "Nedostatek světla"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 0,
+      "cells": 3,
+      "clue": "Vám náležející"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 1,
+      "cells": 6,
+      "clue": "Být dost"
+    },
+    {
+      "num": 24,
+      "row": 6,
+      "col": 2,
+      "cells": 6,
+      "clue": "Hradit"
+    },
+    {
+      "num": 26,
+      "row": 6,
+      "col": 5,
+      "cells": 2,
+      "clue": "Radon (zn.)"
+    },
+    {
+      "num": 30,
+      "row": 7,
+      "col": 6,
+      "cells": 5,
+      "clue": "Představit"
+    },
+    {
+      "num": 32,
+      "row": 8,
+      "col": 3,
+      "cells": 4,
+      "clue": "Dámský oděv"
+    },
+    {
+      "num": 34,
+      "row": 8,
+      "col": 7,
+      "cells": 4,
+      "clue": "Myšlenka"
+    },
+    {
+      "num": 35,
+      "row": 8,
+      "col": 8,
+      "cells": 4,
+      "clue": "Zdvořilé chování"
+    },
+    {
+      "num": 36,
+      "row": 9,
+      "col": 0,
+      "cells": 2,
+      "clue": "Kód Srbska"
+    },
+    {
+      "num": 37,
+      "row": 9,
+      "col": 5,
+      "cells": 3,
+      "clue": "Největší jelenovitý"
+    }
+  ]
+}

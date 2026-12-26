@@ -1,0 +1,42 @@
+{
+  "id": "conn-376",
+  "groups": [
+    {
+      "name": "V pivovaru",
+      "words": [
+        "CHMEL",
+        "SLAD",
+        "SUD",
+        "VÁRKA"
+      ]
+    },
+    {
+      "name": "Na houslích",
+      "words": [
+        "ŠNEK",
+        "KOBYLKA",
+        "STRUNA",
+        "HMATNÍK"
+      ]
+    },
+    {
+      "name": "Vězení hovorově",
+      "words": [
+        "BASA",
+        "LOCH",
+        "LAPÁK",
+        "CHLÁDEK"
+      ]
+    },
+    {
+      "name": "Hlupák",
+      "words": [
+        "TROUBA",
+        "JELITO",
+        "TELE",
+        "OSEL"
+      ]
+    }
+  ],
+  "date": "2026-12-28"
+}
