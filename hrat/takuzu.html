@@ -61,9 +61,10 @@ try {
   * { touch-action: manipulation; }
   input, textarea { -webkit-user-select: text; user-select: text; }
   /* on a computer: one readable column, header included, instead of a stretched phone */
-  #root { display: flex; height: 100%; max-width: 720px; margin: 0 auto; }
-  /* the crosswords print their clues beside the grid (src/web/wide.ts) */
-  html[data-wide] #root { max-width: 1120px; }
+  #root { display: flex; height: 100%; max-width: calc(720px * var(--scale, 1)); margin: 0 auto; }
+  /* the list of games is laid out in columns, and the crosswords print their clues beside the
+     grid (src/web/wide.ts). --scale: src/web/scale.ts */
+  html[data-wide] #root { max-width: calc(1120px * var(--scale, 1)); }
   #root > * { flex: 1; }
   #boot { position: fixed; inset: 0; display: grid; place-items: center; align-content: center; gap: 1rem; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #5f594e; text-align: center; }
   #boot div { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; width: 72px; height: 72px; }
@@ -81,7 +82,7 @@ try {
 <body>
 <div id="root"></div>
 <div id="boot"><div aria-hidden="true"><i></i><i></i><i></i><i></i></div><noscript>Luštilka potřebuje zapnutý JavaScript.</noscript></div>
-<script src="/hrat/_expo/static/js/web/entry-38f840c3b04b3f6926de6ebdd91903a2.js" defer></script>
+<script src="/hrat/_expo/static/js/web/entry-a2fda2b07ea3d4725f264646da8a8601.js" defer></script>
 <script>
 if ("serviceWorker" in navigator) addEventListener("load", function () { navigator.serviceWorker.register("/hrat/sw.js").catch(function () {}); });
 </script>

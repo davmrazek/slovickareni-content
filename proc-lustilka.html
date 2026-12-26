@@ -71,6 +71,15 @@
   main a.store.play { color: var(--bg); }
   footer { margin-top: 3rem; color: var(--faint); font-size: .9rem; }
   footer a { color: var(--muted); }
+  /* a computer: everything grows with the window, as in the game (screenScale in its code) */
+  @media (min-width: 62.5em) and (min-height: 40em) {
+    html { font-size: clamp(100%, min(1.33vw, 2.13vh), 180%); }
+    body { font-size: 1.0625rem; }
+    .store { min-height: 3rem; }
+    .store.play { min-height: 3.4rem; }
+    .board button { min-height: 3.5rem; }
+    .actions button { min-height: 2.75rem; }
+  }
 </style>
 <script src="/navsteva.js" async></script>
 </head>
