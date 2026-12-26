@@ -43,22 +43,22 @@
   .logo i { background: var(--ink); border-radius: 3px; }
   .logo i:nth-child(2) { background: var(--green); }
   h1 { font: 900 clamp(1.9rem, 8vw, 2.7rem)/1.05 "Fraunces", Georgia, serif; letter-spacing: -.03em; margin: 0; }
-  .why { margin-left: auto; padding: .8rem 0 .8rem .5rem; color: var(--muted); font: 700 .95rem "Archivo Narrow", sans-serif; text-underline-offset: 3px; }
   .lede { font-size: 1.15rem; line-height: 1.4; margin: 1.1rem 0; }
   .play { display: grid; place-items: center; align-content: center; min-height: 64px; padding: .5rem 1.2rem; background: var(--ink); color: var(--bg); text-decoration: none; font: 700 1.05rem "Archivo Narrow", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
-  .play small { font-size: .85rem; letter-spacing: .04em; text-transform: none; opacity: .8; }
   h2 { font: 700 .85rem "Archivo Narrow", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 1.7rem 0 .6rem; }
-  .endless { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
-  .endless a { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem .8rem; padding: .8rem; background: var(--surface); border: 1px solid var(--rule); text-decoration: none; }
+  .endless { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .6rem; }
+  .endless a { display: grid; justify-items: center; gap: .5rem; padding: .9rem .2rem .7rem; background: var(--surface); border: 1px solid var(--rule); text-decoration: none; }
   .endless a:hover { border-color: var(--ink); }
-  .name { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.2rem; line-height: 1.25; display: block; }
-  .sub { color: var(--muted); font-size: .9rem; line-height: 1.3; display: block; }
+  .name { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: clamp(1rem, 4.6vw, 1.2rem); line-height: 1.25; }
   .mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; width: 62px; flex: none; }
   .mini i { display: grid; place-items: center; height: 19px; background: var(--bg); font: 700 .8rem/1 "Archivo Narrow", sans-serif; }
   .mini .on { background: var(--on); color: var(--surface); }
-  ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; border-top: 1px solid var(--rule); }
-  li { border-bottom: 1px solid var(--rule); }
-  li a { display: block; padding: .5rem 0; min-height: 44px; text-decoration: none; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 1rem; }
+  li a { display: flex; align-items: center; gap: .7rem; min-height: 48px; text-decoration: none; }
+  @media (max-width: 22rem) { .name { font-size: .92rem; } .endless { gap: .4rem; } .endless .name { font-size: .84rem; } ul { grid-template-columns: auto auto; } li a { gap: .5rem; } }
+  svg { width: 28px; height: 28px; flex: none; fill: currentColor; }
+  svg .k { fill: var(--ink); }
+  svg .e { fill: var(--ink); opacity: .12; }
   li a:hover .name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
   :focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
   footer { margin-top: 1.4rem; color: var(--muted); font-size: .9rem; line-height: 2; }
@@ -71,37 +71,36 @@
   <header class="masthead">
     <div class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <h1>Luštilka</h1>
-    <a class="why" href="proc-lustilka">Proč Luštilka?</a>
   </header>
 
-  <p class="lede">Křížovky, sudoku, osmisměrky a další české hádanky na jednom místě. Zdarma, bez reklam a bez účtu.</p>
-  <a class="play" id="play" href="hrat/"><span id="go">Hrát dnešní hry</span><small>8 nových každý den</small></a>
+  <p class="lede">České hádanky zdarma a bez reklam.</p>
+  <a class="play" id="play" href="hrat/">Hrát dnešní hry</a>
 
   <h2>Hraj, kolik chceš</h2>
   <div class="endless">
-    <a href="hry/sudoku-online"><span class="mini" style="--on:var(--c4)" aria-hidden="true"><i>5</i><i></i><i>3</i><i></i><i class="on"></i><i>7</i><i></i><i>9</i><i></i></span><span><span class="name" style="color:var(--c4)">Sudoku</span><span class="sub">lehké i těžké</span></span></a>
-    <a href="hry/osmismerky"><span class="mini" style="--on:var(--c2)" aria-hidden="true"><i class="on">L</i><i>E</i><i>S</i><i>K</i><i class="on">O</i><i>S</i><i>V</i><i>A</i><i class="on">N</i></span><span><span class="name" style="color:var(--c2)">Osmisměrky</span><span class="sub">s tajenkou</span></span></a>
+    <a href="hry/sudoku-online"><span class="mini" style="--on:var(--c4)" aria-hidden="true"><i>5</i><i></i><i>3</i><i></i><i class="on"></i><i>7</i><i></i><i>9</i><i></i></span><span class="name" style="color:var(--c4)">Sudoku</span></a>
+    <a href="hry/osmismerky"><span class="mini" style="--on:var(--c2)" aria-hidden="true"><i class="on">L</i><i>E</i><i>S</i><i>K</i><i class="on">O</i><i>S</i><i>V</i><i>A</i><i class="on">N</i></span><span class="name" style="color:var(--c2)">Osmisměrky</span></a>
   </div>
 
   <h2>Každý den nové</h2>
   <ul>
-    <li><a href="hrat/crossword"><span class="name" style="color:var(--c1)">Křížovka</span><span class="sub">malá, 5×5</span></a></li>
-    <li><a href="hrat/megakrizovka"><span class="name" style="color:var(--c2)">MegaKřížovka</span><span class="sub">velká a těžká, 9×12</span></a></li>
-    <li><a href="hrat/connections"><span class="name" style="color:var(--c5)">Souvislosti</span><span class="sub">najdi skupiny slov</span></a></li>
-    <li><a href="hrat/sudoku"><span class="name" style="color:var(--c4)">Čísla</span><span class="sub">mini sudoku</span></a></li>
-    <li><a href="hrat/digits"><span class="name" style="color:var(--c6)">Počty</span><span class="sub">slož číslo</span></a></li>
-    <li><a href="hrat/pips"><span class="name" style="color:var(--c7)">Kostky</span><span class="sub">domino</span></a></li>
-    <li><a href="hrat/takuzu"><span class="name" style="color:var(--c8)">Dvojice</span><span class="sub">logická mřížka</span></a></li>
-    <li><a href="hrat/wordle"><span class="name" style="color:var(--c3)">Slovo dne</span><span class="sub">uhodni slovo</span></a></li>
+    <li><a href="hrat/crossword" style="color:var(--c1)"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="0" y="0" width="8.4" height="8.4" rx="1" class="k"/><rect x="10.8" y="0" width="8.4" height="8.4" rx="1"/><rect x="21.6" y="0" width="8.4" height="8.4" rx="1" class="e"/><rect x="0" y="10.8" width="8.4" height="8.4" rx="1"/><rect x="10.8" y="10.8" width="8.4" height="8.4" rx="1"/><rect x="21.6" y="10.8" width="8.4" height="8.4" rx="1"/><rect x="0" y="21.6" width="8.4" height="8.4" rx="1" class="e"/><rect x="10.8" y="21.6" width="8.4" height="8.4" rx="1"/><rect x="21.6" y="21.6" width="8.4" height="8.4" rx="1" class="k"/></svg><span class="name">Křížovka</span></a></li>
+    <li><a href="hrat/megakrizovka" style="color:var(--c2)"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="0" y="0" width="5.7" height="5.7" rx="1"/><rect x="8.1" y="0" width="5.7" height="5.7" rx="1"/><rect x="16.2" y="0" width="5.7" height="5.7" rx="1" class="k"/><rect x="24.3" y="0" width="5.7" height="5.7" rx="1"/><rect x="0" y="8.1" width="5.7" height="5.7" rx="1"/><rect x="8.1" y="8.1" width="5.7" height="5.7" rx="1" class="e"/><rect x="16.2" y="8.1" width="5.7" height="5.7" rx="1"/><rect x="24.3" y="8.1" width="5.7" height="5.7" rx="1"/><rect x="0" y="16.2" width="5.7" height="5.7" rx="1" class="k"/><rect x="8.1" y="16.2" width="5.7" height="5.7" rx="1"/><rect x="16.2" y="16.2" width="5.7" height="5.7" rx="1"/><rect x="24.3" y="16.2" width="5.7" height="5.7" rx="1" class="e"/><rect x="0" y="24.3" width="5.7" height="5.7" rx="1"/><rect x="8.1" y="24.3" width="5.7" height="5.7" rx="1"/><rect x="16.2" y="24.3" width="5.7" height="5.7" rx="1" class="e"/><rect x="24.3" y="24.3" width="5.7" height="5.7" rx="1"/></svg><span class="name">MegaKřížovka</span></a></li>
+    <li><a href="hrat/connections" style="color:var(--c5)"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="0" y="0" width="13.8" height="13.8" rx="1" fill="#f9df6d"/><rect x="16.2" y="0" width="13.8" height="13.8" rx="1" fill="#a0c35a"/><rect x="0" y="16.2" width="13.8" height="13.8" rx="1" fill="#b0c4ef"/><rect x="16.2" y="16.2" width="13.8" height="13.8" rx="1" fill="#ba81c5"/></svg><span class="name">Souvislosti</span></a></li>
+    <li><a href="hrat/sudoku" style="color:var(--c4)"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="0" y="0" width="8.4" height="8.4" rx="1"/><rect x="10.8" y="0" width="8.4" height="8.4" rx="1" class="e"/><rect x="21.6" y="0" width="8.4" height="8.4" rx="1" class="e"/><rect x="0" y="10.8" width="8.4" height="8.4" rx="1" class="e"/><rect x="10.8" y="10.8" width="8.4" height="8.4" rx="1"/><rect x="21.6" y="10.8" width="8.4" height="8.4" rx="1" class="e"/><rect x="0" y="21.6" width="8.4" height="8.4" rx="1" class="e"/><rect x="10.8" y="21.6" width="8.4" height="8.4" rx="1" class="e"/><rect x="21.6" y="21.6" width="8.4" height="8.4" rx="1"/></svg><span class="name">Čísla</span></a></li>
+    <li><a href="hrat/digits" style="color:var(--c6)"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M0 12.3h12.3V0h5.4v12.3H30v5.4H17.7V30h-5.4V17.7H0z"/></svg><span class="name">Počty</span></a></li>
+    <li><a href="hrat/pips" style="color:var(--c7)"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 14.2h20v1.6H5z" opacity=".5"/><circle cx="11" cy="8" r="2.3"/><circle cx="19" cy="8" r="2.3"/><circle cx="8" cy="22" r="2.3"/><circle cx="15" cy="22" r="2.3"/><circle cx="22" cy="22" r="2.3"/></svg><span class="name">Kostky</span></a></li>
+    <li><a href="hrat/takuzu" style="color:var(--c8)"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="6.8" cy="15" r="6.3"/><circle cx="23.2" cy="15" r="5.2" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span class="name">Dvojice</span></a></li>
+    <li><a href="hrat/wordle" style="color:var(--c3)"><svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="7.6" rx="1" fill="#6aaa64"/><rect y="11.2" width="30" height="7.6" rx="1" fill="#c9b458"/><rect y="22.4" width="30" height="7.6" rx="1" fill="#a4a8ab"/></svg><span class="name">Slovo dne</span></a></li>
   </ul>
 
-  <footer><a href="jak-hrat.html">Jak hrát</a> · <a href="proc-lustilka#tisk">K vytištění</a> · <a href="privacy.html">Soukromí</a></footer>
+  <footer><a href="proc-lustilka">Proč Luštilka</a> · <a href="jak-hrat.html">Jak hrát</a> · <a href="proc-lustilka#tisk">K vytištění</a> · <a href="privacy.html">Soukromí</a></footer>
 </main>
 <script>
 // someone who has played here before goes on, they don't start. A newcomer has just seen all the
 // games on this page, so the button skips the game's own welcome screen with the same list.
 try {
-  if (localStorage.getItem("app:onboarded")) document.getElementById("go").textContent = "Pokračovat ve hraní";
+  if (localStorage.getItem("app:onboarded")) document.getElementById("play").textContent = "Pokračovat ve hraní";
   document.getElementById("play").addEventListener("click", () => {
     try { localStorage.setItem("app:onboarded", "1"); } catch {}
   });
