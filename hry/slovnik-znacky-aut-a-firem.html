@@ -78,6 +78,13 @@
   h3 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.5rem; margin: 0 0 .2rem; }
   section { padding: 1.3rem 0; border-bottom: 1px solid var(--rule); }
   section p, section ul { margin: .4rem 0; }
+  /* a computer: everything grows with the window, as in the game (screenScale in its code) */
+  @media (min-width: 62.5em) and (min-height: 40em) {
+    html { font-size: clamp(100%, min(1.33vw, 2.13vh), 180%); }
+    body { font-size: 1.0625rem; }
+    .logo { width: 2.5rem; height: 2.5rem; gap: .19rem; }
+    .store { min-height: 3rem; }
+  }
   main a.store.play { background: var(--ink); color: var(--bg); }
   ol.steps { padding-left: 1.3rem; }
   ol.steps li, ul.rules li { margin: .35rem 0; }
