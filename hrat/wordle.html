@@ -9,6 +9,26 @@
   if (to && to.indexOf("/hrat/") === 0 && to.indexOf("//") < 0) history.replaceState(null, "", to + location.hash);
 })();
 </script>
+<script>
+// a browser that refuses to store anything (blocked cookies, some windows inside other apps)
+// would stop every board from opening; there the game remembers only until it is closed
+try {
+  if (!localStorage) throw 0;
+} catch (e) {
+  (function () {
+    var kept = new Map();
+    var memory = {
+      getItem: function (k) { k = String(k); return kept.has(k) ? kept.get(k) : null; },
+      setItem: function (k, v) { kept.set(String(k), String(v)); },
+      removeItem: function (k) { kept.delete(String(k)); },
+      clear: function () { kept.clear(); },
+      key: function (i) { return Array.from(kept.keys())[i] || null; },
+      get length() { return kept.size; },
+    };
+    try { Object.defineProperty(window, "localStorage", { configurable: true, value: memory }); } catch (e) {}
+  })();
+}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Slovo dne: uhodni české slovo na 6 pokusů | Luštilka</title>
 <meta name="description" content="Uhodni pětipísmenné české slovo na šest pokusů, barvy ti napoví. Každý den nové zadání, zdarma v prohlížeči, bez reklam a bez účtu.">
