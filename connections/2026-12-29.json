@@ -2,39 +2,39 @@
   "id": "conn-377",
   "groups": [
     {
-      "name": "Části letadla",
+      "name": "Přijdou na oslavu",
       "words": [
-        "NOS",
-        "TRUP",
-        "KŘÍDLO",
-        "OCAS"
+        "STRÝC",
+        "BRATRANEC",
+        "ŠVAGR",
+        "SESTŘENICE"
       ]
     },
     {
-      "name": "Spouští alergii",
+      "name": "Ze zahrady",
       "words": [
-        "PRACH",
-        "SRST",
-        "LEPEK",
-        "ROZTOČ"
+        "JABLKO",
+        "TŘEŠEŇ",
+        "RYBÍZ",
+        "ANGREŠT"
       ]
     },
     {
-      "name": "Cyklistický závod",
+      "name": "Letní boty",
       "words": [
-        "ČELO",
-        "PELOTON",
-        "ETAPA",
-        "SPURT"
+        "SANDÁL",
+        "PANTOFEL",
+        "BALERÍNA",
+        "ESPADRILKA"
       ]
     },
     {
-      "name": "S opačným i/y mají jiný význam",
+      "name": "Obchodní řetězce",
       "words": [
-        "PYL",
-        "VÝR",
-        "BIDLO",
-        "LÍČKO"
+        "TETA",
+        "HRUŠKA",
+        "ŽABKA",
+        "JEDNOTA"
       ]
     }
   ],

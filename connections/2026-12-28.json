@@ -2,39 +2,39 @@
   "id": "conn-376",
   "groups": [
     {
-      "name": "V pivovaru",
+      "name": "Jak může jídlo chutnat",
       "words": [
-        "CHMEL",
-        "SLAD",
-        "SUD",
-        "VÁRKA"
+        "HOŘKÝ",
+        "KYSELÝ",
+        "SLADKÝ",
+        "PIKANTNÍ"
       ]
     },
     {
-      "name": "Na houslích",
+      "name": "Kde strávit dovolenou",
       "words": [
-        "ŠNEK",
-        "KOBYLKA",
-        "STRUNA",
-        "HMATNÍK"
+        "CHATA",
+        "HOTEL",
+        "KEMP",
+        "PENZION"
       ]
     },
     {
-      "name": "Vězení hovorově",
+      "name": "Na prostřeném stole",
       "words": [
-        "BASA",
-        "LOCH",
-        "LAPÁK",
-        "CHLÁDEK"
+        "TALÍŘ",
+        "UBROUSEK",
+        "SKLENICE",
+        "MÍSA"
       ]
     },
     {
-      "name": "Hlupák",
+      "name": "Česká města",
       "words": [
-        "TROUBA",
-        "JELITO",
-        "TELE",
-        "OSEL"
+        "SLANÝ",
+        "TÁBOR",
+        "PŘÍBOR",
+        "PÍSEK"
       ]
     }
   ],
