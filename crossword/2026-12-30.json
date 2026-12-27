@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "S",
+      "R",
+      "U",
+      "B"
+    ],
+    [
+      "#",
+      "L",
+      "I",
+      "N",
+      "Y"
+    ],
+    [
+      "S",
+      "A",
+      "Z",
+      "E",
+      "T"
+    ],
+    [
+      "O",
+      "V",
+      "E",
+      "S",
+      "#"
+    ],
+    [
+      "T",
+      "A",
+      "K",
+      "T",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Roubené stavení"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Zahálčivý"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Dávat rostliny do země"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Krmivo pro koně"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 0,
+      "cells": 4,
+      "clue": "Zdvořilé chování"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Věhlas"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Obalovaný plátek masa"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Zmocnit se násilím"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 4,
+      "cells": 3,
+      "clue": "Existovat"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Synchron v reportáži (slang.)"
+    }
+  ]
+}

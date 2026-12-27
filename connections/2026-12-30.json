@@ -1,0 +1,42 @@
+{
+  "id": "conn-378",
+  "groups": [
+    {
+      "name": "Čeští spisovatelé",
+      "words": [
+        "ČAPEK",
+        "NERUDA",
+        "KUNDERA",
+        "HRABAL"
+      ]
+    },
+    {
+      "name": "Malé množství",
+      "words": [
+        "ŠPETKA",
+        "KAPKA",
+        "ZRNKO",
+        "HRSTKA"
+      ]
+    },
+    {
+      "name": "Čeští režiséři",
+      "words": [
+        "FORMAN",
+        "MENZEL",
+        "SVĚRÁK",
+        "TROŠKA"
+      ]
+    },
+    {
+      "name": "Čeští brankáři",
+      "words": [
+        "HAŠEK",
+        "ČECH",
+        "PLANIČKA",
+        "VOKOUN"
+      ]
+    }
+  ],
+  "date": "2026-12-30"
+}

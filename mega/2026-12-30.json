@@ -1,0 +1,445 @@
+{
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "rows": 12,
+  "cols": 9,
+  "grid": [
+    [
+      "D",
+      "O",
+      "#",
+      "#",
+      "P",
+      "R",
+      "S",
+      "T",
+      "#"
+    ],
+    [
+      "U",
+      "L",
+      "#",
+      "R",
+      "O",
+      "U",
+      "T",
+      "E",
+      "R"
+    ],
+    [
+      "M",
+      "E",
+      "Z",
+      "I",
+      "#",
+      "B",
+      "I",
+      "L",
+      "E"
+    ],
+    [
+      "#",
+      "J",
+      "E",
+      "T",
+      "#",
+      "#",
+      "R",
+      "E",
+      "C"
+    ],
+    [
+      "#",
+      "#",
+      "L",
+      "U",
+      "K",
+      "#",
+      "#",
+      "S",
+      "K"
+    ],
+    [
+      "#",
+      "P",
+      "I",
+      "A",
+      "N",
+      "O",
+      "#",
+      "N",
+      "O"
+    ],
+    [
+      "T",
+      "U",
+      "#",
+      "L",
+      "E",
+      "T",
+      "M",
+      "Y",
+      "#"
+    ],
+    [
+      "I",
+      "S",
+      "#",
+      "#",
+      "Z",
+      "A",
+      "R",
+      "#",
+      "#"
+    ],
+    [
+      "T",
+      "O",
+      "N",
+      "#",
+      "#",
+      "Z",
+      "A",
+      "S",
+      "#"
+    ],
+    [
+      "U",
+      "B",
+      "O",
+      "R",
+      "#",
+      "K",
+      "V",
+      "E",
+      "T"
+    ],
+    [
+      "L",
+      "I",
+      "T",
+      "A",
+      "V",
+      "A",
+      "#",
+      "S",
+      "R"
+    ],
+    [
+      "#",
+      "T",
+      "A",
+      "D",
+      "Y",
+      "#",
+      "#",
+      "T",
+      "H"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 0,
+      "cells": 2,
+      "clue": "Tón C (solmizace)"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "cells": 4,
+      "clue": "Část ruky"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 0,
+      "cells": 2,
+      "clue": "Včelí příbytek"
+    },
+    {
+      "num": 8,
+      "row": 1,
+      "col": 3,
+      "cells": 6,
+      "clue": "Síťový směrovač"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 0,
+      "cells": 4,
+      "clue": "Uprostřed dvou"
+    },
+    {
+      "num": 12,
+      "row": 2,
+      "col": 5,
+      "cells": 4,
+      "clue": "Bělostně"
+    },
+    {
+      "num": 13,
+      "row": 3,
+      "col": 1,
+      "cells": 3,
+      "clue": "Cestovat vozem"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 6,
+      "cells": 3,
+      "clue": "Projev"
+    },
+    {
+      "num": 15,
+      "row": 4,
+      "col": 2,
+      "cells": 3,
+      "clue": "Lovecká zbraň"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 7,
+      "cells": 2,
+      "clue": "Kód Slovenska"
+    },
+    {
+      "num": 18,
+      "row": 5,
+      "col": 1,
+      "cells": 5,
+      "clue": "Tiše (hud.)"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 7,
+      "cells": 2,
+      "clue": "Nuže (hovor.)"
+    },
+    {
+      "num": 21,
+      "row": 6,
+      "col": 0,
+      "cells": 2,
+      "clue": "Tady"
+    },
+    {
+      "num": 22,
+      "row": 6,
+      "col": 3,
+      "cells": 5,
+      "clue": "Zběžný"
+    },
+    {
+      "num": 24,
+      "row": 7,
+      "col": 0,
+      "cells": 2,
+      "clue": "Kód Islandu"
+    },
+    {
+      "num": 25,
+      "row": 7,
+      "col": 4,
+      "cells": 3,
+      "clue": "Sálavé teplo"
+    },
+    {
+      "num": 26,
+      "row": 8,
+      "col": 0,
+      "cells": 3,
+      "clue": "Zvuk určité výšky"
+    },
+    {
+      "num": 28,
+      "row": 8,
+      "col": 5,
+      "cells": 3,
+      "clue": "Znovu"
+    },
+    {
+      "num": 30,
+      "row": 9,
+      "col": 0,
+      "cells": 4,
+      "clue": "Oděv"
+    },
+    {
+      "num": 32,
+      "row": 9,
+      "col": 5,
+      "cells": 4,
+      "clue": "Poupě po rozvití"
+    },
+    {
+      "num": 34,
+      "row": 10,
+      "col": 0,
+      "cells": 6,
+      "clue": "Přítok Svratky"
+    },
+    {
+      "num": 36,
+      "row": 10,
+      "col": 7,
+      "cells": 2,
+      "clue": "Chem. zn. stroncia"
+    },
+    {
+      "num": 37,
+      "row": 11,
+      "col": 1,
+      "cells": 4,
+      "clue": "Zde"
+    },
+    {
+      "num": 38,
+      "row": 11,
+      "col": 7,
+      "cells": 2,
+      "clue": "Chem. zn. thoria"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 0,
+      "cells": 3,
+      "clue": "Obytné stavení"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Tekutý tuk"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "cells": 2,
+      "clue": "Chem. zn. polonia"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 5,
+      "cells": 3,
+      "clue": "Zadní strana"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 6,
+      "cells": 4,
+      "clue": "Klepítkatec s jedovým bodcem"
+    },
+    {
+      "num": 6,
+      "row": 0,
+      "col": 7,
+      "cells": 7,
+      "clue": "Fyzický"
+    },
+    {
+      "num": 8,
+      "row": 1,
+      "col": 3,
+      "cells": 6,
+      "clue": "Obřad"
+    },
+    {
+      "num": 9,
+      "row": 1,
+      "col": 8,
+      "cells": 5,
+      "clue": "Stát s metropolí Athény"
+    },
+    {
+      "num": 11,
+      "row": 2,
+      "col": 2,
+      "cells": 4,
+      "clue": "Brukvovitá zelenina"
+    },
+    {
+      "num": 16,
+      "row": 4,
+      "col": 4,
+      "cells": 4,
+      "clue": "Duchovní"
+    },
+    {
+      "num": 18,
+      "row": 5,
+      "col": 1,
+      "cells": 7,
+      "clue": "Účinkovat"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 5,
+      "cells": 6,
+      "clue": "Dotaz"
+    },
+    {
+      "num": 21,
+      "row": 6,
+      "col": 0,
+      "cells": 5,
+      "clue": "Hodnost"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 6,
+      "cells": 4,
+      "clue": "Obyčej"
+    },
+    {
+      "num": 27,
+      "row": 8,
+      "col": 2,
+      "cells": 4,
+      "clue": "Hudební znak"
+    },
+    {
+      "num": 29,
+      "row": 8,
+      "col": 7,
+      "cells": 4,
+      "clue": "Nejmenší dokonalé číslo"
+    },
+    {
+      "num": 31,
+      "row": 9,
+      "col": 3,
+      "cells": 3,
+      "clue": "Mnišské společenství"
+    },
+    {
+      "num": 33,
+      "row": 9,
+      "col": 8,
+      "cells": 3,
+      "clue": "Místo prodeje"
+    },
+    {
+      "num": 35,
+      "row": 10,
+      "col": 4,
+      "cells": 2,
+      "clue": "Zájmeno 2. osoby mn. č."
+    }
+  ]
+}
