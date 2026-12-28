@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "D",
+      "O",
+      "L",
+      "U"
+    ],
+    [
+      "Z",
+      "A",
+      "S",
+      "A",
+      "H"
+    ],
+    [
+      "E",
+      "R",
+      "O",
+      "Z",
+      "E"
+    ],
+    [
+      "R",
+      "E",
+      "B",
+      "E",
+      "L"
+    ],
+    [
+      "T",
+      "K",
+      "A",
+      "N",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Směrem k zemi"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Trefa"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Rozrušování půdy"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Vzbouřenec"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 0,
+      "cells": 4,
+      "clue": "Textilie"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Prezent"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Jednotlivec"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Koupel"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 4,
+      "cells": 4,
+      "clue": "Geometrický útvar"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Kunderův román"
+    }
+  ]
+}

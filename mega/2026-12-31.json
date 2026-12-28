@@ -1,0 +1,466 @@
+{
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "rows": 12,
+  "cols": 9,
+  "grid": [
+    [
+      "P",
+      "E",
+      "S",
+      "#",
+      "#",
+      "S",
+      "U",
+      "D",
+      "#"
+    ],
+    [
+      "E",
+      "R",
+      "I",
+      "K",
+      "#",
+      "V",
+      "L",
+      "I",
+      "V"
+    ],
+    [
+      "P",
+      "O",
+      "M",
+      "A",
+      "L",
+      "U",
+      "#",
+      "V",
+      "Y"
+    ],
+    [
+      "R",
+      "S",
+      "#",
+      "M",
+      "U",
+      "J",
+      "#",
+      "A",
+      "S"
+    ],
+    [
+      "#",
+      "#",
+      "V",
+      "E",
+      "K",
+      "#",
+      "#",
+      "D",
+      "K"
+    ],
+    [
+      "O",
+      "H",
+      "E",
+      "N",
+      "#",
+      "#",
+      "Z",
+      "L",
+      "Y"
+    ],
+    [
+      "T",
+      "Y",
+      "C",
+      "#",
+      "#",
+      "P",
+      "L",
+      "O",
+      "T"
+    ],
+    [
+      "A",
+      "G",
+      "#",
+      "#",
+      "D",
+      "L",
+      "E",
+      "#",
+      "#"
+    ],
+    [
+      "C",
+      "I",
+      "#",
+      "S",
+      "I",
+      "N",
+      "#",
+      "C",
+      "H"
+    ],
+    [
+      "E",
+      "E",
+      "#",
+      "P",
+      "L",
+      "I",
+      "S",
+      "E",
+      "N"
+    ],
+    [
+      "T",
+      "I",
+      "S",
+      "E",
+      "#",
+      "T",
+      "E",
+      "L",
+      "E"
+    ],
+    [
+      "#",
+      "A",
+      "K",
+      "T",
+      "#",
+      "#",
+      "M",
+      "O",
+      "D"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 0,
+      "cells": 3,
+      "clue": "Psovitá šelma"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 5,
+      "cells": 3,
+      "clue": "Dřevěná nádoba na pivo"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Satie křestním jménem"
+    },
+    {
+      "num": 9,
+      "row": 1,
+      "col": 5,
+      "cells": 4,
+      "clue": "Působení"
+    },
+    {
+      "num": 11,
+      "row": 2,
+      "col": 0,
+      "cells": 6,
+      "clue": "Zvolna"
+    },
+    {
+      "num": 13,
+      "row": 2,
+      "col": 7,
+      "cells": 2,
+      "clue": "Zdvořilé oslovení"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 0,
+      "cells": 2,
+      "clue": "Srbsko (kód)"
+    },
+    {
+      "num": 15,
+      "row": 3,
+      "col": 3,
+      "cells": 3,
+      "clue": "Přivlastňovací zájmeno"
+    },
+    {
+      "num": 16,
+      "row": 3,
+      "col": 7,
+      "cells": 2,
+      "clue": "Nejzápadnější české město"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 2,
+      "cells": 3,
+      "clue": "Stáří"
+    },
+    {
+      "num": 18,
+      "row": 4,
+      "col": 7,
+      "cells": 2,
+      "clue": "Kód Dánska"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 0,
+      "cells": 4,
+      "clue": "Prométheův dar lidem"
+    },
+    {
+      "num": 21,
+      "row": 5,
+      "col": 6,
+      "cells": 3,
+      "clue": "Zlovolný"
+    },
+    {
+      "num": 22,
+      "row": 6,
+      "col": 0,
+      "cells": 3,
+      "clue": "Skokanské náčiní"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 5,
+      "cells": 4,
+      "clue": "Ohrada"
+    },
+    {
+      "num": 24,
+      "row": 7,
+      "col": 0,
+      "cells": 2,
+      "clue": "Chem. zn. stříbra"
+    },
+    {
+      "num": 25,
+      "row": 7,
+      "col": 4,
+      "cells": 3,
+      "clue": "V souladu s (předložka)"
+    },
+    {
+      "num": 26,
+      "row": 8,
+      "col": 0,
+      "cells": 2,
+      "clue": "Anebo (kniž.)"
+    },
+    {
+      "num": 27,
+      "row": 8,
+      "col": 3,
+      "cells": 3,
+      "clue": "Velká místnost"
+    },
+    {
+      "num": 28,
+      "row": 8,
+      "col": 7,
+      "cells": 2,
+      "clue": "Kód Švýcarska"
+    },
+    {
+      "num": 30,
+      "row": 9,
+      "col": 0,
+      "cells": 2,
+      "clue": "Kód Estonska"
+    },
+    {
+      "num": 31,
+      "row": 9,
+      "col": 3,
+      "cells": 6,
+      "clue": "Houbový povlak"
+    },
+    {
+      "num": 33,
+      "row": 10,
+      "col": 0,
+      "cells": 4,
+      "clue": "Potichu"
+    },
+    {
+      "num": 35,
+      "row": 10,
+      "col": 5,
+      "cells": 4,
+      "clue": "Mládě krávy"
+    },
+    {
+      "num": 36,
+      "row": 11,
+      "col": 1,
+      "cells": 3,
+      "clue": "Dějství"
+    },
+    {
+      "num": 37,
+      "row": 11,
+      "col": 6,
+      "cells": 3,
+      "clue": "Úprava počítačové hry"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 0,
+      "cells": 4,
+      "clue": "Ostré koření"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Řecký bůh lásky"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 2,
+      "cells": 3,
+      "clue": "Karta do mobilu"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 5,
+      "cells": 4,
+      "clue": "Vlastní"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 6,
+      "cells": 2,
+      "clue": "Brť"
+    },
+    {
+      "num": 6,
+      "row": 0,
+      "col": 7,
+      "cells": 7,
+      "clue": "Chrám Tháliin"
+    },
+    {
+      "num": 8,
+      "row": 1,
+      "col": 3,
+      "cells": 5,
+      "clue": "Úlomek horniny"
+    },
+    {
+      "num": 10,
+      "row": 1,
+      "col": 8,
+      "cells": 6,
+      "clue": "Přítomnost"
+    },
+    {
+      "num": 12,
+      "row": 2,
+      "col": 4,
+      "cells": 3,
+      "clue": "Amorova zbraň"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 2,
+      "cells": 3,
+      "clue": "Předmět"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 0,
+      "cells": 6,
+      "clue": "Točit"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 1,
+      "cells": 7,
+      "clue": "Řecká bohyně zdraví"
+    },
+    {
+      "num": 21,
+      "row": 5,
+      "col": 6,
+      "cells": 3,
+      "clue": "Špatně"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 5,
+      "cells": 5,
+      "clue": "Splňovat"
+    },
+    {
+      "num": 25,
+      "row": 7,
+      "col": 4,
+      "cells": 3,
+      "clue": "Část celku"
+    },
+    {
+      "num": 27,
+      "row": 8,
+      "col": 3,
+      "cells": 4,
+      "clue": "Pospíchat (kniž.)"
+    },
+    {
+      "num": 28,
+      "row": 8,
+      "col": 7,
+      "cells": 4,
+      "clue": "Část obličeje"
+    },
+    {
+      "num": 29,
+      "row": 8,
+      "col": 8,
+      "cells": 4,
+      "clue": "Okamžitě"
+    },
+    {
+      "num": 32,
+      "row": 9,
+      "col": 6,
+      "cells": 3,
+      "clue": "Na toto místo"
+    },
+    {
+      "num": 34,
+      "row": 10,
+      "col": 2,
+      "cells": 2,
+      "clue": "Slovensko (kód)"
+    }
+  ]
+}
