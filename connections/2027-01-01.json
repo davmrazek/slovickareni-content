@@ -1,0 +1,42 @@
+{
+  "id": "conn-380",
+  "groups": [
+    {
+      "name": "Ruská mužská jména",
+      "words": [
+        "BORIS",
+        "OLEG",
+        "IGOR",
+        "DMITRIJ"
+      ]
+    },
+    {
+      "name": "Na zasněžený kopec",
+      "words": [
+        "LYŽE",
+        "BOBY",
+        "SNOWBOARD",
+        "PEKÁČ"
+      ]
+    },
+    {
+      "name": "Opora při chůzi",
+      "words": [
+        "HŮL",
+        "CHODÍTKO",
+        "ZÁBRADLÍ",
+        "RÁMĚ"
+      ]
+    },
+    {
+      "name": "Mrazík",
+      "words": [
+        "IVAN",
+        "SÁNĚ",
+        "BERLA",
+        "NASTĚNKA"
+      ]
+    }
+  ],
+  "date": "2027-01-01"
+}

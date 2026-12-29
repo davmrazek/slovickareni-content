@@ -1,0 +1,116 @@
+{
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "S",
+      "T",
+      "E",
+      "P"
+    ],
+    [
+      "#",
+      "P",
+      "A",
+      "T",
+      "A"
+    ],
+    [
+      "P",
+      "I",
+      "L",
+      "I",
+      "R"
+    ],
+    [
+      "U",
+      "N",
+      "I",
+      "K",
+      "#"
+    ],
+    [
+      "K",
+      "A",
+      "R",
+      "A",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Travnatá rovina"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Zadní část chodidla"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Podpěra mostu"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Vyváznutí"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 0,
+      "cells": 4,
+      "clue": "Dvoukolový vozík"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Nečistota"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Součást jídelního servisu"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Nauka o mravnosti"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 4,
+      "cells": 3,
+      "clue": "Dvojice"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Hokejový kotouč"
+    }
+  ]
+}
