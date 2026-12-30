@@ -1,0 +1,452 @@
+{
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "rows": 12,
+  "cols": 9,
+  "grid": [
+    [
+      "#",
+      "#",
+      "S",
+      "O",
+      "S",
+      "K",
+      "A",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "C",
+      "I",
+      "S",
+      "L",
+      "I",
+      "C",
+      "E",
+      "#"
+    ],
+    [
+      "D",
+      "O",
+      "#",
+      "M",
+      "O",
+      "L",
+      "#",
+      "T",
+      "U"
+    ],
+    [
+      "U",
+      "S",
+      "A",
+      "#",
+      "V",
+      "O",
+      "D",
+      "I",
+      "K"
+    ],
+    [
+      "M",
+      "I",
+      "S",
+      "T",
+      "O",
+      "#",
+      "O",
+      "K",
+      "O"
+    ],
+    [
+      "#",
+      "#",
+      "P",
+      "O",
+      "#",
+      "O",
+      "B",
+      "A",
+      "L"
+    ],
+    [
+      "K",
+      "M",
+      "E",
+      "N",
+      "#",
+      "B",
+      "R",
+      "#",
+      "#"
+    ],
+    [
+      "R",
+      "O",
+      "K",
+      "#",
+      "H",
+      "A",
+      "I",
+      "T",
+      "I"
+    ],
+    [
+      "A",
+      "K",
+      "T",
+      "E",
+      "R",
+      "#",
+      "S",
+      "E",
+      "V"
+    ],
+    [
+      "J",
+      "O",
+      "#",
+      "R",
+      "U",
+      "M",
+      "#",
+      "C",
+      "A"
+    ],
+    [
+      "#",
+      "S",
+      "N",
+      "I",
+      "Z",
+      "E",
+      "N",
+      "I",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "O",
+      "S",
+      "A",
+      "D",
+      "A",
+      "#",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Figurka"
+    },
+    {
+      "num": 6,
+      "row": 1,
+      "col": 1,
+      "cells": 7,
+      "clue": "Cifra"
+    },
+    {
+      "num": 8,
+      "row": 2,
+      "col": 0,
+      "cells": 2,
+      "clue": "Předložka směru"
+    },
+    {
+      "num": 9,
+      "row": 2,
+      "col": 3,
+      "cells": 3,
+      "clue": "Jednotka látkového množství"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 7,
+      "cells": 2,
+      "clue": "Na tomto místě"
+    },
+    {
+      "num": 12,
+      "row": 3,
+      "col": 0,
+      "cells": 3,
+      "clue": "Spojené státy (zkr.)"
+    },
+    {
+      "num": 14,
+      "row": 3,
+      "col": 4,
+      "cells": 5,
+      "clue": "Nejlehčí prvek"
+    },
+    {
+      "num": 16,
+      "row": 4,
+      "col": 0,
+      "cells": 5,
+      "clue": "Prostor"
+    },
+    {
+      "num": 18,
+      "row": 4,
+      "col": 6,
+      "cells": 3,
+      "clue": "Karetní hra"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 2,
+      "cells": 2,
+      "clue": "Poté"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 5,
+      "cells": 4,
+      "clue": "Pouzdro"
+    },
+    {
+      "num": 21,
+      "row": 6,
+      "col": 0,
+      "cells": 4,
+      "clue": "Nosná část stromu"
+    },
+    {
+      "num": 23,
+      "row": 6,
+      "col": 5,
+      "cells": 2,
+      "clue": "Chem. zn. bromu"
+    },
+    {
+      "num": 24,
+      "row": 7,
+      "col": 0,
+      "cells": 3,
+      "clue": "Oběh Země kolem Slunce"
+    },
+    {
+      "num": 25,
+      "row": 7,
+      "col": 4,
+      "cells": 5,
+      "clue": "Stát s metropolí Port-au-Prince"
+    },
+    {
+      "num": 28,
+      "row": 8,
+      "col": 0,
+      "cells": 5,
+      "clue": "Účastník děje"
+    },
+    {
+      "num": 30,
+      "row": 8,
+      "col": 6,
+      "cells": 3,
+      "clue": "Spoj látky"
+    },
+    {
+      "num": 31,
+      "row": 9,
+      "col": 0,
+      "cells": 2,
+      "clue": "Hovorové ano"
+    },
+    {
+      "num": 32,
+      "row": 9,
+      "col": 3,
+      "cells": 3,
+      "clue": "Třtinový destilát"
+    },
+    {
+      "num": 34,
+      "row": 9,
+      "col": 7,
+      "cells": 2,
+      "clue": "Chem. zn. vápníku"
+    },
+    {
+      "num": 35,
+      "row": 10,
+      "col": 1,
+      "cells": 7,
+      "clue": "Redukce"
+    },
+    {
+      "num": 38,
+      "row": 11,
+      "col": 2,
+      "cells": 5,
+      "clue": "Malé sídlo"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 2,
+      "clue": "Kód Slovinska"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "cells": 3,
+      "clue": "Počet nohou pavouka"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "cells": 5,
+      "clue": "Jazyková jednotka"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 5,
+      "cells": 4,
+      "clue": "Tisíc gramů (hovor.)"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 6,
+      "cells": 2,
+      "clue": "Třebas (kniž.)"
+    },
+    {
+      "num": 6,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Něco"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 7,
+      "cells": 5,
+      "clue": "Nauka o mravnosti"
+    },
+    {
+      "num": 8,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Obydlí"
+    },
+    {
+      "num": 11,
+      "row": 2,
+      "col": 8,
+      "cells": 4,
+      "clue": "Zadaná práce"
+    },
+    {
+      "num": 13,
+      "row": 3,
+      "col": 2,
+      "cells": 6,
+      "clue": "Hledisko"
+    },
+    {
+      "num": 15,
+      "row": 3,
+      "col": 6,
+      "cells": 6,
+      "clue": "Město se zámkem spisovatelů"
+    },
+    {
+      "num": 17,
+      "row": 4,
+      "col": 3,
+      "cells": 3,
+      "clue": "Zabarvení hlasu"
+    },
+    {
+      "num": 20,
+      "row": 5,
+      "col": 5,
+      "cells": 3,
+      "clue": "Ten i onen"
+    },
+    {
+      "num": 21,
+      "row": 6,
+      "col": 0,
+      "cells": 4,
+      "clue": "Územní samosprávný celek"
+    },
+    {
+      "num": 22,
+      "row": 6,
+      "col": 1,
+      "cells": 5,
+      "clue": "Slovanská bohyně plodnosti"
+    },
+    {
+      "num": 25,
+      "row": 7,
+      "col": 4,
+      "cells": 5,
+      "clue": "Silný strach"
+    },
+    {
+      "num": 26,
+      "row": 7,
+      "col": 7,
+      "cells": 4,
+      "clue": "Proudit"
+    },
+    {
+      "num": 27,
+      "row": 7,
+      "col": 8,
+      "cells": 3,
+      "clue": "Bittová křestním jménem"
+    },
+    {
+      "num": 29,
+      "row": 8,
+      "col": 3,
+      "cells": 4,
+      "clue": "Řecká bohyně sváru"
+    },
+    {
+      "num": 33,
+      "row": 9,
+      "col": 5,
+      "cells": 3,
+      "clue": "Včelí produkt"
+    },
+    {
+      "num": 36,
+      "row": 10,
+      "col": 2,
+      "cells": 2,
+      "clue": "Kód Norska"
+    },
+    {
+      "num": 37,
+      "row": 10,
+      "col": 6,
+      "cells": 2,
+      "clue": "Chem. zn. sodíku"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "M",
+      "O",
+      "S",
+      "T"
+    ],
+    [
+      "R",
+      "A",
+      "D",
+      "C",
+      "E"
+    ],
+    [
+      "U",
+      "S",
+      "P",
+      "E",
+      "T"
+    ],
+    [
+      "C",
+      "L",
+      "O",
+      "N",
+      "A"
+    ],
+    [
+      "H",
+      "O",
+      "R",
+      "A",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Cesta nad řekou"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Poradní činitel"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Dosáhnout cíle"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Část objektivu"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 0,
+      "cells": 4,
+      "clue": "Vyvýšenina"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Mléčný tuk"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Nechuť"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Jeviště"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 4,
+      "cells": 4,
+      "clue": "Matčina sestra"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Čilý pohyb"
+    }
+  ]
+}

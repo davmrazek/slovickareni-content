@@ -1,0 +1,42 @@
+{
+  "id": "conn-381",
+  "groups": [
+    {
+      "name": "V divadle",
+      "words": [
+        "OPONA",
+        "RAMPA",
+        "NÁPOVĚDA",
+        "ŠATNA"
+      ]
+    },
+    {
+      "name": "Na dveřích",
+      "words": [
+        "ZÁMEK",
+        "PANT",
+        "KLEPADLO",
+        "KUKÁTKO"
+      ]
+    },
+    {
+      "name": "Parta",
+      "words": [
+        "KLIKA",
+        "BANDA",
+        "SMEČKA",
+        "TLUPA"
+      ]
+    },
+    {
+      "name": "Myslivecky krev, oči, uši a nohy",
+      "words": [
+        "BARVA",
+        "SVĚTLA",
+        "LŽÍCE",
+        "BĚHY"
+      ]
+    }
+  ],
+  "date": "2027-01-02"
+}
