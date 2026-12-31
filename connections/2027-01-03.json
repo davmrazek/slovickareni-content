@@ -1,0 +1,42 @@
+{
+  "id": "conn-382",
+  "groups": [
+    {
+      "name": "V těle sportovce",
+      "words": [
+        "KOST",
+        "CHRUPAVKA",
+        "KLOUB",
+        "ŽÍLA"
+      ]
+    },
+    {
+      "name": "Kytarista",
+      "words": [
+        "TRSÁTKO",
+        "PRAŽEC",
+        "AKORD",
+        "ZESILOVAČ"
+      ]
+    },
+    {
+      "name": "Na stěně v obýváku",
+      "words": [
+        "OBRAZ",
+        "TAPETA",
+        "POLICE",
+        "KALENDÁŘ"
+      ]
+    },
+    {
+      "name": "Dá se natáhnout",
+      "words": [
+        "SVAL",
+        "STRUNA",
+        "HODINY",
+        "BAČKORY"
+      ]
+    }
+  ],
+  "date": "2027-01-03"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "2027-01-03",
+  "date": "2027-01-03",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "Z",
+      "P",
+      "E",
+      "T"
+    ],
+    [
+      "D",
+      "R",
+      "A",
+      "M",
+      "A"
+    ],
+    [
+      "N",
+      "A",
+      "R",
+      "O",
+      "K"
+    ],
+    [
+      "E",
+      "D",
+      "I",
+      "C",
+      "E"
+    ],
+    [
+      "S",
+      "A",
+      "Z",
+      "E",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Nazad"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Literární druh"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Oprávněný požadavek"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Knižní řada"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 0,
+      "cells": 4,
+      "clue": "Nános v komíně"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Věrolomnost"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Metropole na Seině"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Citové hnutí"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 4,
+      "cells": 4,
+      "clue": "Rovněž"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 0,
+      "cells": 4,
+      "clue": "Tohoto dne"
+    }
+  ]
+}
