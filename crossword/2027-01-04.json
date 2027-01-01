@@ -1,0 +1,116 @@
+{
+  "id": "2027-01-04",
+  "date": "2027-01-04",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "U",
+      "D",
+      "A",
+      "J"
+    ],
+    [
+      "#",
+      "P",
+      "E",
+      "R",
+      "I"
+    ],
+    [
+      "J",
+      "A",
+      "K",
+      "O",
+      "Z"
+    ],
+    [
+      "A",
+      "T",
+      "O",
+      "M",
+      "#"
+    ],
+    [
+      "M",
+      "I",
+      "R",
+      "A",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 4,
+      "clue": "Informace"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 1,
+      "cells": 4,
+      "clue": "Ptačí pokryv"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "A rovněž (kniž.)"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 4,
+      "clue": "Nejmenší část prvku"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 0,
+      "cells": 4,
+      "clue": "Rozměr"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Dolní část hory"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Ozdoba"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Libá vůně"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 4,
+      "cells": 3,
+      "clue": "Už"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 3,
+      "clue": "Zavařenina (angl.)"
+    }
+  ]
+}

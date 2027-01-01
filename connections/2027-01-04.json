@@ -1,0 +1,42 @@
+{
+  "id": "conn-383",
+  "groups": [
+    {
+      "name": "Lidé kolem tebe",
+      "words": [
+        "RODINA",
+        "PŘÍBUZNÍ",
+        "SPOLUŽÁCI",
+        "KOLEGOVÉ"
+      ]
+    },
+    {
+      "name": "Prostory ve firmě",
+      "words": [
+        "ZASEDAČKA",
+        "KUCHYŇKA",
+        "RECEPCE",
+        "ARCHIV"
+      ]
+    },
+    {
+      "name": "Lékaři",
+      "words": [
+        "ZUBAŘI",
+        "OČAŘI",
+        "KARDIOLOGOVÉ",
+        "PSYCHIATŘI"
+      ]
+    },
+    {
+      "name": "Zahraniční seriály",
+      "words": [
+        "PŘÁTELÉ",
+        "KANCL",
+        "CHIRURGOVÉ",
+        "ZTRACENI"
+      ]
+    }
+  ],
+  "date": "2027-01-04"
+}
