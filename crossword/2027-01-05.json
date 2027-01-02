@@ -1,0 +1,116 @@
+{
+  "id": "2027-01-05",
+  "date": "2027-01-05",
+  "size": 5,
+  "grid": [
+    [
+      "#",
+      "D",
+      "A",
+      "T",
+      "#"
+    ],
+    [
+      "B",
+      "O",
+      "U",
+      "R",
+      "E"
+    ],
+    [
+      "O",
+      "B",
+      "D",
+      "I",
+      "V"
+    ],
+    [
+      "K",
+      "R",
+      "I",
+      "D",
+      "A"
+    ],
+    [
+      "#",
+      "O",
+      "T",
+      "A",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 3,
+      "clue": "Věnovat"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 5,
+      "clue": "Atmosférický jev s blesky"
+    },
+    {
+      "num": 6,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Úcta spojená s úžasem"
+    },
+    {
+      "num": 7,
+      "row": 3,
+      "col": 0,
+      "cells": 5,
+      "clue": "Měkký vápenec"
+    },
+    {
+      "num": 8,
+      "row": 4,
+      "col": 1,
+      "cells": 3,
+      "clue": "Pavel křestním jménem"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 1,
+      "cells": 5,
+      "clue": "Opak zla"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Kontrola účetnictví"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 3,
+      "cells": 5,
+      "clue": "Školní místnost"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 0,
+      "cells": 3,
+      "clue": "Postranní část těla"
+    },
+    {
+      "num": 5,
+      "row": 1,
+      "col": 4,
+      "cells": 3,
+      "clue": "První žena"
+    }
+  ]
+}

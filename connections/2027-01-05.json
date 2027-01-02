@@ -1,0 +1,42 @@
+{
+  "id": "conn-384",
+  "groups": [
+    {
+      "name": "Plavidla",
+      "words": [
+        "KÁNOE",
+        "RAFT",
+        "PRÁM",
+        "VOR"
+      ]
+    },
+    {
+      "name": "Chorvatské ostrovy",
+      "words": [
+        "HVAR",
+        "BRAČ",
+        "PAG",
+        "CRES"
+      ]
+    },
+    {
+      "name": "Ledové království",
+      "words": [
+        "ELSA",
+        "OLAF",
+        "SVEN",
+        "KRISTOFF"
+      ]
+    },
+    {
+      "name": "Čtou se stejně i pozpátku",
+      "words": [
+        "KAJAK",
+        "KRK",
+        "ANNA",
+        "RADAR"
+      ]
+    }
+  ],
+  "date": "2027-01-05"
+}

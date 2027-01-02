@@ -1,0 +1,459 @@
+{
+  "id": "2027-01-05",
+  "date": "2027-01-05",
+  "rows": 12,
+  "cols": 9,
+  "grid": [
+    [
+      "#",
+      "#",
+      "D",
+      "O",
+      "B",
+      "A",
+      "#",
+      "C",
+      "I"
+    ],
+    [
+      "#",
+      "P",
+      "O",
+      "S",
+      "E",
+      "L",
+      "#",
+      "T",
+      "V"
+    ],
+    [
+      "V",
+      "R",
+      "B",
+      "A",
+      "#",
+      "#",
+      "C",
+      "I",
+      "A"
+    ],
+    [
+      "E",
+      "I",
+      "R",
+      "#",
+      "S",
+      "V",
+      "E",
+      "T",
+      "#"
+    ],
+    [
+      "S",
+      "T",
+      "O",
+      "#",
+      "T",
+      "E",
+      "N",
+      "#",
+      "#"
+    ],
+    [
+      "T",
+      "E",
+      "#",
+      "Z",
+      "A",
+      "S",
+      "A",
+      "D",
+      "A"
+    ],
+    [
+      "A",
+      "L",
+      "B",
+      "E",
+      "R",
+      "T",
+      "#",
+      "E",
+      "R"
+    ],
+    [
+      "#",
+      "#",
+      "E",
+      "M",
+      "A",
+      "#",
+      "Z",
+      "L",
+      "E"
+    ],
+    [
+      "#",
+      "P",
+      "L",
+      "E",
+      "T",
+      "#",
+      "R",
+      "N",
+      "A"
+    ],
+    [
+      "H",
+      "R",
+      "A",
+      "#",
+      "#",
+      "M",
+      "A",
+      "I",
+      "L"
+    ],
+    [
+      "I",
+      "E",
+      "#",
+      "D",
+      "R",
+      "I",
+      "N",
+      "K",
+      "#"
+    ],
+    [
+      "V",
+      "S",
+      "#",
+      "O",
+      "B",
+      "R",
+      "I",
+      "#",
+      "#"
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 4,
+      "clue": "Časový úsek"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 7,
+      "cells": 2,
+      "clue": "Nebo (kniž.)"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 1,
+      "cells": 5,
+      "clue": "Doručitel zprávy"
+    },
+    {
+      "num": 8,
+      "row": 1,
+      "col": 7,
+      "cells": 2,
+      "clue": "Televize (zkr.)"
+    },
+    {
+      "num": 9,
+      "row": 2,
+      "col": 0,
+      "cells": 4,
+      "clue": "Strom u potoka"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 6,
+      "cells": 3,
+      "clue": "Americká tajná služba (zkr.)"
+    },
+    {
+      "num": 11,
+      "row": 3,
+      "col": 0,
+      "cells": 3,
+      "clue": "Severská bohyně lékařství"
+    },
+    {
+      "num": 12,
+      "row": 3,
+      "col": 4,
+      "cells": 4,
+      "clue": "Mundus (lat.)"
+    },
+    {
+      "num": 14,
+      "row": 4,
+      "col": 0,
+      "cells": 3,
+      "clue": "Deset desítek"
+    },
+    {
+      "num": 15,
+      "row": 4,
+      "col": 4,
+      "cells": 3,
+      "clue": "Ukazovací zájmeno"
+    },
+    {
+      "num": 16,
+      "row": 5,
+      "col": 0,
+      "cells": 2,
+      "clue": "Chem. zn. telluru"
+    },
+    {
+      "num": 17,
+      "row": 5,
+      "col": 3,
+      "cells": 6,
+      "clue": "Princip"
+    },
+    {
+      "num": 20,
+      "row": 6,
+      "col": 0,
+      "cells": 6,
+      "clue": "Einstein křestním jménem"
+    },
+    {
+      "num": 22,
+      "row": 6,
+      "col": 7,
+      "cells": 2,
+      "clue": "Chem. zn. erbia"
+    },
+    {
+      "num": 23,
+      "row": 7,
+      "col": 2,
+      "cells": 3,
+      "clue": "Bovaryová v českém překladu"
+    },
+    {
+      "num": 24,
+      "row": 7,
+      "col": 6,
+      "cells": 3,
+      "clue": "Bídně"
+    },
+    {
+      "num": 25,
+      "row": 8,
+      "col": 1,
+      "cells": 4,
+      "clue": "Pokožka obličeje"
+    },
+    {
+      "num": 26,
+      "row": 8,
+      "col": 6,
+      "cells": 3,
+      "clue": "Ribonukleová kyselina (zkr.)"
+    },
+    {
+      "num": 27,
+      "row": 9,
+      "col": 0,
+      "cells": 3,
+      "clue": "Dramatické dílo"
+    },
+    {
+      "num": 28,
+      "row": 9,
+      "col": 5,
+      "cells": 4,
+      "clue": "Elektronická zpráva"
+    },
+    {
+      "num": 29,
+      "row": 10,
+      "col": 0,
+      "cells": 2,
+      "clue": "Id est (zkr.)"
+    },
+    {
+      "num": 30,
+      "row": 10,
+      "col": 3,
+      "cells": 5,
+      "clue": "Míchaný nápoj"
+    },
+    {
+      "num": 32,
+      "row": 11,
+      "col": 0,
+      "cells": 2,
+      "clue": "Versus (zkr.)"
+    },
+    {
+      "num": 33,
+      "row": 11,
+      "col": 3,
+      "cells": 4,
+      "clue": "Gigantický"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "cells": 5,
+      "clue": "Opak zla"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "cells": 3,
+      "clue": "Středová přímka"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "cells": 2,
+      "clue": "Chem. zn. berylia"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 5,
+      "cells": 2,
+      "clue": "Chem. zn. hliníku"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 7,
+      "cells": 4,
+      "clue": "Vážit si"
+    },
+    {
+      "num": 6,
+      "row": 0,
+      "col": 8,
+      "cells": 3,
+      "clue": "Bittová křestním jménem"
+    },
+    {
+      "num": 7,
+      "row": 1,
+      "col": 1,
+      "cells": 6,
+      "clue": "Kamarád"
+    },
+    {
+      "num": 9,
+      "row": 2,
+      "col": 0,
+      "cells": 5,
+      "clue": "Kabátek bez rukávů"
+    },
+    {
+      "num": 10,
+      "row": 2,
+      "col": 6,
+      "cells": 4,
+      "clue": "Hodnota"
+    },
+    {
+      "num": 12,
+      "row": 3,
+      "col": 4,
+      "cells": 6,
+      "clue": "Pečovat (~ se)"
+    },
+    {
+      "num": 13,
+      "row": 3,
+      "col": 5,
+      "cells": 4,
+      "clue": "Řídit"
+    },
+    {
+      "num": 17,
+      "row": 5,
+      "col": 3,
+      "cells": 4,
+      "clue": "Třetí planeta"
+    },
+    {
+      "num": 18,
+      "row": 5,
+      "col": 7,
+      "cells": 6,
+      "clue": "Proletář"
+    },
+    {
+      "num": 19,
+      "row": 5,
+      "col": 8,
+      "cells": 5,
+      "clue": "Souvislý prostor"
+    },
+    {
+      "num": 21,
+      "row": 6,
+      "col": 2,
+      "cells": 4,
+      "clue": "Jesenická řeka"
+    },
+    {
+      "num": 24,
+      "row": 7,
+      "col": 6,
+      "cells": 5,
+      "clue": "Dozrávání"
+    },
+    {
+      "num": 25,
+      "row": 8,
+      "col": 1,
+      "cells": 4,
+      "clue": "Napříč"
+    },
+    {
+      "num": 27,
+      "row": 9,
+      "col": 0,
+      "cells": 3,
+      "clue": "Virus (zkr.)"
+    },
+    {
+      "num": 28,
+      "row": 9,
+      "col": 5,
+      "cells": 3,
+      "clue": "Opak války"
+    },
+    {
+      "num": 30,
+      "row": 10,
+      "col": 3,
+      "cells": 2,
+      "clue": "Předložka směru"
+    },
+    {
+      "num": 31,
+      "row": 10,
+      "col": 4,
+      "cells": 2,
+      "clue": "Chem. zn. rubidia"
+    }
+  ]
+}
